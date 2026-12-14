@@ -1,13 +1,23 @@
+# ─────────────────────────────────────────────
+# Project metadata
+# ─────────────────────────────────────────────
 [project]
 name = "gold-fx-assistant"
 version = "0.1.0"
 description = "Gold and FX price assistant using MCP and RAG"
 readme = "README.md"
 authors = [
-    { name = "AliReza", email = "arzxii1998@gmail.com" }
+    { name = "AliReza", email = "arzxii1998@gmail.com" },
 ]
 requires-python = ">=3.11"
+
+# ─────────────────────────────────────────────
+# Dependencies (با `uv add <package>` اضافه می‌شوند)
+# ─────────────────────────────────────────────
 dependencies = []
 
+# ─────────────────────────────────────────────
+# uv settings
+# ─────────────────────────────────────────────
 [tool.uv]
-package = false
+package = false   # پروژه اسکریپتی است و به‌صورت پکیج نصب نمی‌شود
