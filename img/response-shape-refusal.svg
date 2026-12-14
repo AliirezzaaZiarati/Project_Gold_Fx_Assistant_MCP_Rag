@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Validate response shape and choose a safe refusal</title>
+  <desc id="desc">Model output is parsed and checked against a response schema. A structurally invalid response is rejected, an internal reason code is logged, and the user receives a short consistent message without the rejected draft. Structurally valid output still requires factual and evidence checks.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#475569"/></marker>
+    <marker id="greenArrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#15803d"/></marker>
+    <marker id="redArrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#b91c1c"/></marker>
+    <style>text{font-family:Arial,Helvetica,sans-serif;fill:#172033}.title{font-size:34px;font-weight:700}.sub{font-size:19px;fill:#475569}.head{font-size:22px;font-weight:700}.body{font-size:18px}.small{font-size:16px}.tiny{font-size:14px}.box{stroke-width:2.5}.line{fill:none;stroke:#475569;stroke-width:3;marker-end:url(#arrow)}.good{fill:none;stroke:#15803d;stroke-width:3;marker-end:url(#greenArrow)}.bad{fill:none;stroke:#b91c1c;stroke-width:3;marker-end:url(#redArrow)}</style>
+  </defs>
+  <rect width="1600" height="1000" fill="#f8fafc"/>
+  <text x="800" y="58" text-anchor="middle" class="title">Validate the response shape, then route safely</text>
+  <text x="800" y="91" text-anchor="middle" class="sub">A well-formed response is easier to process—but its shape does not prove its claims are true.</text>
+
+  <rect x="85" y="145" width="360" height="150" rx="20" fill="#eef2ff" stroke="#6366f1" class="box"/>
+  <text x="265" y="185" text-anchor="middle" class="head" fill="#4338ca">Model output</text>
+  <text x="265" y="222" text-anchor="middle" class="body">Candidate response</text>
+  <text x="265" y="254" text-anchor="middle" class="small">answer · citations · status</text>
+  <text x="265" y="278" text-anchor="middle" class="tiny">May be malformed or incomplete</text>
+
+  <path d="M445 220 H535" class="line"/>
+  <rect x="545" y="145" width="380" height="150" rx="20" fill="#eff6ff" stroke="#3b82f6" class="box"/>
+  <text x="735" y="185" text-anchor="middle" class="head" fill="#1d4ed8">Parse + schema check</text>
+  <text x="735" y="222" text-anchor="middle" class="body">Required fields present?</text>
+  <text x="735" y="254" text-anchor="middle" class="small">Correct types and allowed values?</text>
+  <text x="735" y="278" text-anchor="middle" class="tiny">Deterministic structure validation</text>
+
+  <path d="M925 220 H1000" class="line"/>
+  <polygon points="1100,145 1210,220 1100,295 990,220" fill="#fff7ed" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="1100" y="213" text-anchor="middle" class="head" fill="#b45309">Valid</text>
+  <text x="1100" y="240" text-anchor="middle" class="small">schema?</text>
+
+  <path d="M1100 295 V385 H800 V430" class="good"/>
+  <path d="M1100 295 V385 H1315 V430" class="bad"/>
+  <text x="815" y="372" class="small" fill="#15803d">YES</text>
+  <text x="1290" y="372" class="small" fill="#b91c1c">NO</text>
+
+  <rect x="565" y="430" width="470" height="155" rx="20" fill="#f0fdf4" stroke="#22c55e" class="box"/>
+  <text x="800" y="470" text-anchor="middle" class="head" fill="#15803d">Continue to content checks</text>
+  <text x="800" y="510" text-anchor="middle" class="body">Check evidence, citations, and factual quality</text>
+  <text x="800" y="542" text-anchor="middle" class="small">A valid schema is only a structural pass.</text>
+  <text x="800" y="566" text-anchor="middle" class="tiny">Other checks may still reject or revise the answer.</text>
+
+  <rect x="1110" y="430" width="400" height="155" rx="20" fill="#fef2f2" stroke="#ef4444" class="box"/>
+  <text x="1310" y="470" text-anchor="middle" class="head" fill="#b91c1c">Reject the draft</text>
+  <text x="1310" y="510" text-anchor="middle" class="body">Do not return malformed output</text>
+  <text x="1310" y="542" text-anchor="middle" class="small">Do not attach the rejected draft to an error.</text>
+  <text x="1310" y="566" text-anchor="middle" class="tiny">Route to logging and a safe user message.</text>
+
+  <path d="M1310 585 V665 H1130 V705" class="line"/>
+  <path d="M1310 665 H1390 V705" class="line"/>
+  <rect x="960" y="705" width="335" height="135" rx="18" fill="#f1f5f9" stroke="#94a3b8" class="box"/>
+  <text x="1127" y="744" text-anchor="middle" class="head">Internal log</text>
+  <text x="1127" y="780" text-anchor="middle" class="small">reason_code: invalid_schema</text>
+  <text x="1127" y="812" text-anchor="middle" class="tiny">Keep diagnostics in protected telemetry.</text>
+  <rect x="1230" y="705" width="335" height="135" rx="18" fill="#fffbeb" stroke="#f59e0b" class="box"/>
+  <text x="1397" y="744" text-anchor="middle" class="head" fill="#b45309">User response</text>
+  <text x="1397" y="780" text-anchor="middle" class="small">“I couldn’t prepare a reliable</text>
+  <text x="1397" y="805" text-anchor="middle" class="small">answer. Please try again.”</text>
+  <text x="1397" y="828" text-anchor="middle" class="tiny">Short, consistent, no rejected draft.</text>
+
+  <rect x="80" y="650" width="800" height="190" rx="20" fill="#fff" stroke="#cbd5e1" class="box"/>
+  <text x="480" y="692" text-anchor="middle" class="head">What schema validation can tell us</text>
+  <text x="120" y="735" class="body">✓ The response can be parsed and has expected fields and types.</text>
+  <text x="120" y="773" class="body">✕ It cannot tell us whether claims are supported or factually correct.</text>
+  <text x="120" y="811" class="small">Keep structure checks separate from evidence and correctness checks.</text>
+
+  <text x="800" y="918" text-anchor="middle" class="sub">Internal detail for operators; clear and minimal feedback for users.</text>
+  <text x="800" y="954" text-anchor="middle" class="tiny" fill="#64748b">Illustrative flow. Never expose rejected model text through an error payload.</text>
+</svg>

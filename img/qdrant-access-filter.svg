@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1280" viewBox="0 0 1700 1280" role="img" aria-labelledby="title desc">
+  <title id="title">Qdrant authorization filter from trusted application identity</title>
+  <desc id="desc">The user supplies a question, while a verified server-side session supplies user, tenant, role, and grants. The application builds a Qdrant payload filter from the trusted principal. Qdrant applies the same-tenant and access-path rule during vector search, before candidate points reach downstream systems. A four-point example shows which passages Mina may retrieve and which are excluded.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L10,6 L1,11" fill="none" stroke="#627487" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#203246" flood-opacity="0.09"/>
+    </filter>
+    <style>
+      text { font-family: Inter, Segoe UI, Arial, sans-serif; fill: #182b3c; }
+      .muted { fill: #53677a; }
+      .small { font-size: 15px; }
+      .body { font-size: 17px; }
+      .heading { font-size: 21px; font-weight: 700; }
+      .card-title { font-size: 19px; font-weight: 700; }
+      .tag { font-size: 13px; font-weight: 700; letter-spacing: 0.5px; }
+      .arrow { fill: none; stroke: #627487; stroke-width: 3; marker-end: url(#arrow); }
+      .dashed { fill: none; stroke: #b74747; stroke-width: 2.5; stroke-dasharray: 8 6; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1700" height="1280" fill="#f7f9fc"/>
+  <text x="850" y="50" text-anchor="middle" font-size="33" font-weight="700">Authorization Belongs Inside the Qdrant Search</text>
+  <text x="850" y="82" text-anchor="middle" font-size="18" class="muted">The question supplies intent. Trusted application state supplies identity and access.</text>
+
+  <!-- User question -->
+  <rect x="55" y="142" width="355" height="145" rx="18" fill="#eaf4fb" stroke="#4a86a7" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="82" y="181" class="heading">User question</text>
+  <text x="82" y="216" class="body">“When is the project deadline?”</text>
+  <text x="82" y="255" class="small muted">Provides the search request only</text>
+  <path d="M410 215 H485" class="arrow"/>
+  <text x="448" y="199" text-anchor="middle" class="tag muted">QUESTION</text>
+
+  <!-- Trusted principal -->
+  <rect x="55" y="332" width="355" height="180" rx="18" fill="#eef7f0" stroke="#5c9a70" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="82" y="370" class="heading">Verified session</text>
+  <text x="82" y="405" class="body">user: Mina</text>
+  <text x="82" y="432" class="body">tenant: bootcamp-a</text>
+  <text x="82" y="459" class="body">role: learner</text>
+  <text x="82" y="486" class="body">grant: mina-accommodation</text>
+  <text x="448" y="416" text-anchor="middle" class="tag" fill="#366d48">TRUSTED STATE</text>
+  <path d="M410 422 H485" class="arrow"/>
+
+  <!-- Query embedding -->
+  <rect x="490" y="155" width="285" height="120" rx="18" fill="#f1edf8" stroke="#8a72b2" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="632" y="194" text-anchor="middle" class="heading">Embed the question</text>
+  <text x="632" y="226" text-anchor="middle" class="body muted">Create the query vector</text>
+  <text x="632" y="253" text-anchor="middle" class="small muted">Search signal, not permission</text>
+  <path d="M775 215 H980" class="arrow"/>
+  <text x="876" y="199" text-anchor="middle" class="tag muted">QUERY VECTOR</text>
+
+  <!-- Server builds payload filter -->
+  <rect x="490" y="322" width="420" height="185" rx="18" fill="#fff4e0" stroke="#ca963a" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="520" y="362" class="heading">Application builds the filter</text>
+  <text x="520" y="399" class="body muted">Use the verified principal above.</text>
+  <text x="520" y="430" class="body muted">Do not take tenant, role, or grants</text>
+  <text x="520" y="457" class="body muted">from the question or model output.</text>
+  <rect x="520" y="471" width="355" height="25" rx="12" fill="#f7e8c8"/>
+  <text x="697" y="484" text-anchor="middle" dominant-baseline="central" class="tag" fill="#80601d">MISSING SCOPE → FAIL CLOSED</text>
+
+  <!-- Qdrant search applies filter in-query -->
+  <rect x="985" y="150" width="370" height="357" rx="20" fill="#edf4fb" stroke="#5b83a7" stroke-width="2.2" filter="url(#soft-shadow)"/>
+  <text x="1170" y="193" text-anchor="middle" class="heading">Qdrant vector search</text>
+  <line x1="1020" y1="214" x2="1320" y2="214" stroke="#c5d2de" stroke-width="1.5"/>
+  <rect x="1020" y="236" width="300" height="72" rx="14" fill="#ffffff" stroke="#9db1c2" stroke-width="1.5"/>
+  <text x="1170" y="265" text-anchor="middle" class="card-title">Question vector</text>
+  <text x="1170" y="290" text-anchor="middle" class="small muted">semantic similarity signal</text>
+  <rect x="1020" y="330" width="300" height="88" rx="14" fill="#eaf6ed" stroke="#76a585" stroke-width="1.5"/>
+  <text x="1170" y="361" text-anchor="middle" class="card-title">Payload access filter</text>
+  <text x="1170" y="390" text-anchor="middle" class="small muted">applied during the search</text>
+  <text x="1170" y="463" text-anchor="middle" class="body" font-weight="700">Only eligible points leave Qdrant</text>
+  <text x="1170" y="486" text-anchor="middle" class="small muted">before reranking, tracing, or context packing</text>
+  <path d="M910 414 H1010" class="arrow"/>
+  <text x="947" y="398" text-anchor="middle" class="tag muted">PAYLOAD FILTER</text>
+
+  <!-- Authorized result path -->
+  <path d="M1355 328 H1410" class="arrow"/>
+  <rect x="1415" y="216" width="230" height="225" rx="18" fill="#eaf7ef" stroke="#4b8b61" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="1530" y="256" text-anchor="middle" class="heading">Authorized hits</text>
+  <text x="1440" y="296" class="body">• course-deadline</text>
+  <text x="1440" y="328" class="body">• Mina’s granted point</text>
+  <line x1="1440" y1="348" x2="1620" y2="348" stroke="#b6d2be" stroke-width="1.5"/>
+  <text x="1530" y="379" text-anchor="middle" class="small muted">May continue to</text>
+  <text x="1530" y="404" text-anchor="middle" class="small muted">reranking and generation</text>
+
+  <!-- Example points -->
+  <text x="850" y="574" text-anchor="middle" class="heading">Example points and access eligibility for Mina (learner, tenant bootcamp-a)</text>
+  <rect x="55" y="602" width="365" height="150" rx="16" fill="#ffffff" stroke="#b8c6d2" stroke-width="1.5"/>
+  <text x="78" y="636" class="card-title">course-deadline</text>
+  <text x="78" y="669" class="small muted">tenant: bootcamp-a</text>
+  <text x="78" y="695" class="small muted">visibility: public</text>
+  <rect x="290" y="710" width="102" height="27" rx="13" fill="#d9efdf"/>
+  <text x="341" y="724" text-anchor="middle" dominant-baseline="central" class="tag" fill="#366d48">ELIGIBLE</text>
+
+  <rect x="455" y="602" width="365" height="150" rx="16" fill="#ffffff" stroke="#b8c6d2" stroke-width="1.5"/>
+  <text x="478" y="636" class="card-title">staff-grading-note</text>
+  <text x="478" y="669" class="small muted">tenant: bootcamp-a</text>
+  <text x="478" y="695" class="small muted">visibility: staff</text>
+  <rect x="673" y="710" width="123" height="27" rx="13" fill="#f8dddd"/>
+  <text x="734" y="724" text-anchor="middle" dominant-baseline="central" class="tag" fill="#9e3e3e">EXCLUDE</text>
+
+  <rect x="855" y="602" width="365" height="150" rx="16" fill="#ffffff" stroke="#b8c6d2" stroke-width="1.5"/>
+  <text x="878" y="636" class="card-title">mina-accommodation</text>
+  <text x="878" y="669" class="small muted">tenant: bootcamp-a</text>
+  <text x="878" y="695" class="small muted">explicit user grant: Mina</text>
+  <rect x="1090" y="710" width="102" height="27" rx="13" fill="#d9efdf"/>
+  <text x="1141" y="724" text-anchor="middle" dominant-baseline="central" class="tag" fill="#366d48">ELIGIBLE</text>
+
+  <rect x="1255" y="602" width="390" height="150" rx="16" fill="#ffffff" stroke="#b8c6d2" stroke-width="1.5"/>
+  <text x="1278" y="636" class="card-title">other-cohort-note</text>
+  <text x="1278" y="669" class="small muted">tenant: bootcamp-b</text>
+  <text x="1278" y="695" class="small muted">visibility: public</text>
+  <rect x="1500" y="710" width="123" height="27" rx="13" fill="#f8dddd"/>
+  <text x="1561" y="724" text-anchor="middle" dominant-baseline="central" class="tag" fill="#9e3e3e">EXCLUDE</text>
+
+  <text x="850" y="775" text-anchor="middle" class="small muted">Eligibility is not relevance: vector similarity still ranks the allowed points for Top-K.</text>
+
+  <!-- Safe vs unsafe implementation -->
+  <rect x="55" y="790" width="735" height="145" rx="18" fill="#eaf7ef" stroke="#4b8b61" stroke-width="2"/>
+  <text x="84" y="831" class="heading" fill="#366d48">SAFE: filter inside Qdrant</text>
+  <text x="84" y="869" class="body">Qdrant searches only points allowed by the current scope.</text>
+  <text x="84" y="901" class="body muted">Unauthorized text never reaches downstream components.</text>
+
+  <rect x="825" y="790" width="820" height="145" rx="18" fill="#fff0ef" stroke="#cf7974" stroke-width="2"/>
+  <text x="854" y="831" class="heading" fill="#a83b3b">UNSAFE: retrieve globally, then filter later</text>
+  <text x="854" y="869" class="body">Private points may already reach reranking, logs, or model context.</text>
+  <text x="854" y="901" class="body muted">Removing them afterward cannot undo that exposure.</text>
+
+  <!-- Policy expression -->
+  <rect x="185" y="973" width="1330" height="126" rx="20" fill="#e8edf3" stroke="#a7b4c1" stroke-width="1.7"/>
+  <text x="850" y="1014" text-anchor="middle" class="tag muted">THE ALLOW-LIST RULE</text>
+  <text x="850" y="1055" text-anchor="middle" font-size="24" font-weight="700">Same tenant AND (public OR role-visible OR explicitly granted to this user)</text>
+  <text x="850" y="1082" text-anchor="middle" class="small muted">The application defines the policy and builds the filter; Qdrant enforces it during search.</text>
+
+  <text x="850" y="1160" text-anchor="middle" class="body muted">The user’s question never supplies their identity, tenant, role, or permission grants.</text>
+</svg>

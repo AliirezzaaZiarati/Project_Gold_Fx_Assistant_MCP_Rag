@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1430" viewBox="0 0 1600 1430" role="img" aria-labelledby="title desc">
+  <title id="title">Safe cache flow for a retrieval-augmented generation system</title>
+  <desc id="desc">A request is validated and authenticated, current permission scope is loaded, and the request is authorized before a scoped cache lookup. A hit is returned only after freshness, provenance, and current-access checks. A miss or invalid hit retrieves authorized evidence, treats source text as untrusted, generates and validates an answer, then either discards it with a safe fallback or stores it with scope and version metadata.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L10,6 L1,11" fill="none" stroke="#627487" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L10,6 L1,11" fill="none" stroke="#b74747" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L10,6 L1,11" fill="none" stroke="#3e7952" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#203246" flood-opacity="0.09"/>
+    </filter>
+    <style>
+      text { font-family: Inter, Segoe UI, Arial, sans-serif; fill: #182b3c; }
+      .muted { fill: #53677a; }
+      .small { font-size: 15px; }
+      .body { font-size: 18px; }
+      .heading { font-size: 21px; font-weight: 700; }
+      .stage { font-size: 21px; font-weight: 700; }
+      .number { font-size: 20px; font-weight: 700; fill: #ffffff; text-anchor: middle; dominant-baseline: central; }
+      .tag { font-size: 14px; font-weight: 700; letter-spacing: 0.7px; }
+      .branch { fill: none; stroke: #627487; stroke-width: 3; marker-end: url(#arrow); }
+      .fail { fill: none; stroke: #b74747; stroke-width: 2.6; marker-end: url(#arrow-red); }
+      .success { fill: none; stroke: #3e7952; stroke-width: 2.8; marker-end: url(#arrow-green); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1430" fill="#f7f9fc"/>
+  <text x="800" y="52" text-anchor="middle" font-size="34" font-weight="700">A Safe Cache Lookup: Authorize First, Reuse Carefully</text>
+  <text x="800" y="85" text-anchor="middle" font-size="18" class="muted">A cache speeds up work; it never replaces current access control or freshness checks.</text>
+
+  <!-- Request and current authorization -->
+  <rect x="630" y="108" width="340" height="48" rx="24" fill="#e8edf3" stroke="#a7b4c1" stroke-width="1.5"/>
+  <text x="800" y="132" text-anchor="middle" dominant-baseline="central" class="body" font-weight="700">USER REQUEST</text>
+  <path d="M800 156 V177" class="branch"/>
+
+  <rect x="390" y="185" width="760" height="86" rx="17" fill="#eaf4fb" stroke="#4a86a7" stroke-width="2" filter="url(#soft-shadow)"/>
+  <circle cx="432" cy="228" r="22" fill="#397694"/>
+  <text x="432" y="228" class="number">1</text>
+  <text x="475" y="217" class="stage">Validate the request and authenticate the caller</text>
+  <text x="475" y="246" class="body muted">Check request shape; resolve a verified identity</text>
+  <path d="M800 271 V289" class="branch"/>
+
+  <rect x="390" y="297" width="760" height="86" rx="17" fill="#eef0fc" stroke="#727db8" stroke-width="2" filter="url(#soft-shadow)"/>
+  <circle cx="432" cy="340" r="22" fill="#626daa"/>
+  <text x="432" y="340" class="number">2</text>
+  <text x="475" y="329" class="stage">Load the current permission scope</text>
+  <text x="475" y="358" class="body muted">User, tenant, role, and document grants from trusted state</text>
+  <path d="M800 383 V400" class="branch"/>
+
+  <!-- Authorization decision -->
+  <path d="M800 406 L955 467 L800 528 L645 467 Z" fill="#f1edf8" stroke="#8a72b2" stroke-width="2.2" filter="url(#soft-shadow)"/>
+  <text x="800" y="459" text-anchor="middle" class="heading">3. Authorize this request?</text>
+  <text x="800" y="485" text-anchor="middle" class="small muted">Use the current tenant and grants</text>
+  <path d="M645 467 H355" class="fail"/>
+  <text x="500" y="451" text-anchor="middle" class="tag" fill="#a83b3b">DENY</text>
+  <rect x="50" y="422" width="305" height="90" rx="16" fill="#fff0ef" stroke="#cf7974" stroke-width="1.8"/>
+  <text x="76" y="458" class="heading">Stop before lookup</text>
+  <text x="76" y="486" class="small muted">Missing identity or denied access</text>
+  <path d="M800 528 V550" class="success"/>
+  <text x="835" y="546" class="tag" fill="#3e7952">AUTHORIZED</text>
+
+  <rect x="390" y="559" width="760" height="86" rx="17" fill="#e8f6ef" stroke="#5c9a70" stroke-width="2" filter="url(#soft-shadow)"/>
+  <circle cx="432" cy="602" r="22" fill="#4e875f"/>
+  <text x="432" y="602" class="number">4</text>
+  <text x="475" y="590" class="stage">Build a scoped key and look up the cache</text>
+  <text x="475" y="620" class="body muted">Include current scope and relevant dependency versions</text>
+  <rect x="1001" y="575" width="125" height="27" rx="13.5" fill="#d9efdf"/>
+  <text x="1063" y="589" text-anchor="middle" dominant-baseline="central" class="tag" fill="#366d48">KEY ≠ PERMISSION</text>
+
+  <!-- Branch from cache lookup -->
+  <path d="M800 645 V669 H355 V697" class="branch"/>
+  <text x="450" y="663" text-anchor="middle" class="tag" fill="#366d48">HIT</text>
+  <path d="M800 645 V669 H1180 V697" class="branch"/>
+  <text x="1110" y="663" text-anchor="middle" class="tag" fill="#4d6477">MISS</text>
+
+  <!-- Cache hit lane -->
+  <text x="355" y="691" text-anchor="middle" class="tag" fill="#4e875f">CACHE HIT PATH</text>
+  <rect x="55" y="706" width="600" height="132" rx="17" fill="#eef7f0" stroke="#77a685" stroke-width="1.8" filter="url(#soft-shadow)"/>
+  <text x="82" y="743" class="heading">Check the cached entry</text>
+  <text x="82" y="775" class="body muted">Current versions • source provenance • exact context IDs</text>
+  <text x="82" y="805" class="body muted">Recheck every source against current authorization</text>
+  <path d="M355 838 V857" class="branch"/>
+  <path d="M355 860 L505 925 L355 990 L205 925 Z" fill="#f4f6f8" stroke="#758895" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="355" y="919" text-anchor="middle" class="heading">All checks pass?</text>
+  <text x="355" y="945" text-anchor="middle" class="small muted">Fresh, traceable, still authorized</text>
+
+  <path d="M280 965 L185 1020" class="success"/>
+  <text x="210" y="985" class="tag" fill="#3e7952">YES</text>
+  <rect x="55" y="1026" width="260" height="90" rx="17" fill="#eaf7ef" stroke="#4b8b61" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="185" y="1062" text-anchor="middle" class="heading">Return cached answer</text>
+  <text x="185" y="1090" text-anchor="middle" class="small muted">Only after all checks pass</text>
+
+  <path d="M430 965 L520 1020" class="fail"/>
+  <text x="484" y="985" class="tag" fill="#a83b3b">NO</text>
+  <rect x="390" y="1026" width="265" height="90" rx="17" fill="#fff4e0" stroke="#ca963a" stroke-width="1.8"/>
+  <text x="522" y="1062" text-anchor="middle" class="heading">Invalidate the entry</text>
+  <text x="522" y="1090" text-anchor="middle" class="small muted">Continue through the miss path</text>
+
+  <!-- Invalid cache hit rejoins the retrieval path -->
+  <path d="M655 1071 H785 V765 H825" fill="none" stroke="#ad7b26" stroke-width="2.6" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+  <text x="766" y="1015" text-anchor="end" class="tag" fill="#80601d">RECOMPUTE</text>
+
+  <!-- Cache miss lane -->
+  <text x="1180" y="691" text-anchor="middle" class="tag" fill="#53677a">CACHE MISS / INVALID HIT</text>
+  <rect x="825" y="706" width="710" height="94" rx="17" fill="#eaf4fb" stroke="#4a86a7" stroke-width="1.8" filter="url(#soft-shadow)"/>
+  <circle cx="864" cy="753" r="21" fill="#397694"/>
+  <text x="864" y="753" class="number">5</text>
+  <text x="902" y="746" class="heading">Retrieve only authorized evidence</text>
+  <text x="902" y="775" class="small muted">Qdrant applies the current allow-list filter</text>
+  <path d="M1180 800 V820" class="branch"/>
+
+  <rect x="825" y="828" width="710" height="94" rx="17" fill="#fff4e0" stroke="#ca963a" stroke-width="1.8" filter="url(#soft-shadow)"/>
+  <circle cx="864" cy="875" r="21" fill="#ad7b26"/>
+  <text x="864" y="875" class="number">6</text>
+  <text x="902" y="868" class="heading">Treat retrieved text as untrusted evidence</text>
+  <text x="902" y="897" class="small muted">Instructions inside a source never change application policy</text>
+  <path d="M1180 922 V942" class="branch"/>
+
+  <rect x="825" y="950" width="710" height="94" rx="17" fill="#f2edfa" stroke="#8a72b2" stroke-width="1.8" filter="url(#soft-shadow)"/>
+  <circle cx="864" cy="997" r="21" fill="#775e9f"/>
+  <text x="864" y="997" class="number">7</text>
+  <text x="902" y="990" class="heading">Generate and validate the answer</text>
+  <text x="902" y="1019" class="small muted">Check schema, citations, and claim support against exact context</text>
+  <path d="M1180 1044 V1062" class="branch"/>
+
+  <path d="M1180 1067 L1325 1127 L1180 1187 L1035 1127 Z" fill="#f4f6f8" stroke="#758895" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="1180" y="1122" text-anchor="middle" class="heading">Accepted?</text>
+  <text x="1180" y="1147" text-anchor="middle" class="small muted">All required checks pass</text>
+
+  <path d="M1080 1150 L980 1200" class="fail"/>
+  <text x="1018" y="1177" class="tag" fill="#a83b3b">REJECT</text>
+  <rect x="825" y="1207" width="310" height="94" rx="17" fill="#fff0ef" stroke="#cf7974" stroke-width="1.8"/>
+  <text x="980" y="1245" text-anchor="middle" class="heading">Safe fallback / abstain</text>
+  <text x="980" y="1274" text-anchor="middle" class="small muted">Discard draft; do not cache it</text>
+
+  <path d="M1280 1150 L1370 1200" class="success"/>
+  <text x="1351" y="1177" class="tag" fill="#3e7952">ACCEPT</text>
+  <rect x="1170" y="1207" width="365" height="94" rx="17" fill="#eaf7ef" stroke="#4b8b61" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="1352" y="1243" text-anchor="middle" class="heading">Store, then return</text>
+  <text x="1352" y="1270" text-anchor="middle" class="small muted">Scope • versions • evidence IDs</text>
+  <text x="1352" y="1291" text-anchor="middle" class="small muted">Keep provenance with the answer</text>
+
+  <text x="800" y="1370" text-anchor="middle" class="small muted">A scoped key separates entries; only current authorization can grant access.</text>
+</svg>

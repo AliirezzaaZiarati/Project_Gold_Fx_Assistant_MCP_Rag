@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Two separate output validation checks</title>
+  <desc id="desc">A generated answer is checked first for citation IDs that belong to the exact context, and separately for whether cited passages support each claim. Each check has its own rejection path. Neither proves general domain correctness.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#475569"/></marker>
+    <marker id="arrowGreen" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#15803d"/></marker>
+    <marker id="arrowRed" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#b91c1c"/></marker>
+    <style>text{font-family:Arial,Helvetica,sans-serif;fill:#172033}.title{font-size:34px;font-weight:700}.sub{font-size:19px;fill:#475569}.head{font-size:22px;font-weight:700}.body{font-size:18px}.small{font-size:16px}.tiny{font-size:14px}.box{stroke-width:2.5}.line{fill:none;stroke:#475569;stroke-width:3;marker-end:url(#arrow)}.green{fill:none;stroke:#15803d;stroke-width:3;marker-end:url(#arrowGreen)}.red{fill:none;stroke:#b91c1c;stroke-width:3;marker-end:url(#arrowRed)}</style>
+  </defs>
+  <rect width="1600" height="1000" fill="#f8fafc"/>
+  <text x="800" y="58" text-anchor="middle" class="title">Two output checks, two different questions</text>
+  <text x="800" y="91" text-anchor="middle" class="sub">A citation can exist in the context and still fail to support the claim attached to it.</text>
+
+  <rect x="445" y="125" width="710" height="120" rx="20" fill="#eef2ff" stroke="#6366f1" class="box"/>
+  <text x="800" y="165" text-anchor="middle" class="head" fill="#4338ca">Generated answer</text>
+  <text x="800" y="199" text-anchor="middle" class="body">Claim: “The reranker reorders retrieved candidates.” [chunk-17]</text>
+  <text x="800" y="225" text-anchor="middle" class="small">Validate each claim and its citation before returning the response.</text>
+
+  <path d="M800 245 V283 H400 V320" class="line"/>
+  <path d="M800 283 H1200 V320" class="line"/>
+
+  <rect x="75" y="320" width="650" height="105" rx="18" fill="#eff6ff" stroke="#3b82f6" class="box"/>
+  <text x="400" y="359" text-anchor="middle" class="head" fill="#1d4ed8">Check 1 — Citation-ID membership</text>
+  <text x="400" y="394" text-anchor="middle" class="body">Is every cited ID present in the exact context sent to the model?</text>
+  <text x="400" y="416" text-anchor="middle" class="tiny">Deterministic set-membership check</text>
+
+  <rect x="875" y="320" width="650" height="105" rx="18" fill="#fefce8" stroke="#eab308" class="box"/>
+  <text x="1200" y="359" text-anchor="middle" class="head" fill="#a16207">Check 2 — Claim support</text>
+  <text x="1200" y="394" text-anchor="middle" class="body">Does the cited passage support this specific claim?</text>
+  <text x="1200" y="416" text-anchor="middle" class="tiny">Semantic review or a separately evaluated judge</text>
+
+  <path d="M400 425 V468 H250 V505" class="green"/>
+  <path d="M400 468 H550 V505" class="red"/>
+  <path d="M1200 425 V468 H1050 V505" class="green"/>
+  <path d="M1200 468 H1350 V505" class="red"/>
+  <text x="250" y="490" text-anchor="middle" class="small" fill="#15803d">YES</text>
+  <text x="550" y="490" text-anchor="middle" class="small" fill="#b91c1c">NO</text>
+  <text x="1050" y="490" text-anchor="middle" class="small" fill="#15803d">YES</text>
+  <text x="1350" y="490" text-anchor="middle" class="small" fill="#b91c1c">NO</text>
+
+  <rect x="95" y="505" width="310" height="112" rx="16" fill="#f0fdf4" stroke="#22c55e" class="box"/>
+  <text x="250" y="544" text-anchor="middle" class="head" fill="#15803d">Membership passes</text>
+  <text x="250" y="578" text-anchor="middle" class="small">Continue to support review.</text>
+  <text x="250" y="600" text-anchor="middle" class="tiny">The ID exists in this context.</text>
+
+  <rect x="395" y="505" width="310" height="112" rx="16" fill="#fef2f2" stroke="#ef4444" class="box"/>
+  <text x="550" y="544" text-anchor="middle" class="head" fill="#b91c1c">Membership fails</text>
+  <text x="550" y="578" text-anchor="middle" class="small">Reject or repair the citation.</text>
+  <text x="550" y="600" text-anchor="middle" class="tiny">Do not return an unknown source ID.</text>
+
+  <rect x="895" y="505" width="310" height="112" rx="16" fill="#f0fdf4" stroke="#22c55e" class="box"/>
+  <text x="1050" y="544" text-anchor="middle" class="head" fill="#15803d">Support passes</text>
+  <text x="1050" y="578" text-anchor="middle" class="small">Claim is grounded in this source.</text>
+  <text x="1050" y="600" text-anchor="middle" class="tiny">Continue other response checks.</text>
+
+  <rect x="1195" y="505" width="310" height="112" rx="16" fill="#fef2f2" stroke="#ef4444" class="box"/>
+  <text x="1350" y="544" text-anchor="middle" class="head" fill="#b91c1c">Support fails</text>
+  <text x="1350" y="578" text-anchor="middle" class="small">Reject, revise, or abstain.</text>
+  <text x="1350" y="600" text-anchor="middle" class="tiny">A valid ID does not fix an unsupported claim.</text>
+
+  <rect x="95" y="680" width="1410" height="175" rx="20" fill="#fff7ed" stroke="#f59e0b" class="box"/>
+  <text x="800" y="722" text-anchor="middle" class="head" fill="#b45309">Keep a third question separate: is the answer domain-correct?</text>
+  <text x="800" y="763" text-anchor="middle" class="body">Membership checks only whether the citation ID appeared in the sent context.</text>
+  <text x="800" y="795" text-anchor="middle" class="body">Support checks whether that passage backs the claim. Neither alone proves the source or claim is true.</text>
+  <text x="800" y="831" text-anchor="middle" class="small">Domain correctness needs its own reference standard, expert review, or task-specific evaluation.</text>
+
+  <text x="800" y="918" text-anchor="middle" class="sub">Reliable output validation is a sequence of explicit checks—not one “citation valid” flag.</text>
+  <text x="800" y="956" text-anchor="middle" class="tiny" fill="#64748b">Illustrative flow: membership and semantic support have separate signals and separate failure actions.</text>
+</svg>

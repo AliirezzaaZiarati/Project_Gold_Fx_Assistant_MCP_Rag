@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1330" viewBox="0 0 1700 1330" role="img" aria-labelledby="title desc">
+  <title id="title">OpenRouter embeddings flow through Qdrant to filtered search</title>
+  <desc id="desc">During indexing, synthetic document chunks are sent as one batch to OpenRouter's embeddings endpoint using BAAI BGE-M3, then real vectors and access metadata are stored as Qdrant points. At query time, the user's question is embedded with the same model. A trusted server-side principal supplies an access filter. Qdrant searches the stored vectors with that filter applied before unauthorized points leave the database.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L10,6 L1,11" fill="none" stroke="#627487" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L10,6 L1,11" fill="none" stroke="#3e7952" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#203246" flood-opacity="0.09"/>
+    </filter>
+    <style>
+      text { font-family: Inter, Segoe UI, Arial, sans-serif; fill: #182b3c; }
+      .muted { fill: #53677a; }
+      .small { font-size: 15px; }
+      .body { font-size: 17px; }
+      .heading { font-size: 21px; font-weight: 700; }
+      .card-title { font-size: 19px; font-weight: 700; }
+      .tag { font-size: 13px; font-weight: 700; letter-spacing: 0.6px; }
+      .arrow { fill: none; stroke: #627487; stroke-width: 3; marker-end: url(#arrow); }
+      .good-arrow { fill: none; stroke: #3e7952; stroke-width: 2.8; marker-end: url(#arrow-green); }
+    </style>
+  </defs>
+
+  <rect width="1700" height="1330" fill="#f7f9fc"/>
+  <text x="850" y="48" text-anchor="middle" font-size="33" font-weight="700">The Evidence Gets Real Vectors: OpenRouter → Qdrant</text>
+  <text x="850" y="80" text-anchor="middle" font-size="18" class="muted">Index synthetic chunks once; embed each new question; filter every search with current trusted access.</text>
+
+  <!-- Indexing lane -->
+  <rect x="55" y="112" width="180" height="32" rx="16" fill="#e8edf3"/>
+  <text x="145" y="128" text-anchor="middle" dominant-baseline="central" class="tag muted">INDEXING</text>
+
+  <rect x="55" y="165" width="340" height="190" rx="18" fill="#eaf4fb" stroke="#4a86a7" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="82" y="204" class="heading">Synthetic chunks</text>
+  <text x="82" y="240" class="body muted">• public course fact</text>
+  <text x="82" y="268" class="body muted">• staff-only note</text>
+  <text x="82" y="296" class="body muted">• Mina-specific grant</text>
+  <text x="82" y="324" class="body muted">• another tenant’s note</text>
+  <path d="M395 260 H465" class="arrow"/>
+  <text x="430" y="244" text-anchor="middle" class="tag muted">BATCH</text>
+
+  <rect x="470" y="165" width="420" height="190" rx="18" fill="#f1edf8" stroke="#8a72b2" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="680" y="204" text-anchor="middle" class="heading">OpenRouter embeddings API</text>
+  <text x="680" y="240" text-anchor="middle" class="body">POST /api/v1/embeddings</text>
+  <text x="680" y="270" text-anchor="middle" class="body muted">model: baai/bge-m3</text>
+  <text x="680" y="302" text-anchor="middle" class="small muted">Real vectors returned for the input chunks</text>
+  <text x="680" y="329" text-anchor="middle" class="small muted">Read vector length from the response</text>
+  <path d="M890 260 H950" class="arrow"/>
+  <text x="920" y="244" text-anchor="middle" class="tag muted">VECTORS</text>
+
+  <!-- Qdrant collection representation -->
+  <rect x="955" y="165" width="435" height="190" rx="18" fill="#edf4fb" stroke="#5b83a7" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="1172" y="204" text-anchor="middle" class="heading">Qdrant collection</text>
+  <rect x="990" y="225" width="365" height="54" rx="12" fill="#ffffff" stroke="#a9bdcd" stroke-width="1.4"/>
+  <text x="1172" y="252" text-anchor="middle" dominant-baseline="central" class="body">each point = vector + chunk ID + access payload</text>
+  <text x="1172" y="309" text-anchor="middle" class="small muted">Payload: tenant • visibility • allowed user IDs</text>
+  <text x="1172" y="335" text-anchor="middle" class="small muted">Collection size comes from the returned dimension</text>
+
+  <rect x="1440" y="165" width="205" height="190" rx="18" fill="#fff4e0" stroke="#ca963a" stroke-width="1.7"/>
+  <text x="1542" y="207" text-anchor="middle" class="card-title">External API</text>
+  <text x="1462" y="247" class="small muted">Use synthetic text.</text>
+  <text x="1462" y="274" class="small muted">Never send learner</text>
+  <text x="1462" y="301" class="small muted">PII or secrets.</text>
+  <text x="1462" y="333" class="tag" fill="#80601d">NO MOCK VECTORS</text>
+
+  <!-- Query-time lane -->
+  <rect x="55" y="405" width="220" height="32" rx="16" fill="#e8edf3"/>
+  <text x="165" y="421" text-anchor="middle" dominant-baseline="central" class="tag muted">QUERY TIME</text>
+
+  <rect x="55" y="457" width="300" height="130" rx="18" fill="#eaf4fb" stroke="#4a86a7" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="205" y="495" text-anchor="middle" class="heading">User question</text>
+  <text x="205" y="529" text-anchor="middle" class="body">“When is the deadline?”</text>
+  <text x="205" y="560" text-anchor="middle" class="small muted">Question text gives no permissions</text>
+  <path d="M355 522 H420" class="arrow"/>
+
+  <rect x="425" y="457" width="330" height="130" rx="18" fill="#f1edf8" stroke="#8a72b2" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="590" y="495" text-anchor="middle" class="heading">OpenRouter query embedding</text>
+  <text x="590" y="529" text-anchor="middle" class="body muted">Same model: baai/bge-m3</text>
+  <text x="590" y="560" text-anchor="middle" class="small muted">Query vector must match collection size</text>
+  <path d="M755 522 H800 V575 H865" class="arrow"/>
+  <text x="795" y="506" text-anchor="middle" class="tag muted">QUERY VECTOR</text>
+
+  <!-- Trusted principal and app-built filter -->
+  <rect x="55" y="635" width="300" height="170" rx="18" fill="#eef7f0" stroke="#5c9a70" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="205" y="674" text-anchor="middle" class="heading">Trusted principal</text>
+  <text x="82" y="709" class="body">user: Mina</text>
+  <text x="82" y="736" class="body">tenant: bootcamp-a</text>
+  <text x="82" y="763" class="body">role: learner</text>
+  <text x="82" y="790" class="small muted">From authenticated server state</text>
+  <path d="M355 720 H420" class="arrow"/>
+
+  <rect x="425" y="635" width="330" height="170" rx="18" fill="#fff4e0" stroke="#ca963a" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="590" y="674" text-anchor="middle" class="heading">Build access filter</text>
+  <text x="590" y="711" text-anchor="middle" class="body muted">Application combines tenant,</text>
+  <text x="590" y="739" text-anchor="middle" class="body muted">role, and explicit user grants.</text>
+  <text x="590" y="777" text-anchor="middle" class="tag" fill="#80601d">MISSING SCOPE → FAIL CLOSED</text>
+  <path d="M755 720 H865" class="arrow"/>
+  <text x="795" y="704" text-anchor="middle" class="tag muted">PAYLOAD FILTER</text>
+
+  <!-- Connect indexed collection to filtered query -->
+  <path d="M1172 355 V422 H1180 V457" class="arrow"/>
+  <text x="1202" y="408" class="tag muted">INDEXED POINTS</text>
+
+  <!-- Filtered Qdrant search -->
+  <rect x="840" y="457" width="425" height="348" rx="20" fill="#edf4fb" stroke="#5b83a7" stroke-width="2.2" filter="url(#soft-shadow)"/>
+  <text x="1052" y="498" text-anchor="middle" class="heading">Qdrant filtered search</text>
+  <line x1="875" y1="516" x2="1230" y2="516" stroke="#c5d2de" stroke-width="1.5"/>
+  <rect x="875" y="540" width="355" height="70" rx="13" fill="#ffffff" stroke="#a9bdcd" stroke-width="1.4"/>
+  <text x="1052" y="568" text-anchor="middle" class="card-title">Vector similarity</text>
+  <text x="1052" y="593" text-anchor="middle" class="small muted">ranks semantically relevant points</text>
+  <text x="1052" y="643" text-anchor="middle" class="tag muted">AND</text>
+  <rect x="875" y="660" width="355" height="82" rx="13" fill="#eaf6ed" stroke="#76a585" stroke-width="1.5"/>
+  <text x="1052" y="691" text-anchor="middle" class="card-title">Payload authorization filter</text>
+  <text x="1052" y="719" text-anchor="middle" class="small muted">excludes unauthorized points in-query</text>
+  <text x="1052" y="776" text-anchor="middle" class="small muted">Only allowed candidates leave Qdrant</text>
+
+  <path d="M1265 625 H1320" class="good-arrow"/>
+  <rect x="1325" y="520" width="320" height="205" rx="18" fill="#eaf7ef" stroke="#4b8b61" stroke-width="2" filter="url(#soft-shadow)"/>
+  <text x="1485" y="561" text-anchor="middle" class="heading">Authorized candidates</text>
+  <text x="1355" y="600" class="body">Only matching points</text>
+  <text x="1355" y="632" class="body">reach the application.</text>
+  <line x1="1355" y1="652" x2="1615" y2="652" stroke="#b6d2be" stroke-width="1.5"/>
+  <text x="1485" y="682" text-anchor="middle" class="small muted">May continue to reranking,</text>
+  <text x="1485" y="705" text-anchor="middle" class="small muted">context packing, and generation</text>
+
+  <!-- Policy and failure contract -->
+  <rect x="55" y="862" width="1590" height="126" rx="20" fill="#e8edf3" stroke="#a7b4c1" stroke-width="1.7"/>
+  <text x="850" y="900" text-anchor="middle" class="tag muted">THE ALLOW-LIST RULE</text>
+  <text x="850" y="942" text-anchor="middle" font-size="24" font-weight="700">Same tenant AND (public OR visible to this role OR explicitly granted to this user)</text>
+  <text x="850" y="970" text-anchor="middle" class="small muted">The application defines the policy and builds the filter; Qdrant applies it during search.</text>
+
+  <rect x="55" y="1020" width="735" height="148" rx="18" fill="#eaf7ef" stroke="#4b8b61" stroke-width="2"/>
+  <text x="84" y="1061" class="heading" fill="#366d48">SAFE: filter within Qdrant</text>
+  <text x="84" y="1100" class="body">Only authorized points enter the candidate list.</text>
+  <text x="84" y="1132" class="body muted">Private text stays out of downstream components.</text>
+
+  <rect x="825" y="1020" width="820" height="148" rx="18" fill="#fff0ef" stroke="#cf7974" stroke-width="2"/>
+  <text x="854" y="1061" class="heading" fill="#a83b3b">UNSAFE: retrieve globally, filter afterward</text>
+  <text x="854" y="1100" class="body">Private points may already reach reranking, logs, or model context.</text>
+  <text x="854" y="1132" class="body muted">Removing them later cannot undo that exposure.</text>
+
+  <text x="850" y="1230" text-anchor="middle" class="body muted">Eligibility is not relevance: vector similarity still ranks authorized points for Top-K.</text>
+</svg>

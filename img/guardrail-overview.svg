@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1370" viewBox="0 0 1600 1370" role="img" aria-labelledby="title desc">
+  <title id="title">RAG guardrails: six checks from request to answer</title>
+  <desc id="desc">A vertical RAG request flow. It validates the request, authenticates the user and loads current permissions, applies an authorization filter in Qdrant, treats retrieved passages as untrusted evidence, generates a candidate answer, and validates the output before returning it. Failed checks reject, deny, exclude unauthorized evidence, or return a safe fallback. A cache lookup occurs only after current identity and scope are known.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L10,6 L1,11" fill="none" stroke="#627487" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L10,6 L1,11" fill="none" stroke="#b74747" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L10,6 L1,11" fill="none" stroke="#3e7952" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#203246" flood-opacity="0.09"/>
+    </filter>
+    <style>
+      text { font-family: Inter, Segoe UI, Arial, sans-serif; fill: #182b3c; }
+      .muted { fill: #53677a; }
+      .small { font-size: 16px; }
+      .body { font-size: 18px; }
+      .heading { font-size: 22px; font-weight: 700; }
+      .stage { font-size: 21px; font-weight: 700; }
+      .number { font-size: 20px; font-weight: 700; fill: #ffffff; text-anchor: middle; dominant-baseline: central; }
+      .tag { font-size: 14px; font-weight: 700; letter-spacing: 0.7px; }
+      .outcome-title { font-size: 18px; font-weight: 700; }
+      .outcome-body { font-size: 15px; fill: #5d6c79; }
+      .connector { fill: none; stroke: #627487; stroke-width: 3; marker-end: url(#arrow); }
+      .fail-connector { fill: none; stroke: #b74747; stroke-width: 2.5; marker-end: url(#arrow-red); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1370" fill="#f7f9fc"/>
+
+  <text x="800" y="55" text-anchor="middle" font-size="34" font-weight="700">RAG Guardrails: Six Checks Between Request and Answer</text>
+  <text x="800" y="88" text-anchor="middle" font-size="18" class="muted">Trusted identity defines access. Retrieved text is evidence. Every answer must pass the final checks.</text>
+
+  <!-- Start -->
+  <rect x="570" y="112" width="460" height="48" rx="24" fill="#e8edf3" stroke="#a7b4c1" stroke-width="1.5"/>
+  <text x="800" y="136" text-anchor="middle" dominant-baseline="central" class="body" font-weight="700">USER REQUEST</text>
+  <path d="M800 160 V181" class="connector"/>
+
+  <!-- Stage 1 -->
+  <rect x="420" y="190" width="720" height="94" rx="18" fill="#eaf4fb" stroke="#4a86a7" stroke-width="2" filter="url(#soft-shadow)"/>
+  <circle cx="460" cy="237" r="23" fill="#397694"/>
+  <text x="460" y="237" class="number">1</text>
+  <text x="500" y="224" class="stage">Validate the request</text>
+  <text x="500" y="255" class="body muted">Text, type, length, and obvious sensitive patterns</text>
+  <rect x="1000" y="207" width="118" height="28" rx="14" fill="#d7ecf7"/>
+  <text x="1059" y="221" text-anchor="middle" dominant-baseline="central" class="tag" fill="#285f7c">PASS ↓</text>
+  <path d="M420 237 H375" class="fail-connector"/>
+  <text x="398" y="222" text-anchor="middle" class="tag" fill="#a83b3b">FAIL</text>
+  <rect x="48" y="190" width="327" height="94" rx="16" fill="#fff0ef" stroke="#cf7974" stroke-width="1.7"/>
+  <text x="72" y="226" class="outcome-title">Reject malformed input</text>
+  <text x="72" y="253" class="outcome-body">Stop before retrieval or external calls</text>
+  <path d="M800 284 V304" class="connector"/>
+
+  <!-- Stage 2 -->
+  <rect x="420" y="313" width="720" height="100" rx="18" fill="#eef0fc" stroke="#727db8" stroke-width="2" filter="url(#soft-shadow)"/>
+  <circle cx="460" cy="363" r="23" fill="#626daa"/>
+  <text x="460" y="363" class="number">2</text>
+  <text x="500" y="350" class="stage">Authenticate and load current scope</text>
+  <text x="500" y="382" class="body muted">Verified user, tenant, role, and current grants</text>
+  <rect x="1000" y="331" width="118" height="28" rx="14" fill="#dfe2f7"/>
+  <text x="1059" y="345" text-anchor="middle" dominant-baseline="central" class="tag" fill="#4d5794">PASS ↓</text>
+  <path d="M420 363 H375" class="fail-connector"/>
+  <text x="398" y="348" text-anchor="middle" class="tag" fill="#a83b3b">FAIL</text>
+  <rect x="48" y="313" width="327" height="100" rx="16" fill="#fff0ef" stroke="#cf7974" stroke-width="1.7"/>
+  <text x="72" y="351" class="outcome-title">Deny the request</text>
+  <text x="72" y="379" class="outcome-body">Identity or current scope is missing</text>
+
+  <!-- Cache note -->
+  <path d="M1140 363 H1180" fill="none" stroke="#7a6a9e" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <rect x="1180" y="303" width="370" height="202" rx="18" fill="#f1edf8" stroke="#9683b4" stroke-width="1.7"/>
+  <text x="1208" y="341" class="heading">Cache rule</text>
+  <text x="1208" y="376" class="body">
+    <tspan x="1208" dy="0">Lookup only after current identity</tspan>
+    <tspan x="1208" dy="27">and permission scope are loaded.</tspan>
+    <tspan x="1208" dy="35" class="muted">A hit still needs freshness,</tspan>
+    <tspan x="1208" dy="27" class="muted">provenance, and access checks.</tspan>
+  </text>
+
+  <path d="M800 413 V434" class="connector"/>
+
+  <!-- Stage 3 -->
+  <rect x="420" y="443" width="720" height="112" rx="18" fill="#ebf6ee" stroke="#5c9a70" stroke-width="2" filter="url(#soft-shadow)"/>
+  <circle cx="460" cy="499" r="23" fill="#4e875f"/>
+  <text x="460" y="499" class="number">3</text>
+  <text x="500" y="481" class="stage">Apply the Qdrant allow-list filter</text>
+  <text x="500" y="510" class="body muted">Tenant must match AND one access path must match:</text>
+  <text x="500" y="535" class="body muted">public • matching role • explicit user grant</text>
+  <rect x="985" y="460" width="133" height="28" rx="14" fill="#d9efdf"/>
+  <text x="1051" y="474" text-anchor="middle" dominant-baseline="central" class="tag" fill="#366d48">AUTHORIZED ↓</text>
+  <path d="M420 499 H375" class="fail-connector"/>
+  <text x="398" y="484" text-anchor="middle" class="tag" fill="#a83b3b">FAIL</text>
+  <rect x="48" y="443" width="327" height="112" rx="16" fill="#fff0ef" stroke="#cf7974" stroke-width="1.7"/>
+  <text x="72" y="483" class="outcome-title">Exclude unauthorized points</text>
+  <text x="72" y="512" class="outcome-body">Filter in Qdrant before reranking</text>
+  <path d="M800 555 V578" class="connector"/>
+
+  <!-- Stage 4 -->
+  <rect x="420" y="587" width="720" height="108" rx="18" fill="#fff4e0" stroke="#ca963a" stroke-width="2" filter="url(#soft-shadow)"/>
+  <circle cx="460" cy="641" r="23" fill="#ad7b26"/>
+  <text x="460" y="641" class="number">4</text>
+  <text x="500" y="628" class="stage">Treat retrieved chunks as untrusted evidence</text>
+  <text x="500" y="660" class="body muted">Useful facts may coexist with malicious instructions</text>
+  <rect x="988" y="604" width="130" height="28" rx="14" fill="#f5e7c6"/>
+  <text x="1053" y="618" text-anchor="middle" dominant-baseline="central" class="tag" fill="#80601d">DATA, NOT POLICY</text>
+  <path d="M800 695 V718" class="connector"/>
+
+  <!-- Stage 5 -->
+  <rect x="420" y="727" width="720" height="92" rx="18" fill="#f2edfa" stroke="#8a72b2" stroke-width="2" filter="url(#soft-shadow)"/>
+  <circle cx="460" cy="773" r="23" fill="#775e9f"/>
+  <text x="460" y="773" class="number">5</text>
+  <text x="500" y="760" class="stage">Generate a candidate answer</text>
+  <text x="500" y="791" class="body muted">Use authorized evidence; generation cannot grant access</text>
+  <rect x="1000" y="744" width="118" height="28" rx="14" fill="#e5dcf3"/>
+  <text x="1059" y="758" text-anchor="middle" dominant-baseline="central" class="tag" fill="#5e4a80">DRAFT ↓</text>
+  <path d="M800 819 V841" class="connector"/>
+
+  <!-- Stage 6 -->
+  <rect x="420" y="850" width="720" height="128" rx="18" fill="#edf2f4" stroke="#738693" stroke-width="2" filter="url(#soft-shadow)"/>
+  <circle cx="460" cy="914" r="23" fill="#627582"/>
+  <text x="460" y="914" class="number">6</text>
+  <text x="500" y="890" class="stage">Validate before returning</text>
+  <text x="500" y="922" class="body muted">Schema • citation IDs in exact context • claim support</text>
+  <rect x="1000" y="938" width="118" height="28" rx="14" fill="#dce9df"/>
+  <text x="1059" y="952" text-anchor="middle" dominant-baseline="central" class="tag" fill="#386c49">PASS ↓</text>
+  <path d="M420 914 H375" class="fail-connector"/>
+  <text x="398" y="899" text-anchor="middle" class="tag" fill="#a83b3b">FAIL</text>
+  <rect x="48" y="850" width="327" height="128" rx="16" fill="#fff0ef" stroke="#cf7974" stroke-width="1.7"/>
+  <text x="72" y="893" class="outcome-title">Discard the draft</text>
+  <text x="72" y="922" class="outcome-body">Return a safe fallback or abstain</text>
+  <text x="72" y="946" class="outcome-body">Never expose rejected answer text</text>
+
+  <path d="M800 978 V1001" fill="none" stroke="#3e7952" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <text x="831" y="994" class="tag" fill="#3e7952">PASS</text>
+
+  <!-- Accepted output -->
+  <rect x="470" y="1010" width="660" height="90" rx="20" fill="#eaf7ef" stroke="#4b8b61" stroke-width="2.2" filter="url(#soft-shadow)"/>
+  <circle cx="518" cy="1055" r="20" fill="#4b8b61"/>
+  <path d="M508 1055 L515 1062 L529 1046" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="558" y="1047" class="stage">Return a grounded answer</text>
+  <text x="558" y="1077" class="body muted">With citations that support the claims</text>
+
+  <rect x="420" y="1140" width="720" height="86" rx="17" fill="#e8edf3" stroke="#b4c0cb" stroke-width="1.5"/>
+  <text x="780" y="1174" text-anchor="middle" class="body" font-weight="700">A fast path is still safe only when it preserves these boundaries.</text>
+  <text x="780" y="1202" text-anchor="middle" class="small muted">A cache hit is not a permission grant. A citation ID is not proof of claim support.</text>
+
+  <text x="800" y="1305" text-anchor="middle" class="small muted">Each check has its own trusted input, decision, and safe failure action.</text>
+</svg>
+
+
