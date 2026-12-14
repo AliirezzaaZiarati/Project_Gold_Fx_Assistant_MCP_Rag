@@ -1,8 +1,8 @@
-version = 1
-revision = 3
-requires-python = ">=3.14"
+uv venv --prompt .venvversion = 1
+revision = 5
+requires-python = ">=3.11"
 
 [[package]]
-name = "project-4-gold-fx-assistant-mcp-rag"
+name = "venve"
 version = "0.1.0"
 source = { editable = "." }
