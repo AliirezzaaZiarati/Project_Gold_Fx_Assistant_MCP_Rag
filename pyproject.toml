@@ -1,5 +1,5 @@
 [project]
-name = "project-4-gold-fx-assistant-mcp-rag"
+name = "venve"
 version = "0.1.0"
 description = "Gold and FX price assistant using MCP and RAG"
 readme = "README.md"
