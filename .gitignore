@@ -11,3 +11,8 @@ wheels/
 
 # instructions
 CLAUDE.md
+
+# secrets
+secrets/
+client_secret_582662311848-d6ckmdkhiptrrqn093vcvukjqe02mu6k.apps.googleusercontent.com.json
+.env
