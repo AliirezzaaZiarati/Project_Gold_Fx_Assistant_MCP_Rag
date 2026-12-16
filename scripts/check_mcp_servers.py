@@ -1,6 +1,6 @@
 """Phase 0 — MCP connectivity checks for Divar MCP and Google's Gmail MCP.
 
-For each server the script records, in reports/phase-0-mcp-checks.csv:
+For each server the script records, in reports/phase-0/phase-0-mcp-checks.csv:
   1. initialize     -> reachability, server name/version, protocol version, latency
   2. tools_list     -> available tools and their read-only / destructive hints
   3. auth_probe     -> whether the server advertises OAuth (RFC 9728 metadata) and its scopes
@@ -46,7 +46,7 @@ from mcp.shared.exceptions import MCPError
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 load_dotenv(PROJECT_ROOT / ".env")
 
-REPORT_CSV = PROJECT_ROOT / "reports" / "phase-0-mcp-checks.csv"
+REPORT_CSV = PROJECT_ROOT / "reports" / "phase-0" / "phase-0-mcp-checks.csv"
 CLIENT_INFO = types.Implementation(name="gold-fx-phase0-check", version="0.1.0")
 REQUEST_TIMEOUT_S = 30.0
 CSV_CELL_LIMIT = 4000
