@@ -1,0 +1,94 @@
+# Phase 0 crawl configuration. No hardcoded values in code: everything lives here.
+crawler_version: "0.1.0"
+
+paths:
+  register_csv: docs/SOURCE_REGISTER.csv
+  raw_dir: data/raw/phase-0
+  markdown_dir: data/interim/phase-0/markdown
+  log_file: logs/phase-0/crawl.log
+  manifest_csv: reports/phase-0/crawl/phase-0-crawl-manifest.csv
+  handoff_md: reports/phase-0/crawl/phase-0-crawl-handoff.md
+  review_csv: reports/phase-0/crawl/phase-0-crawl-review.csv
+  ocr_results_csv: reports/phase-0/ocr/phase-0-ocr-results.csv
+  inspection_report: reports/phase-0/crawl/phase-0-register-inspection.md
+
+# Real header of docs/SOURCE_REGISTER.csv (verified 2026-12-18).
+register_columns:
+  source_id: source_id
+  url: url
+  publisher: owner
+  purpose: purpose
+  content_type: content_type
+  pdf_type: pdf_type
+  access_route: access_route
+  permission_status: permission_status
+  permission_evidence: permission_evidence
+  check_date: check_date
+
+values:
+  content_types: [html, image, doc, pdf]
+  pdf_type_scanned: image     # pdf_type value meaning "scanned PDF, needs OCR"
+  pdf_type_text: ""           # empty pdf_type on a pdf row means text PDF
+  approved_status: approved
+  rate_purpose: rate          # rows with this purpose are skipped by default
+  crawl_route: crawl          # rows with other routes (e.g. snapshot) are reported, not crawled
+
+http:
+  user_agent: "GoldFxAssistantBootcampCrawler/0.1 (educational project)"
+  timeout_s: 30
+  max_retries: 3
+  backoff_factor: 1.0
+  min_delay_per_domain_s: 2.0
+
+run:
+  default_workers: 1
+  max_workers: 3
+
+html:
+  min_chars: 200
+  default_exclude_selectors: ["script", "style", "noscript", "iframe", "nav", "footer", "aside", ".share", ".related"]
+  title_separators: [" | ", " - "]   # used only to strip the site name from <title>
+  noise_phrases: []                  # filled after visual review (step 2)
+  # Per domain, selectors verified on real pages on 2026-12-18:
+  #   main_selectors: tried in order, first match wins (layer 1)
+  #   title_selector: optional CSS selector for the title element
+  domains:
+    www.estjt.ir:
+      main_selectors: ["main .content .text"]
+      title_selector: "main .content h1, main h1"
+      exclude_selectors: [".wp-video", "video", ".tags", ".related-post", ".comments-single", ".socials"]
+    www.tgju.org:
+      # NOTE: .news-article-single-content is a tgju class (news pages), not estjt.
+      main_selectors: [".news-article-single-content", ".terms-section"]
+      title_selector: "h1.news-article-title, h1.page-title"
+      exclude_selectors: [".social-share", ".news-article-source", ".news-next-prev", ".tgju-comment"]
+
+image:
+  min_width: 300
+  min_height: 300
+  max_images_per_source: 30
+  skip_url_patterns: [logo, icon, banner, avatar, sprite, ".svg", ".gif"]
+  # Per domain: CSS selector of the element holding the article/notice images
+  # (verified on real estjt pages 2026-12-18). If missing or not found, the crawler
+  # falls back to <main>, then <body>, and marks the row needs_review.
+  domains:
+    www.estjt.ir:
+      container_selector: "main .content .text"
+    www.tgju.org:
+      container_selector: null
+
+pdf:
+  render_dpi: 200
+  min_chars_per_page: 80
+  max_presentation_form_ratio: 0.2   # U+FE70-U+FEFF share: Arabic presentation forms (garbled text layer)
+  max_replacement_char_ratio: 0.01   # U+FFFD share
+  page_marker: "<!-- page: {n} -->"  # inserted between pages in text PDFs
+
+doc:
+  min_chars: 80
+  use_word_com: true                 # Windows only: convert legacy .doc via Word (pywin32)
+  libreoffice_executable: libreoffice    # fallback: LibreOffice headless, must be on PATH
+  conversion_timeout_s: 120
+
+ocr:
+  min_chars: 50   # total OCR chars below this -> needs_review

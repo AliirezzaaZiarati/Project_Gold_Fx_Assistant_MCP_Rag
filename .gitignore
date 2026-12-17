@@ -16,3 +16,8 @@ CLAUDE.md
 secrets/
 client_secret_582662311848-d6ckmdkhiptrrqn093vcvukjqe02mu6k.apps.googleusercontent.com.json
 .env
+
+# phase 0 crawl outputs (reproducible from scripts + manifest)
+data/raw/
+data/interim/
+logs/

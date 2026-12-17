@@ -1,0 +1,18 @@
+# Phase 0 crawl dependencies (run on Windows; OCR step needs Windows).
+# Ranges are lower bounds; after the first successful install run
+# `pip freeze > requirements.lock.txt` and pin from that file.
+requests>=2.32
+beautifulsoup4>=4.12
+lxml>=5.2
+markdownify>=0.13
+trafilatura>=1.12
+mammoth>=1.8
+pymupdf>=1.24
+pymupdf4llm>=0.0.17
+pillow>=10.4
+pyyaml>=6.0
+pytest>=8.0
+# Optional, Windows only: legacy .doc conversion through Word COM
+pywin32>=306; sys_platform == "win32"
+# Windows only: OCR step (needs the 3 OneOCR files in ~/.config/oneocr)
+oneocr; sys_platform == "win32"
