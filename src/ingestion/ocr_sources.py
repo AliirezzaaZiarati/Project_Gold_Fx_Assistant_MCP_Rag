@@ -15,18 +15,26 @@ Usage:
     python -m src.ingestion.ocr_sources
     python -m src.ingestion.ocr_sources --only-id estjt-rag-006 --force
 """
+
 from __future__ import annotations
 
 import argparse
 import csv
 import logging
+from collections.abc import Callable
 from io import StringIO
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
 
 import yaml
 
-from .crawlers.common import IMAGE_EXTENSIONS, configure_logging, load_config, sha256_text, write_text_atomic
+from .crawlers.common import (
+    IMAGE_EXTENSIONS,
+    configure_logging,
+    load_config,
+    sha256_text,
+    write_text_atomic,
+)
 
 LOGGER = logging.getLogger(__name__)
 
@@ -60,7 +68,9 @@ def build_ocr_engine() -> OcrFn:
 def list_images(raw_dir: Path) -> list[Path]:
     """Image files of a source (``images`` and ``pages`` folders), in name order."""
     return sorted(
-        path for folder in ASSET_FOLDERS for path in (raw_dir / folder).glob("*")
+        path
+        for folder in ASSET_FOLDERS
+        for path in (raw_dir / folder).glob("*")
         if path.suffix.lower() in IMAGE_EXTENSIONS
     )
 
@@ -71,7 +81,9 @@ def split_markdown(path: Path) -> tuple[dict[str, Any], str]:
     return yaml.safe_load(front), body
 
 
-def ocr_images(images: list[Path], ocr_fn: OcrFn) -> tuple[list[tuple[str, str]], list[str]]:
+def ocr_images(
+    images: list[Path], ocr_fn: OcrFn
+) -> tuple[list[tuple[str, str]], list[str]]:
     """OCR each image; one bad image never stops the others.
 
     Returns:
@@ -82,18 +94,22 @@ def ocr_images(images: list[Path], ocr_fn: OcrFn) -> tuple[list[tuple[str, str]]
     for image in images:
         try:
             texts.append((image.name, ocr_fn(image).strip()))
-        except Exception as error:
+        except Exception as error:  # noqa: BLE001
             failures.append(f"{image.name}: {type(error).__name__}: {error}")
     return texts, failures
 
 
-def write_ocr_markdown(md_path: Path, front: dict[str, Any], texts: list[tuple[str, str]]) -> None:
+def write_ocr_markdown(
+    md_path: Path, front: dict[str, Any], texts: list[tuple[str, str]]
+) -> None:
     """Rewrite the stub with OCR text, ``ocr_status: done`` and a new content hash."""
     body = "\n\n".join(f"<!-- image: {name} -->\n\n{text}" for name, text in texts)
     if front.get("source_title"):
         body = f"# {front['source_title']}\n\n{body}"
     body = body.strip() + "\n"
-    front.update(ocr_status="done", extraction_method=OCR_METHOD, content_hash=sha256_text(body))
+    front.update(
+        ocr_status="done", extraction_method=OCR_METHOD, content_hash=sha256_text(body)
+    )
     dumped = yaml.safe_dump(front, allow_unicode=True, sort_keys=False, width=1_000_000)
     write_text_atomic(md_path, f"---\n{dumped}---\n\n{body}")
 
@@ -110,8 +126,13 @@ def process_row(
         ``failed_no_stub``, ``failed_no_images``, ``failed_ocr`` (every image
         raised), ``failed_empty_text``.
     """
-    def result(status: str, n_images: int = 0, n_chars: int = 0, message: str = "") -> dict[str, Any]:
-        return dict(zip(RESULT_COLUMNS, (row["source_id"], status, n_images, n_chars, message)))
+
+    def result(
+        status: str, n_images: int = 0, n_chars: int = 0, message: str = ""
+    ) -> dict[str, Any]:
+        return dict(
+            zip(RESULT_COLUMNS, (row["source_id"], status, n_images, n_chars, message))
+        )
 
     md_path = Path(row["md_path"])
     if not md_path.is_file():
@@ -132,7 +153,9 @@ def process_row(
     notes = list(failures)
     if n_chars < cfg["ocr"]["min_chars"]:
         notes.append(f"little text ({n_chars} chars)")
-    return result("needs_review" if notes else "ok", len(images), n_chars, "; ".join(notes))
+    return result(
+        "needs_review" if notes else "ok", len(images), n_chars, "; ".join(notes)
+    )
 
 
 def load_results(path: Path) -> dict[str, dict[str, str]]:
@@ -162,26 +185,36 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="OCR the saved images into Markdown.")
     parser.add_argument("--config", type=Path, default=Path("config/crawl_config.yaml"))
     parser.add_argument("--only-id", action="append", default=[])
-    parser.add_argument("--force", action="store_true", help="Redo rows already OCR-ed.")
+    parser.add_argument(
+        "--force", action="store_true", help="Redo rows already OCR-ed."
+    )
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args(argv)
 
     cfg = load_config(args.config)
     configure_logging(Path(cfg["paths"]["log_file"]).with_name("ocr.log"))
-    with Path(cfg["paths"]["manifest_csv"]).open(encoding="utf-8-sig", newline="") as handle:
+    with Path(cfg["paths"]["manifest_csv"]).open(
+        encoding="utf-8-sig", newline=""
+    ) as handle:
         rows = [r for r in csv.DictReader(handle) if r["status"] == PENDING_STATUS]
     if args.only_id:
         rows = [r for r in rows if r["source_id"] in set(args.only_id)]
     if args.dry_run:
         print(f"{len(rows)} rows to OCR:")
         for row in rows:
-            print(f"  {row['source_id']:18} {len(list_images(Path(row['raw_dir'])))} images")
+            print(
+                f"  {row['source_id']:18} {len(list_images(Path(row['raw_dir'])))} images"
+            )
         return 0
 
     try:
         ocr_fn = build_ocr_engine()
-    except Exception as error:
-        LOGGER.error("Cannot load OneOCR (%s: %s). Check the 3 files in ~/.config/oneocr.", type(error).__name__, error)
+    except Exception as error:  # noqa: BLE001
+        LOGGER.error(
+            "Cannot load OneOCR (%s: %s). Check the 3 files in ~/.config/oneocr.",
+            type(error).__name__,
+            error,
+        )
         return 2
 
     results_path = Path(cfg["paths"]["ocr_results_csv"])
@@ -192,11 +225,24 @@ def main(argv: list[str] | None = None) -> int:
             result = process_row(row, ocr_fn, cfg, args.force)
         except Exception as error:  # keep the batch alive
             LOGGER.exception("%s: unexpected error", row["source_id"])
-            result = dict(zip(RESULT_COLUMNS, (row["source_id"], "failed_unexpected", 0, 0, f"{type(error).__name__}: {error}")))
+            result = dict(
+                zip(
+                    RESULT_COLUMNS,
+                    (
+                        row["source_id"],
+                        "failed_unexpected",
+                        0,
+                        0,
+                        f"{type(error).__name__}: {error}",
+                    ),
+                )
+            )
         if result is None:
             LOGGER.info("%s: already OCR-ed, skipped", row["source_id"])
             continue
-        LOGGER.info("%s -> %s %s", result["source_id"], result["status"], result["message"])
+        LOGGER.info(
+            "%s -> %s %s", result["source_id"], result["status"], result["message"]
+        )
         merged[result["source_id"]] = result
         new_rows.append(result)
     write_results(results_path, merged)
