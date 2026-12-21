@@ -12,6 +12,16 @@ wheels/
 # instructions
 CLAUDE.md
 
+# Claude (keep in backup)
+.Claude/
+
+# gitnexus for graphing the codebase
+.gitnexus/
+
+# ruff
+.ruff_cache
+
+
 # secrets
 secrets/
 client_secret_582662311848-d6ckmdkhiptrrqn093vcvukjqe02mu6k.apps.googleusercontent.com.json

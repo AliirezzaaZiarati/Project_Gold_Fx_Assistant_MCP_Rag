@@ -1,0 +1,433 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-002",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 5867647580280827413,
+    "filename": "estjt-rag-002.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/groups/0"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-002",
+        "source_uri": "https://www.estjt.ir/wp-content/uploads/2022/12/Dastoorolamale-Tamdide-Parvane-kasb.doc",
+        "canonical_url": "https://www.estjt.ir/wp-content/uploads/2022/12/Dastoorolamale-Tamdide-Parvane-kasb.doc",
+        "source_title": "مدارك مورد نياز جهت تمديد جواز",
+        "source_type": "doc",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:39:37+03:30",
+        "published_at": null,
+        "content_hash": "d0a27353a41bf270221820276c9ae236a5e26ff69af6d3c709406dd692df7c9a",
+        "raw_sha256": "52f323bfdd971707249691ebb9bdc6a59ad6d3a6d1eafafd7d896cce04fe8b9d",
+        "extraction_method": "mammoth_via_libreoffice",
+        "ocr_status": "not_needed",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/1"
+        },
+        {
+          "cref": "#/texts/2"
+        },
+        {
+          "cref": "#/texts/3"
+        },
+        {
+          "cref": "#/texts/4"
+        },
+        {
+          "cref": "#/texts/5"
+        },
+        {
+          "cref": "#/texts/6"
+        },
+        {
+          "cref": "#/texts/7"
+        },
+        {
+          "cref": "#/texts/8"
+        },
+        {
+          "cref": "#/texts/9"
+        },
+        {
+          "cref": "#/texts/10"
+        },
+        {
+          "cref": "#/texts/11"
+        },
+        {
+          "cref": "#/texts/12"
+        },
+        {
+          "cref": "#/texts/13"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "مدارک مورد نیاز جهت تمدید جواز",
+      "text": "مدارک مورد نیاز جهت تمدید جواز"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          21,
+          21
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "کپی برابر اصل شده تمام صفحات شناسنامه (در صورت تعویض شناسنامه)",
+      "text": "کپی برابر اصل شده تمام صفحات شناسنامه (در صورت تعویض شناسنامه)",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          23,
+          23
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "کپی برابر اصل شده کارت ملی و کارت پایان خدمت (در صورت تعویض کارت ملی و پایان خدمت)",
+      "text": "کپی برابر اصل شده کارت ملی و کارت پایان خدمت (در صورت تعویض کارت ملی و پایان خدمت)",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          25,
+          25
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "مدرک تحصیلی",
+      "text": "مدرک تحصیلی",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          27,
+          27
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "۲ قطعه عکس رنگی ۴×۳ زمینه روشن بدون کراوات",
+      "text": "۲ قطعه عکس رنگی ۴×۳ زمینه روشن بدون کراوات",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          29,
+          29
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "تاییدیه کد پستی از اداره پست (تاریخ سال جاری)",
+      "text": "تاییدیه کد پستی از اداره پست (تاریخ سال جاری)",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          31,
+          31
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "تحویل اصل جواز و کارت مباشرت قبلی به اتحادیه",
+      "text": "تحویل اصل جواز و کارت مباشرت قبلی به اتحادیه",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          33,
+          33
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ],
+        "goldfx__incomplete": true
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "پرداخت حق عضویت سالانه به مبلغ",
+      "text": "پرداخت حق عضویت سالانه به مبلغ",
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          35,
+          35
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "کپی برابراصل شده از سند مالکیت و بنچاق یا اجاره نامه سرقفلی و صلح‌نامه محضری یا رسید پرداخت اجاره",
+      "text": "کپی برابراصل شده از سند مالکیت و بنچاق یا اجاره نامه سرقفلی و صلح‌نامه محضری یا رسید پرداخت اجاره",
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          37,
+          37
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "نمونه فاکتور مغازه",
+      "text": "نمونه فاکتور مغازه",
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          39,
+          39
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "رضایت نامه شریک، محضری و جدید در صورت داشتن شریک و یا تغییر شریک به همراه یک قطعه عکس شریک",
+      "text": "رضایت نامه شریک، محضری و جدید در صورت داشتن شریک و یا تغییر شریک به همراه یک قطعه عکس شریک",
+      "enumerated": true,
+      "marker": "10."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          41,
+          41
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "ارائه گواهی آموزش پیش نیاز پروانه کسب (توضیحات کامل در مراجعه حضوری)",
+      "text": "ارائه گواهی آموزش پیش نیاز پروانه کسب (توضیحات کامل در مراجعه حضوری)",
+      "enumerated": true,
+      "marker": "11."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          43,
+          43
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "ارائه اظهارنامه مالیاتی فقط بنام صاحب پرونده که با کد پستی واحد صنفی مطابقت داشته باشد",
+      "text": "ارائه اظهارنامه مالیاتی فقط بنام صاحب پرونده که با کد پستی واحد صنفی مطابقت داشته باشد",
+      "enumerated": true,
+      "marker": "12."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          45,
+          45
+        ],
+        "goldfx__section_path": [
+          "مدارک مورد نیاز جهت تمدید جواز"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "همراه داشتن سیم کارت به نام صاحب پرونده و کارت بانکی با رمز دوم فعال",
+      "text": "همراه داشتن سیم کارت به نام صاحب پرونده و کارت بانکی با رمز دوم فعال",
+      "enumerated": true,
+      "marker": "13."
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

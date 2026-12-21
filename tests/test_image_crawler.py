@@ -101,7 +101,7 @@ def test_save_images_keeps_valid_unique_large_enough(cfg: dict, tmp_path: Path, 
     }
 
     def fake_download(session, url, dest_dir, limiter, filename=None, chunk_size=0):
-        content, kind = blobs[url]
+        content, _kind = blobs[url]
         path = Path(dest_dir) / "candidate.bin"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(content)

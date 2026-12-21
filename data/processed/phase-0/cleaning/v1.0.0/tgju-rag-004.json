@@ -1,0 +1,1255 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "tgju-rag-004",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 7670132693833146343,
+    "filename": "tgju-rag-004.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/8"
+      },
+      {
+        "cref": "#/texts/9"
+      },
+      {
+        "cref": "#/texts/10"
+      },
+      {
+        "cref": "#/texts/11"
+      },
+      {
+        "cref": "#/texts/12"
+      },
+      {
+        "cref": "#/texts/13"
+      },
+      {
+        "cref": "#/texts/14"
+      },
+      {
+        "cref": "#/texts/15"
+      },
+      {
+        "cref": "#/texts/16"
+      },
+      {
+        "cref": "#/texts/17"
+      },
+      {
+        "cref": "#/texts/18"
+      },
+      {
+        "cref": "#/texts/19"
+      },
+      {
+        "cref": "#/texts/20"
+      },
+      {
+        "cref": "#/texts/21"
+      },
+      {
+        "cref": "#/texts/22"
+      },
+      {
+        "cref": "#/texts/23"
+      },
+      {
+        "cref": "#/texts/24"
+      },
+      {
+        "cref": "#/texts/25"
+      },
+      {
+        "cref": "#/texts/26"
+      },
+      {
+        "cref": "#/texts/27"
+      },
+      {
+        "cref": "#/texts/28"
+      },
+      {
+        "cref": "#/texts/29"
+      },
+      {
+        "cref": "#/texts/30"
+      },
+      {
+        "cref": "#/texts/31"
+      },
+      {
+        "cref": "#/texts/32"
+      },
+      {
+        "cref": "#/texts/33"
+      },
+      {
+        "cref": "#/texts/34"
+      },
+      {
+        "cref": "#/texts/35"
+      },
+      {
+        "cref": "#/texts/36"
+      },
+      {
+        "cref": "#/texts/37"
+      },
+      {
+        "cref": "#/texts/38"
+      },
+      {
+        "cref": "#/texts/39"
+      },
+      {
+        "cref": "#/texts/40"
+      },
+      {
+        "cref": "#/texts/41"
+      },
+      {
+        "cref": "#/texts/42"
+      },
+      {
+        "cref": "#/texts/43"
+      },
+      {
+        "cref": "#/texts/44"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "tgju-rag-004",
+        "source_uri": "https://www.tgju.org/news/2781/%D9%81%D8%B1%D9%85%D9%88%D9%84-%D9%87%D8%A7%DB%8C-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B7%D9%84%D8%A7-%D9%88-%D8%B3%DA%A9%D9%87",
+        "canonical_url": "https://www.tgju.org/news/2781/فرمول-های-محاسبه-قیمت-های-طلا-و-سکه",
+        "source_title": "فرمول های محاسبه قیمت های طلا و سکه",
+        "source_type": "html",
+        "publisher": "TGJU (tgju.org)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:43:08+03:30",
+        "published_at": "2014-10-17 01:28:57",
+        "content_hash": "50f47cc7a1dea1bb6da34c6fff913024aefea8d51282280bacff526f0b03e375",
+        "raw_sha256": null,
+        "extraction_method": "css_selector",
+        "ocr_status": "not_needed",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/2"
+        },
+        {
+          "cref": "#/texts/3"
+        },
+        {
+          "cref": "#/texts/4"
+        },
+        {
+          "cref": "#/texts/5"
+        },
+        {
+          "cref": "#/texts/6"
+        },
+        {
+          "cref": "#/texts/7"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه"
+        ]
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+      "text": "فرمول‌های محاسبه قیمت‌های طلا و سکه"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          21,
+          21
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "برای محاسبه قیمت طلا در ایران از انس (اونس) جهانی از فرمول‌های زیر استفاده نمایید:",
+      "text": "برای محاسبه قیمت طلا در ایران از انس (اونس) جهانی از فرمول‌های زیر استفاده نمایید:"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          23,
+          23
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "یک اونس طلا = ۳۱.۱۰۳۴۳۱ گرم با عیار (۹۹۹.۹) که عیار (۲۴) هم خوانده می‌شود.",
+      "text": "یک اونس طلا = ۳۱.۱۰۳۴۳۱ گرم با عیار (۹۹۹.۹) که عیار (۲۴) هم خوانده می‌شود.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          25,
+          25
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "یک مثقال طلا = ۴.۶۰۸ گرم می‌باشد.",
+      "text": "یک مثقال طلا = ۴.۶۰۸ گرم می‌باشد.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          27,
+          27
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "مظنه طلا در ایران (که بر سر زبان‌ها می‌باشد) یعنی قیمت ۴.۶۰۸ گرم طلای ۱۷ عیار یا (۷۰۵)",
+      "text": "مظنه طلا در ایران (که بر سر زبان‌ها می‌باشد) یعنی قیمت ۴.۶۰۸ گرم طلای ۱۷ عیار یا (۷۰۵)",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          29,
+          29
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "سکه تمام بهار آزادی (قدیمی و طرح امام) عیار (۲۱.۶) می‌باشد یا همان عیار (۹۰۰) که عیار ۲۲ هم خوانده می‌شود وزن هر سکه (۸.۱۳۳) گرم می‌باشد.",
+      "text": "سکه تمام بهار آزادی (قدیمی و طرح امام) عیار (۲۱.۶) می‌باشد یا همان عیار (۹۰۰) که عیار ۲۲ هم خوانده می‌شود وزن هر سکه (۸.۱۳۳) گرم می‌باشد.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          31,
+          31
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "سکه نیم بهار آزادی (وزن ۴.۰۶۶۵ گرم عیار ۹۰۰)",
+      "text": "سکه نیم بهار آزادی (وزن ۴.۰۶۶۵ گرم عیار ۹۰۰)",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          33,
+          33
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "سکه ربع بهار آزادی (وزن ۲.۰۳۲۲۵ عیار ۹۰۰)",
+      "text": "سکه ربع بهار آزادی (وزن ۲.۰۳۲۲۵ عیار ۹۰۰)",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          35,
+          35
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۱"
+        ]
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "فرمول ۱",
+      "text": "فرمول ۱",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          36,
+          36
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۱"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "به دست آوردن مظنه طلای ایران از طریق اونس جهانی:",
+      "text": "به دست آوردن مظنه طلای ایران از طریق اونس جهانی:"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          38,
+          38
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۱"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "قیمت یک اونس طلا × قیمت یک دلار ÷ ۹.۵۷۴۲ = مظنه طلای ایران (قیمت ۴.۶۰۸ گرم طلای ۱۷ عیار یا (۷۰۵))",
+      "text": "قیمت یک اونس طلا × قیمت یک دلار ÷ ۹.۵۷۴۲ = مظنه طلای ایران (قیمت ۴.۶۰۸ گرم طلای ۱۷ عیار یا (۷۰۵))"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          40,
+          40
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۱"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مثال",
+      "text": "مثال"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          41,
+          41
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۱"
+        ],
+        "goldfx__context": [
+          "historical_example"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "قیمت یک اونس طلا ۶۱۴.۲ دلار - قیمت یک دلار ۹۱۵ تومان مظنه چقدر می‌شود",
+      "text": "قیمت یک اونس طلا ۶۱۴.۲ دلار - قیمت یک دلار ۹۱۵ تومان مظنه چقدر می‌شود"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          43,
+          43
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۱"
+        ],
+        "goldfx__context": [
+          "historical_example"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۶۱۴.۲ دلار × ۹۱۵ تومان ÷ ۹.۵۷۴۲ = ۵۸۶۹۸ تومان (مظنه ایران) عیار ۱۷ یا ۷۰۵.",
+      "text": "۶۱۴.۲ دلار × ۹۱۵ تومان ÷ ۹.۵۷۴۲ = ۵۸۶۹۸ تومان (مظنه ایران) عیار ۱۷ یا ۷۰۵."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          45,
+          45
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۲"
+        ]
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "فرمول ۲",
+      "text": "فرمول ۲",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          46,
+          46
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۲"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "به دست آوردن قیمت سکه تمام از طریق اونس جهانی",
+      "text": "به دست آوردن قیمت سکه تمام از طریق اونس جهانی"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          48,
+          48
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۲"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "قیمت یک اونس طلا × قیمت یک دلار ÷ ۴.۲۴۹۲۷ = قیمت یک عدد سکه تمام.",
+      "text": "قیمت یک اونس طلا × قیمت یک دلار ÷ ۴.۲۴۹۲۷ = قیمت یک عدد سکه تمام."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          50,
+          50
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۲"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مثال:",
+      "text": "مثال:"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          51,
+          51
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۲"
+        ],
+        "goldfx__context": [
+          "historical_example"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۶۱۴.۲ دلار × ۹۱۵ تومان ÷ ۴.۲۴۹۲۷ = ۱۳۲۲۵۶ تومان (قیمت یک عدد سکه تمام بهار آزادی)",
+      "text": "۶۱۴.۲ دلار × ۹۱۵ تومان ÷ ۴.۲۴۹۲۷ = ۱۳۲۲۵۶ تومان (قیمت یک عدد سکه تمام بهار آزادی)"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          52,
+          52
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۲"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "برای به دست آوردن یک مثقال (۴.۶۰۸ گرم) طلای ۱۸ (۷۵۰) عیار از اونس جهانی.",
+      "text": "برای به دست آوردن یک مثقال (۴.۶۰۸ گرم) طلای ۱۸ (۷۵۰) عیار از اونس جهانی."
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          54,
+          54
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۳"
+        ]
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "فرمول ۳",
+      "text": "فرمول ۳",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          55,
+          55
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۳"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "قیمت یک اونس طلا × قیمت یک دلار ÷ ۸.۹۹۹ = قیمت یک مثقال (۴.۶۰۸ گرم) طلای ۱۸ (۷۵۰) عیار.",
+      "text": "قیمت یک اونس طلا × قیمت یک دلار ÷ ۸.۹۹۹ = قیمت یک مثقال (۴.۶۰۸ گرم) طلای ۱۸ (۷۵۰) عیار."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          57,
+          57
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۳"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مثال:",
+      "text": "مثال:"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          58,
+          58
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۳"
+        ],
+        "goldfx__context": [
+          "historical_example"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۶۴۲ دلار × ۹۱۵ تومان ÷ ۸.۹۹۹ = ۶۵۲۷۷ تومان قیمت یک مثقال (۴.۶۰۸ گرم) طلای ۱۸ (۷۵۰) عیار از اونس جهانی.",
+      "text": "۶۴۲ دلار × ۹۱۵ تومان ÷ ۸.۹۹۹ = ۶۵۲۷۷ تومان قیمت یک مثقال (۴.۶۰۸ گرم) طلای ۱۸ (۷۵۰) عیار از اونس جهانی."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          60,
+          60
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۴"
+        ]
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "فرمول ۴",
+      "text": "فرمول ۴",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          61,
+          61
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۴"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "قیمت یک مثقال (۴.۶۰۸ گرم) طلای ۱۸ (۷۵۰) عیار که در فرمول ۳ به دست آورده‌ایم را تقسیم بر ۴.۶۰۸ کنیم = قیمت یک گرم طلای ۱۸ (۷۵۰) عیار.",
+      "text": "قیمت یک مثقال (۴.۶۰۸ گرم) طلای ۱۸ (۷۵۰) عیار که در فرمول ۳ به دست آورده‌ایم را تقسیم بر ۴.۶۰۸ کنیم = قیمت یک گرم طلای ۱۸ (۷۵۰) عیار."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          63,
+          63
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۴"
+        ],
+        "goldfx__context": [
+          "historical_example"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مثال: ۶۵۲۷۷ ÷ ۴.۶۰۸ = ۱۴۱۶۶ تومان قیمت یک گرم طلای ۱۸ (۷۵۰) عیار.",
+      "text": "مثال: ۶۵۲۷۷ ÷ ۴.۶۰۸ = ۱۴۱۶۶ تومان قیمت یک گرم طلای ۱۸ (۷۵۰) عیار."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          65,
+          65
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۵"
+        ]
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "فرمول ۵",
+      "text": "فرمول ۵",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          66,
+          66
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۵"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "دوستان دقت کنید شما وقتی که به بازار طلا زنگ می‌زنید تا قیمت بگیرید قیمت مظنه را به شما می‌گویند یعنی قیمت (۴.۶۰۸ گرم) طلای ۱۷ (۷۰۵) عیار را. حال اگر شما بخواهید قیمت یک گرم طلا با هر عیاری را به دست آورید از روی مظنه گرفته شده بدین طریق عمل نمایید.",
+      "text": "دوستان دقت کنید شما وقتی که به بازار طلا زنگ می‌زنید تا قیمت بگیرید قیمت مظنه را به شما می‌گویند یعنی قیمت (۴.۶۰۸ گرم) طلای ۱۷ (۷۰۵) عیار را. حال اگر شما بخواهید قیمت یک گرم طلا با هر عیاری را به دست آورید از روی مظنه گرفته شده بدین طریق عمل نمایید."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          68,
+          68
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۵"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مظنه ۱۷ (۷۰۵) ÷ ۴.۶۰۸ ÷ ۷۰۵ × (هر عیاری) = قیمت یک گرم طلا با هر عیاری.",
+      "text": "مظنه ۱۷ (۷۰۵) ÷ ۴.۶۰۸ ÷ ۷۰۵ × (هر عیاری) = قیمت یک گرم طلا با هر عیاری."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          70,
+          70
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۵"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مثال:",
+      "text": "مثال:"
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          71,
+          71
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۵"
+        ],
+        "goldfx__context": [
+          "historical_example"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "قیمت یک گرم طلا با عیار ۹۲۵ از روی مظنه ۶۱۳۵۵ تومان چقدر می‌شود.",
+      "text": "قیمت یک گرم طلا با عیار ۹۲۵ از روی مظنه ۶۱۳۵۵ تومان چقدر می‌شود."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          73,
+          73
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول ۵"
+        ],
+        "goldfx__context": [
+          "historical_example"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۶۱۳۵۵ تومان ÷ ۴.۶۰۸ ÷ ۷۰۵ × ۹۲۵ = ۱۷۴۷۰ تومان قیمت یک گرم طلا با عیار ۹۲۵ از روی مظنه ایران.",
+      "text": "۶۱۳۵۵ تومان ÷ ۴.۶۰۸ ÷ ۷۰۵ × ۹۲۵ = ۱۷۴۷۰ تومان قیمت یک گرم طلا با عیار ۹۲۵ از روی مظنه ایران."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          75,
+          75
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول بسیار مهم ۶"
+        ]
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "فرمول بسیار مهم ۶",
+      "text": "فرمول بسیار مهم ۶",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          76,
+          76
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول بسیار مهم ۶"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "هنگام خرید اول از همه خودتان با فرمول شماره ۱ مظنه را از انس (اونس) جهانی حساب کنید بعد مظنه ایران را از چند مغازه در بازار بپرسید و با قیمت مظنه خود مقایسه کنید و اختلاف تشخیص دهید و بعد مبادرت به خرید نمایید.",
+      "text": "هنگام خرید اول از همه خودتان با فرمول شماره ۱ مظنه را از انس (اونس) جهانی حساب کنید بعد مظنه ایران را از چند مغازه در بازار بپرسید و با قیمت مظنه خود مقایسه کنید و اختلاف تشخیص دهید و بعد مبادرت به خرید نمایید."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          78,
+          78
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول بسیار مهم ۶"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مبلغ پولتان ÷ مظنه روز × ۴.۶۰۸ × ۷۰۵ ÷ عیار (شمش طلا یا طلای آب‌شده) = مقدار (وزن) طلای خرید شده با پول موجود و عیار مشخص (شمش طلا یا آب‌شده).",
+      "text": "مبلغ پولتان ÷ مظنه روز × ۴.۶۰۸ × ۷۰۵ ÷ عیار (شمش طلا یا طلای آب‌شده) = مقدار (وزن) طلای خرید شده با پول موجود و عیار مشخص (شمش طلا یا آب‌شده)."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          80,
+          80
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول بسیار مهم ۶"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مثال:",
+      "text": "مثال:"
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          81,
+          81
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول بسیار مهم ۶"
+        ],
+        "goldfx__context": [
+          "historical_example"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۷۰۰۰۰۰۰ تومان پول داریم (برای خرید) مظنه روز ۶۱۰۰۰ تومان مغازه‌دار برای فروش طلای آب‌شده با عیار ۹۳۵ دارد با مبلغ فوق چند گرم طلای آب‌شده با عیار (۹۳۵) روی مظنه ۶۱۰۰۰ تومان باید به ما بدهد.",
+      "text": "۷۰۰۰۰۰۰ تومان پول داریم (برای خرید) مظنه روز ۶۱۰۰۰ تومان مغازه‌دار برای فروش طلای آب‌شده با عیار ۹۳۵ دارد با مبلغ فوق چند گرم طلای آب‌شده با عیار (۹۳۵) روی مظنه ۶۱۰۰۰ تومان باید به ما بدهد."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          82,
+          82
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول بسیار مهم ۶"
+        ],
+        "goldfx__context": [
+          "historical_example"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۷۰۰۰۰۰۰ تومان ÷ ۶۱۰۰۰ تومان × ۴.۶۰۸ × ۷۰۵ ÷ ۹۳۵ = ۳۹۸.۷۰۰ گرم طلای آب‌شده با عیار ۹۳۵ باید بگیرید.",
+      "text": "۷۰۰۰۰۰۰ تومان ÷ ۶۱۰۰۰ تومان × ۴.۶۰۸ × ۷۰۵ ÷ ۹۳۵ = ۳۹۸.۷۰۰ گرم طلای آب‌شده با عیار ۹۳۵ باید بگیرید."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          84,
+          84
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول بسیار مهم ۷"
+        ]
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "فرمول بسیار مهم ۷",
+      "text": "فرمول بسیار مهم ۷",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          85,
+          85
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول بسیار مهم ۷"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "هنگام فروش هم اول از همه خودتان با فرمول شماره ۱ مظنه را از انس (اونس) جهانی حساب کنید بعد مظنه ایران را از چند مغازه در بازار بپرسید و با قیمت مظنه خود مقایسه کنید و اختلاف را تشخیص دهید و بعد مبادرت به فروش نمایید.",
+      "text": "هنگام فروش هم اول از همه خودتان با فرمول شماره ۱ مظنه را از انس (اونس) جهانی حساب کنید بعد مظنه ایران را از چند مغازه در بازار بپرسید و با قیمت مظنه خود مقایسه کنید و اختلاف را تشخیص دهید و بعد مبادرت به فروش نمایید."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          87,
+          87
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول بسیار مهم ۷"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مقدار (وزن) طلایتان × مظنه روز ÷ ۴.۶۰۸ ÷ ۷۰۵ × عیار (شمش یا آب‌شده) = مبلغ (پول) طلای شما که موقع فروش باید بگیرید.",
+      "text": "مقدار (وزن) طلایتان × مظنه روز ÷ ۴.۶۰۸ ÷ ۷۰۵ × عیار (شمش یا آب‌شده) = مبلغ (پول) طلای شما که موقع فروش باید بگیرید."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          89,
+          89
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول بسیار مهم ۷"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مثال:",
+      "text": "مثال:"
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          90,
+          90
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول بسیار مهم ۷"
+        ],
+        "goldfx__context": [
+          "historical_example"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۳۹۸.۷ گرم طلای آب‌شده با عیار (۹۳۵) داریم مظنه روز هم ۶۵۰۰۰ تومان موقع فروش چقدر پول از مغازه‌دار بگیریم.",
+      "text": "۳۹۸.۷ گرم طلای آب‌شده با عیار (۹۳۵) داریم مظنه روز هم ۶۵۰۰۰ تومان موقع فروش چقدر پول از مغازه‌دار بگیریم."
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          92,
+          92
+        ],
+        "goldfx__section_path": [
+          "فرمول‌های محاسبه قیمت‌های طلا و سکه",
+          "فرمول بسیار مهم ۷"
+        ],
+        "goldfx__context": [
+          "historical_example"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۳۹۸.۷۰۰ گرم × ۶۵۰۰۰ تومان ÷ ۴.۶۰۸ ÷ ۷۰۵ × ۹۳۵ = ۷۴۵۸۸۱۱ تومان از فروشنده و فروشگاه باید بگیرید.",
+      "text": "۳۹۸.۷۰۰ گرم × ۶۵۰۰۰ تومان ÷ ۴.۶۰۸ ÷ ۷۰۵ × ۹۳۵ = ۷۴۵۸۸۱۱ تومان از فروشنده و فروشگاه باید بگیرید."
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

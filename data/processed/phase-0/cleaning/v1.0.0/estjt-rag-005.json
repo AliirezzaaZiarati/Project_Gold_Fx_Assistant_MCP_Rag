@@ -1,0 +1,1287 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-005",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 8590716026624925820,
+    "filename": "estjt-rag-005.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/10"
+      },
+      {
+        "cref": "#/groups/1"
+      },
+      {
+        "cref": "#/texts/13"
+      },
+      {
+        "cref": "#/texts/14"
+      },
+      {
+        "cref": "#/texts/15"
+      },
+      {
+        "cref": "#/texts/16"
+      },
+      {
+        "cref": "#/groups/2"
+      },
+      {
+        "cref": "#/texts/19"
+      },
+      {
+        "cref": "#/texts/20"
+      },
+      {
+        "cref": "#/texts/21"
+      },
+      {
+        "cref": "#/texts/22"
+      },
+      {
+        "cref": "#/texts/23"
+      },
+      {
+        "cref": "#/texts/24"
+      },
+      {
+        "cref": "#/texts/25"
+      },
+      {
+        "cref": "#/texts/26"
+      },
+      {
+        "cref": "#/texts/27"
+      },
+      {
+        "cref": "#/texts/28"
+      },
+      {
+        "cref": "#/texts/29"
+      },
+      {
+        "cref": "#/texts/30"
+      },
+      {
+        "cref": "#/groups/3"
+      },
+      {
+        "cref": "#/texts/38"
+      },
+      {
+        "cref": "#/texts/39"
+      },
+      {
+        "cref": "#/texts/40"
+      },
+      {
+        "cref": "#/texts/41"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-005",
+        "source_uri": "https://www.estjt.ir/wp-content/uploads/2024/01/20240113-011813-153529_Merge_132147.pdf",
+        "canonical_url": "https://www.estjt.ir/wp-content/uploads/2024/01/20240113-011813-153529_Merge_132147.pdf",
+        "source_title": "",
+        "source_type": "pdf",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-18T23:28:29+03:30",
+        "published_at": null,
+        "content_hash": "2cee1a11ef2755f743601632f8ea3e78bf93ddce5af660562332577c686a03e7",
+        "raw_sha256": "0960904665d021f8be512634ac76cc4e6d9b0c0deebc53b49c37b3cba6ef252c",
+        "extraction_method": "oneocr",
+        "ocr_status": "done",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": true,
+      "goldfx__derived_title": "فرم تقاضای کارت کیفی"
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/4"
+        },
+        {
+          "cref": "#/texts/5"
+        },
+        {
+          "cref": "#/texts/6"
+        },
+        {
+          "cref": "#/texts/7"
+        },
+        {
+          "cref": "#/texts/8"
+        },
+        {
+          "cref": "#/texts/9"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/11"
+        },
+        {
+          "cref": "#/texts/12"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/17"
+        },
+        {
+          "cref": "#/texts/18"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/31"
+        },
+        {
+          "cref": "#/texts/32"
+        },
+        {
+          "cref": "#/texts/33"
+        },
+        {
+          "cref": "#/texts/34"
+        },
+        {
+          "cref": "#/texts/35"
+        },
+        {
+          "cref": "#/texts/36"
+        },
+        {
+          "cref": "#/texts/37"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          21,
+          21
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "فرم تقاضای کارت کیفی",
+      "text": "فرم تقاضای کارت کیفی"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          22,
+          22
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "کد: ST-4-20/00",
+      "text": "کد: ST-4-20/00"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          29,
+          29
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "اتحادیه طلا، جواهر، نقره و سکه تهران",
+      "text": "اتحادیه طلا، جواهر، نقره و سکه تهران"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          30,
+          30
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "مشخصات فردی"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "مشخصات فردی",
+      "text": "مشخصات فردی",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          31,
+          35
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "مشخصات فردی"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "نام، نام خانوادگی، فرزند، تاریخ تولد، محل تولد",
+      "text": "نام، نام خانوادگی، فرزند، تاریخ تولد، محل تولد",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          36,
+          39
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "مشخصات فردی"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "شماره شناسنامه، تحصیلات، کد ملی، مدت سکونت در تهران",
+      "text": "شماره شناسنامه، تحصیلات، کد ملی، مدت سکونت در تهران",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          40,
+          42
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "مشخصات فردی"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "وضعیت نظام وظیفه، شماره کارت نظام وظیفه، تاریخ کارت نظام وظیفه",
+      "text": "وضعیت نظام وظیفه، شماره کارت نظام وظیفه، تاریخ کارت نظام وظیفه",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          43,
+          44
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "مشخصات فردی"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "مجرد، متأهل، مرد، زن",
+      "text": "مجرد، متأهل، مرد، زن",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          45,
+          47
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "مشخصات فردی"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "نشانی محل کار، تلفن محل کار، همراه",
+      "text": "نشانی محل کار، تلفن محل کار، همراه",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          48,
+          50
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "مشخصات فردی"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "نشانی منزل، تلفن منزل، کد پستی",
+      "text": "نشانی منزل، تلفن منزل، کد پستی",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          51,
+          51
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "سوابق دقیق کار و مکان‌هایی که در رسته‌های تحت پوشش این اتحادیه مشغول به کار بوده‌اید"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "سوابق دقیق کار و مکان‌هایی که در رسته‌های تحت پوشش این اتحادیه مشغول به کار بوده‌اید",
+      "text": "سوابق دقیق کار و مکان‌هایی که در رسته‌های تحت پوشش این اتحادیه مشغول به کار بوده‌اید",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          52,
+          59
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "سوابق دقیق کار و مکان‌هایی که در رسته‌های تحت پوشش این اتحادیه مشغول به کار بوده‌اید"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "شغل، به مدیریت آقای، مدت زمان کار، از تاریخ، تا تاریخ، نشانی، تلفن، نوع مسئولیت شما در آن محل",
+      "text": "شغل، به مدیریت آقای، مدت زمان کار، از تاریخ، تا تاریخ، نشانی، تلفن، نوع مسئولیت شما در آن محل",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          60,
+          67
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "سوابق دقیق کار و مکان‌هایی که در رسته‌های تحت پوشش این اتحادیه مشغول به کار بوده‌اید"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "شغل، به مدیریت آقای، مدت زمان کار، از تاریخ، تا تاریخ، نشانی، تلفن، نوع مسئولیت شما در آن محل",
+      "text": "شغل، به مدیریت آقای، مدت زمان کار، از تاریخ، تا تاریخ، نشانی، تلفن، نوع مسئولیت شما در آن محل",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          68,
+          68
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "سوابق دقیق کار و مکان‌هایی که در رسته‌های تحت پوشش این اتحادیه مشغول به کار بوده‌اید"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مدت کل سابقه صنفی",
+      "text": "مدت کل سابقه صنفی"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          69,
+          73
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "سوابق دقیق کار و مکان‌هایی که در رسته‌های تحت پوشش این اتحادیه مشغول به کار بوده‌اید"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "معرف اولیه خود را نام ببرید: نام، نام خانوادگی، شغل، تلفن، آدرس",
+      "text": "معرف اولیه خود را نام ببرید: نام، نام خانوادگی، شغل، تلفن، آدرس"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          74,
+          74
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "سوابق دقیق کار و مکان‌هایی که در رسته‌های تحت پوشش این اتحادیه مشغول به کار بوده‌اید"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "انگیزه ورود به این صنف",
+      "text": "انگیزه ورود به این صنف"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          75,
+          75
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "سوابق دقیق کار و مکان‌هایی که در رسته‌های تحت پوشش این اتحادیه مشغول به کار بوده‌اید"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "دو نفر از افراد صنف که دارای پروانه کسب بوده و شما را دقیقا می‌شناسند و کتبا تأیید می‌نمایند معرفی نمایید.",
+      "text": "دو نفر از افراد صنف که دارای پروانه کسب بوده و شما را دقیقا می‌شناسند و کتبا تأیید می‌نمایند معرفی نمایید."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          76,
+          80
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "سوابق دقیق کار و مکان‌هایی که در رسته‌های تحت پوشش این اتحادیه مشغول به کار بوده‌اید"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "شماره پروانه کسب، تلفن، همراه، محل امضا",
+      "text": "شماره پروانه کسب، تلفن، همراه، محل امضا",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          81,
+          85
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "سوابق دقیق کار و مکان‌هایی که در رسته‌های تحت پوشش این اتحادیه مشغول به کار بوده‌اید"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "شماره پروانه کسب، تلفن، همراه، محل امضا",
+      "text": "شماره پروانه کسب، تلفن، همراه، محل امضا",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          86,
+          86
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "سوابق دقیق کار و مکان‌هایی که در رسته‌های تحت پوشش این اتحادیه مشغول به کار بوده‌اید"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "توجه: به تقاضاهایی که به اطلاعات خواسته شده جواب کامل داده نشود ترتیب اثر داده نخواهد شد.",
+      "text": "توجه: به تقاضاهایی که به اطلاعات خواسته شده جواب کامل داده نشود ترتیب اثر داده نخواهد شد."
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          87,
+          87
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "تعهد"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "تعهد",
+      "text": "تعهد",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          88,
+          90
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "تعهد"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "اینجانب اعلام می‌نمایم که مراتب بالا کاملا منطبق با حقیقت بوده و در صورتی که خلاف هر کدام از مطالب عنوان شده به اتحادیه محرز شود اتحادیه حق دارد طبق ضوابط و مقررات صنفی عمل نماید.",
+      "text": "اینجانب اعلام می‌نمایم که مراتب بالا کاملا منطبق با حقیقت بوده و در صورتی که خلاف هر کدام از مطالب عنوان شده به اتحادیه محرز شود اتحادیه حق دارد طبق ضوابط و مقررات صنفی عمل نماید."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          91,
+          91
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "تعهد"
+        ],
+        "goldfx__image": "page-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "امضای متقاضی",
+      "text": "امضای متقاضی"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          103,
+          104
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نام و نام خانوادگی متقاضی، شماره پرونده"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "نام و نام خانوادگی متقاضی، شماره پرونده",
+      "text": "نام و نام خانوادگی متقاضی، شماره پرونده",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          105,
+          105
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مسئول گزینش"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "نظریه مسئول گزینش",
+      "text": "نظریه مسئول گزینش",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          106,
+          106
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مسئول گزینش"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مهر و امضای مسئول گزینش",
+      "text": "مهر و امضای مسئول گزینش"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          107,
+          107
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مسئول بازرسی"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "نظریه مسئول بازرسی",
+      "text": "نظریه مسئول بازرسی",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          108,
+          108
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مسئول بازرسی"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مهر و امضای مسئول بازرسی",
+      "text": "مهر و امضای مسئول بازرسی"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          109,
+          109
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مسئول فنی در مورد آزمایش کتبی و فنی"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "نظریه مسئول فنی در مورد آزمایش کتبی و فنی",
+      "text": "نظریه مسئول فنی در مورد آزمایش کتبی و فنی",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          110,
+          112
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مسئول فنی در مورد آزمایش کتبی و فنی"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "آزمون کتبی، مهر و امضای مسئول فنی و مسئول کتبی، آزمون فنی",
+      "text": "آزمون کتبی، مهر و امضای مسئول فنی و مسئول کتبی، آزمون فنی"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          113,
+          113
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مشاور حقوقی اتحادیه"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "نظریه مشاور حقوقی اتحادیه",
+      "text": "نظریه مشاور حقوقی اتحادیه",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          114,
+          114
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مشاور حقوقی اتحادیه"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "آزمایش فنی",
+      "text": "آزمایش فنی",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          115,
+          115
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مشاور حقوقی اتحادیه"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "تصویر شناسنامه",
+      "text": "تصویر شناسنامه",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          116,
+          116
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مشاور حقوقی اتحادیه"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "تصویر پایان خدمت یا معافیت نظام وظیفه",
+      "text": "تصویر پایان خدمت یا معافیت نظام وظیفه",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          117,
+          117
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مشاور حقوقی اتحادیه"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "گواهی عدم اعتیاد",
+      "text": "گواهی عدم اعتیاد",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          118,
+          118
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مشاور حقوقی اتحادیه"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "گواهی عدم سوء پیشینه کیفری",
+      "text": "گواهی عدم سوء پیشینه کیفری",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          119,
+          119
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مشاور حقوقی اتحادیه"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "حق عضویت",
+      "text": "حق عضویت",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "cref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          120,
+          120
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مشاور حقوقی اتحادیه"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "تعهد ضامن",
+      "text": "تعهد ضامن",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          121,
+          122
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "نظریه مشاور حقوقی اتحادیه"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "توضیحات، مهر و امضای مشاور حقوقی",
+      "text": "توضیحات، مهر و امضای مشاور حقوقی"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          123,
+          123
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "تأیید هیئت مدیره اتحادیه"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "section_header",
+      "prov": [],
+      "orig": "تأیید هیئت مدیره اتحادیه",
+      "text": "تأیید هیئت مدیره اتحادیه",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          124,
+          124
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "تأیید هیئت مدیره اتحادیه"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "صدور / تمدید کارت کیفی بلامانع است",
+      "text": "صدور / تمدید کارت کیفی بلامانع است"
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          125,
+          127
+        ],
+        "goldfx__section_path": [
+          "فرم تقاضای کارت کیفی",
+          "تأیید هیئت مدیره اتحادیه"
+        ],
+        "goldfx__image": "page-002.png",
+        "goldfx__page": 2
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مهر و امضا، مهر و امضا، مهر و امضای ریاست اتحادیه",
+      "text": "مهر و امضا، مهر و امضا، مهر و امضای ریاست اتحادیه"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}
