@@ -7,7 +7,12 @@ import pytest
 import yaml
 
 from src.ingestion import ocr_sources
-from src.ingestion.ocr_sources import load_results, process_row, split_markdown, write_results
+from src.ingestion.ocr_sources import (
+    load_results,
+    process_row,
+    split_markdown,
+    write_results,
+)
 
 CFG = {"ocr": {"min_chars": 10}}
 
@@ -65,8 +70,8 @@ def test_skip_done_unless_force(tmp_path: Path) -> None:
 
 def test_results_roundtrip(tmp_path: Path) -> None:
     path = tmp_path / "r.csv"
-    write_results(path, {"b": dict(source_id="b", status="ok", n_images=1, n_chars=5, message=""),
-                         "a": dict(source_id="a", status="failed_ocr", n_images=2, n_chars=0, message="m")})
+    write_results(path, {"b": {"source_id": "b", "status": "ok", "n_images": 1, "n_chars": 5, "message": ""},
+                         "a": {"source_id": "a", "status": "failed_ocr", "n_images": 2, "n_chars": 0, "message": "m"}})
     assert path.read_bytes().startswith(b"\xef\xbb\xbf")
     assert list(load_results(path)) == ["a", "b"] and load_results(path)["a"]["message"] == "m"
 
