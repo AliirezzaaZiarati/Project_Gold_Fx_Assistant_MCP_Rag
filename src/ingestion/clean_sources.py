@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# src/ingestion/clean_sources.py — Run with python -m src.ingestion.clean_sources  # noqa: EXE001
+# src/ingestion/clean_sources.py — Run with python -m src.ingestion.clean_sources
 from __future__ import annotations
 
 from argparse import ArgumentParser
