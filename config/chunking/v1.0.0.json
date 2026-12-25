@@ -1,0 +1,11 @@
+{
+  "chunker_name": "structure-aware",
+  "chunker_version": "1.0.0",
+  "contract_version": "1.0.0",
+  "tokenizer_name": "PartAI/TookaBERT-Base",
+  "tokenizer_revision": "fa5ca89df5670700d9325b8872ac65c17cb24582",
+  "small_chunk_tokens": 64,
+  "target_tokens": 300,
+  "max_tokens": 448,
+  "overlap_tokens": 40
+}
