@@ -3,22 +3,26 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Annotated, ClassVar, Literal, TypeAlias
 
 from docling_core.types.doc import ListItem, TableItem, TextItem
-from pydantic import BaseModel, ConfigDict, PositiveInt
+from pydantic import BaseModel, ConfigDict, Field, NonNegativeInt, PositiveInt
 
 from .contract import ElementRole
+from .relations import RelationKind
 
 if TYPE_CHECKING:
     from ..chunk_documents import Block
+
+NonEmptyText: TypeAlias = Annotated[str, Field(min_length=1)]
+SHA256Hex: TypeAlias = Annotated[str, Field(pattern=r"^[0-9a-f]{64}$")]
 
 
 class ChunkSourceFields(BaseModel):
     """Define the document fields inherited by a chunk."""
 
     __slots__ = ()
-    model_config = ConfigDict(extra="forbid", frozen=True)
+    model_config: ClassVar[ConfigDict] = ConfigDict(extra="forbid", frozen=True)
 
     document_id: str
     document_version: str
@@ -41,7 +45,7 @@ class SourceElement(BaseModel):
     """Define one half-open span of a cleaned element used by a chunk."""
 
     __slots__ = ()
-    model_config = ConfigDict(extra="forbid", frozen=True)
+    model_config: ClassVar[ConfigDict] = ConfigDict(extra="forbid", frozen=True)
 
     block_id: str
     block_index: int
@@ -59,6 +63,77 @@ class SourceElement(BaseModel):
     content_kind: str
     context_tags: tuple[str, ...]
     incomplete: bool
+
+
+class SplitPart(BaseModel):
+    """Locate one body fragment and its neighbors in the same source block."""
+
+    __slots__ = ()
+    model_config: ClassVar[ConfigDict] = ConfigDict(extra="forbid", frozen=True)
+
+    block_id: str
+    part_index: PositiveInt
+    part_count: Annotated[int, Field(ge=2)]
+    continues_from: str | None
+    continues_to: str | None
+
+
+class ChunkRelation(BaseModel):
+    """Point to evidence in another chunk of the same document version."""
+
+    __slots__ = ()
+    model_config: ClassVar[ConfigDict] = ConfigDict(extra="forbid", frozen=True)
+
+    type: RelationKind
+    target_chunk_id: str
+    required: bool
+    reason: NonEmptyText
+
+
+class TableReference(BaseModel):
+    """Trace a complete table back to its original header cells and row lines."""
+
+    __slots__ = ()
+    model_config: ClassVar[ConfigDict] = ConfigDict(extra="forbid", frozen=True)
+
+    table_id: str
+    element_ref: str
+    table_headers: tuple[str, ...]
+    table_row_lines: tuple[PositiveInt, ...]
+
+
+class ChunkRecord(ChunkSourceFields):
+    """Define the complete version 1 record written to the sample JSONL."""
+
+    __slots__ = ()
+
+    chunk_id: str
+    chunk_index: PositiveInt
+    retrieved_at: (
+        Annotated[str, Field(json_schema_extra={"format": "date-time"})] | None
+    )
+    section_id: str
+    section_path: Annotated[tuple[str, ...], Field(min_length=1)]
+    subsection_ids: tuple[str, ...]
+    text: NonEmptyText
+    embedding_text: NonEmptyText
+    source_elements: Annotated[tuple[SourceElement, ...], Field(min_length=1)]
+    previous_chunk_id: str | None
+    next_chunk_id: str | None
+    split_parts: tuple[SplitPart, ...]
+    dependency_group_ids: tuple[str, ...]
+    relations: tuple[ChunkRelation, ...]
+    content_kinds: Annotated[tuple[str, ...], Field(min_length=1)]
+    tables: tuple[TableReference, ...]
+    chunk_size_tokens: PositiveInt
+    chunk_size_chars: PositiveInt
+    overlap_tokens: NonNegativeInt
+    overlap_chars: NonNegativeInt
+    validation_status: Literal["passed", "needs_review"]
+    chunker_name: str
+    chunker_version: str
+    config_hash: SHA256Hex
+    text_hash: SHA256Hex
 
 
 class ContractV1:

@@ -1,0 +1,594 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "ChunkRelation": {
+      "additionalProperties": false,
+      "description": "Point to evidence in another chunk of the same document version.",
+      "properties": {
+        "type": {
+          "$ref": "#/$defs/RelationKind"
+        },
+        "target_chunk_id": {
+          "title": "Target Chunk Id",
+          "type": "string"
+        },
+        "required": {
+          "title": "Required",
+          "type": "boolean"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "target_chunk_id",
+        "required",
+        "reason"
+      ],
+      "title": "ChunkRelation",
+      "type": "object"
+    },
+    "RelationKind": {
+      "description": "Name the evidence connecting two source blocks.",
+      "enum": [
+        "continuation",
+        "explanation",
+        "formula",
+        "table",
+        "example",
+        "result",
+        "answer",
+        "list_membership",
+        "list_introduction"
+      ],
+      "title": "RelationKind",
+      "type": "string"
+    },
+    "SourceElement": {
+      "additionalProperties": false,
+      "description": "Define one half-open span of a cleaned element used by a chunk.",
+      "properties": {
+        "block_id": {
+          "title": "Block Id",
+          "type": "string"
+        },
+        "block_index": {
+          "title": "Block Index",
+          "type": "integer"
+        },
+        "element_ref": {
+          "title": "Element Ref",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "section_path": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Section Path",
+          "type": "array"
+        },
+        "paragraph_index": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Paragraph Index"
+        },
+        "list_marker": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "List Marker"
+        },
+        "source_lines": {
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "title": "Source Lines",
+          "type": "array"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Page"
+        },
+        "image": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Image"
+        },
+        "start_char": {
+          "title": "Start Char",
+          "type": "integer"
+        },
+        "end_char": {
+          "title": "End Char",
+          "type": "integer"
+        },
+        "role": {
+          "enum": [
+            "body",
+            "heading",
+            "context",
+            "overlap"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "content_kind": {
+          "title": "Content Kind",
+          "type": "string"
+        },
+        "context_tags": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Context Tags",
+          "type": "array"
+        },
+        "incomplete": {
+          "title": "Incomplete",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "block_id",
+        "block_index",
+        "element_ref",
+        "label",
+        "section_path",
+        "paragraph_index",
+        "list_marker",
+        "source_lines",
+        "page",
+        "image",
+        "start_char",
+        "end_char",
+        "role",
+        "content_kind",
+        "context_tags",
+        "incomplete"
+      ],
+      "title": "SourceElement",
+      "type": "object"
+    },
+    "SplitPart": {
+      "additionalProperties": false,
+      "description": "Locate one body fragment and its neighbors in the same source block.",
+      "properties": {
+        "block_id": {
+          "title": "Block Id",
+          "type": "string"
+        },
+        "part_index": {
+          "exclusiveMinimum": 0,
+          "title": "Part Index",
+          "type": "integer"
+        },
+        "part_count": {
+          "minimum": 2,
+          "title": "Part Count",
+          "type": "integer"
+        },
+        "continues_from": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Continues From"
+        },
+        "continues_to": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Continues To"
+        }
+      },
+      "required": [
+        "block_id",
+        "part_index",
+        "part_count",
+        "continues_from",
+        "continues_to"
+      ],
+      "title": "SplitPart",
+      "type": "object"
+    },
+    "TableReference": {
+      "additionalProperties": false,
+      "description": "Trace a complete table back to its original header cells and row lines.",
+      "properties": {
+        "table_id": {
+          "title": "Table Id",
+          "type": "string"
+        },
+        "element_ref": {
+          "title": "Element Ref",
+          "type": "string"
+        },
+        "table_headers": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Table Headers",
+          "type": "array"
+        },
+        "table_row_lines": {
+          "items": {
+            "exclusiveMinimum": 0,
+            "type": "integer"
+          },
+          "title": "Table Row Lines",
+          "type": "array"
+        }
+      },
+      "required": [
+        "table_id",
+        "element_ref",
+        "table_headers",
+        "table_row_lines"
+      ],
+      "title": "TableReference",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Define the complete version 1 record written to the sample JSONL.",
+  "properties": {
+    "document_id": {
+      "title": "Document Id",
+      "type": "string"
+    },
+    "document_version": {
+      "title": "Document Version",
+      "type": "string"
+    },
+    "source_id": {
+      "title": "Source Id",
+      "type": "string"
+    },
+    "source_uri": {
+      "title": "Source Uri",
+      "type": "string"
+    },
+    "source_title": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Source Title"
+    },
+    "source_type": {
+      "title": "Source Type",
+      "type": "string"
+    },
+    "publisher": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Publisher"
+    },
+    "attribution": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Attribution"
+    },
+    "language": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Language"
+    },
+    "permission_status": {
+      "title": "Permission Status",
+      "type": "string"
+    },
+    "retrieved_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Retrieved At"
+    },
+    "published_at": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Published At"
+    },
+    "content_hash": {
+      "title": "Content Hash",
+      "type": "string"
+    },
+    "ocr_status": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Ocr Status"
+    },
+    "ocr_reviewed": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Ocr Reviewed"
+    },
+    "chunk_id": {
+      "title": "Chunk Id",
+      "type": "string"
+    },
+    "chunk_index": {
+      "exclusiveMinimum": 0,
+      "title": "Chunk Index",
+      "type": "integer"
+    },
+    "section_id": {
+      "title": "Section Id",
+      "type": "string"
+    },
+    "section_path": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Section Path",
+      "type": "array"
+    },
+    "subsection_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Subsection Ids",
+      "type": "array"
+    },
+    "text": {
+      "minLength": 1,
+      "title": "Text",
+      "type": "string"
+    },
+    "embedding_text": {
+      "minLength": 1,
+      "title": "Embedding Text",
+      "type": "string"
+    },
+    "source_elements": {
+      "items": {
+        "$ref": "#/$defs/SourceElement"
+      },
+      "minItems": 1,
+      "title": "Source Elements",
+      "type": "array"
+    },
+    "previous_chunk_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Previous Chunk Id"
+    },
+    "next_chunk_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Next Chunk Id"
+    },
+    "split_parts": {
+      "items": {
+        "$ref": "#/$defs/SplitPart"
+      },
+      "title": "Split Parts",
+      "type": "array"
+    },
+    "dependency_group_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Dependency Group Ids",
+      "type": "array"
+    },
+    "relations": {
+      "items": {
+        "$ref": "#/$defs/ChunkRelation"
+      },
+      "title": "Relations",
+      "type": "array"
+    },
+    "content_kinds": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Content Kinds",
+      "type": "array"
+    },
+    "tables": {
+      "items": {
+        "$ref": "#/$defs/TableReference"
+      },
+      "title": "Tables",
+      "type": "array"
+    },
+    "chunk_size_tokens": {
+      "exclusiveMinimum": 0,
+      "title": "Chunk Size Tokens",
+      "type": "integer"
+    },
+    "chunk_size_chars": {
+      "exclusiveMinimum": 0,
+      "title": "Chunk Size Chars",
+      "type": "integer"
+    },
+    "overlap_tokens": {
+      "minimum": 0,
+      "title": "Overlap Tokens",
+      "type": "integer"
+    },
+    "overlap_chars": {
+      "minimum": 0,
+      "title": "Overlap Chars",
+      "type": "integer"
+    },
+    "validation_status": {
+      "enum": [
+        "passed",
+        "needs_review"
+      ],
+      "title": "Validation Status",
+      "type": "string"
+    },
+    "chunker_name": {
+      "title": "Chunker Name",
+      "type": "string"
+    },
+    "chunker_version": {
+      "title": "Chunker Version",
+      "type": "string"
+    },
+    "config_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Config Hash",
+      "type": "string"
+    },
+    "text_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Text Hash",
+      "type": "string"
+    }
+  },
+  "required": [
+    "document_id",
+    "document_version",
+    "source_id",
+    "source_uri",
+    "source_title",
+    "source_type",
+    "publisher",
+    "attribution",
+    "language",
+    "permission_status",
+    "retrieved_at",
+    "published_at",
+    "content_hash",
+    "ocr_status",
+    "ocr_reviewed",
+    "chunk_id",
+    "chunk_index",
+    "section_id",
+    "section_path",
+    "subsection_ids",
+    "text",
+    "embedding_text",
+    "source_elements",
+    "previous_chunk_id",
+    "next_chunk_id",
+    "split_parts",
+    "dependency_group_ids",
+    "relations",
+    "content_kinds",
+    "tables",
+    "chunk_size_tokens",
+    "chunk_size_chars",
+    "overlap_tokens",
+    "overlap_chars",
+    "validation_status",
+    "chunker_name",
+    "chunker_version",
+    "config_hash",
+    "text_hash"
+  ],
+  "title": "ChunkRecord",
+  "type": "object"
+}

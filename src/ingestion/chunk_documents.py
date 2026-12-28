@@ -5,12 +5,13 @@ from __future__ import annotations
 from argparse import ArgumentParser
 from collections import Counter
 from csv import Error
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
+from functools import lru_cache
 from hashlib import sha256
 from json import dumps
 from pathlib import Path
 from sys import stderr
-from typing import cast
+from typing import Final, cast
 
 from docling_core.types.doc import (
     DocItemLabel,
@@ -21,14 +22,21 @@ from docling_core.types.doc import (
     TitleItem,
 )
 from pydantic import BaseModel
+from transformers import AutoTokenizer, PreTrainedTokenizerBase
 
 from .chunking.boundaries import DocumentStructure, GroupKind, analyze_boundaries
+from .chunking.candidates import ChunkCandidate, TokenCounter, build_candidates
 from .chunking.config import RunConfig, load_config
 from .chunking.contract import ElementRole, MetadataContract
+from .chunking.contract_v1 import ChunkRecord
+from .chunking.export import write_jsonl
+from .chunking.finalize import FinalizedDocument, ProcessingNote, finalize_document
+from .chunking.relations import DocumentRelations, RelationKind, analyze_relations
 from .clean_sources import (
     NORMALIZATION_VERSION,
     OUTPUT,
     REGISTER,
+    ROOT,
     SAMPLE,
     Entry,
     Index,
@@ -36,6 +44,8 @@ from .clean_sources import (
     _read_index,
     _register,
 )
+
+SAMPLE_JSONL: Final[Path] = ROOT / "data/processed/phase-0/phase0-vector-kb.sample.jsonl"
 
 
 @dataclass(slots=True, frozen=True)
@@ -219,9 +229,167 @@ def load_documents(
     return tuple(documents)
 
 
+def _inspect_block(
+    documents: tuple[DocumentBlocks, ...],
+    config: RunConfig,
+    source_id: str,
+    index: int,
+) -> None:
+    document: DocumentBlocks | None = next(
+        (doc for doc in documents if doc.source_id == source_id), None
+    )
+    if document is None or not 1 <= index <= len(document.blocks):
+        raise ValueError(f"Unknown block: {source_id} {index}")
+    block: Block = document.blocks[index - 1]
+    analysis: DocumentRelations = analyze_relations(
+        document, analyze_boundaries(document)
+    )
+    # Keep processing decisions in the preview, separate from chunk metadata.
+    preview: dict[str, object] = {
+        **document.chunk_source.model_dump(mode="json"),
+        "chunker_name": config.chunker_name,
+        "chunker_version": config.chunker_version,
+        "config_hash": config.config_hash,
+        "block_text": block.text,
+        "source_elements": [block.as_source_element().model_dump(mode="json")],
+        "block_analysis": {
+            "relations": [
+                asdict(link) for link in analysis.relations
+                if block.block_id in (link.source_block_id, link.target_block_id)
+            ],
+            "review_items": [
+                asdict(item) for item in analysis.review_items
+                if block.block_id in (item.source_block_id, item.candidate_block_id)
+            ],
+        },
+    }
+    print(dumps(preview, ensure_ascii=False, indent=2))
+
+
+def _print_relation_summary(analyses: tuple[DocumentRelations, ...]) -> None:
+    counts: Counter[RelationKind] = Counter(
+        link.type for analysis in analyses for link in analysis.relations
+    )
+    required: int = sum(
+        link.required for analysis in analyses for link in analysis.relations
+    )
+    review: int = sum(len(analysis.review_items) for analysis in analyses)
+    print(f"Block relations: {counts.total()} total, {required} required")
+    print("Relation types: " + ", ".join(
+        f"{kind}={counts[kind]}" for kind in RelationKind if kind in counts
+    ))
+    print(f"Relation review items: {review}")
+
+
+def _load_token_counter(config: RunConfig) -> TokenCounter:
+    # A preview must use the pinned tokenizer revision even when offline.
+    tokenizer: PreTrainedTokenizerBase = AutoTokenizer.from_pretrained(
+        config.tokenizer_name,
+        revision=config.tokenizer_revision,
+        local_files_only=True,
+        trust_remote_code=False,
+    )
+    if config.max_tokens > tokenizer.model_max_length:
+        raise ValueError(
+            f"max_tokens exceeds the {tokenizer.model_max_length}-token model limit"
+        )
+
+    @lru_cache(maxsize=1024)
+    def count(text: str, *, add_special_tokens: bool) -> int:
+        """Count the full sequence with the selected special-token policy."""
+        return len(tokenizer.encode(
+            text, add_special_tokens=add_special_tokens, truncation=False, verbose=False
+        ))
+
+    return count
+
+
+def _candidate_preview(candidate: ChunkCandidate) -> dict[str, object]:
+    return {
+        "text": candidate.text,
+        "embedding_text": candidate.embedding_text,
+        "token_count": candidate.token_count,
+        "status": "needs_review" if candidate.review_reasons else "ready",
+        "source_elements": [
+            element.model_dump(mode="json") for element in candidate.source_elements
+        ],
+        "continuation": (
+            asdict(candidate.continuation) if candidate.continuation else None
+        ),
+        "review_reasons": candidate.review_reasons,
+    }
+
+
+def _analyze_candidates(
+    document: DocumentBlocks, config: RunConfig, count: TokenCounter
+) -> tuple[DocumentStructure, DocumentRelations, tuple[ChunkCandidate, ...]]:
+    structure: DocumentStructure = analyze_boundaries(document)
+    analysis: DocumentRelations = analyze_relations(document, structure)
+    candidates: tuple[ChunkCandidate, ...] = build_candidates(
+        document, structure, analysis, config, count
+    )
+    return structure, analysis, candidates
+
+
+def _preview_chunks(
+    documents: tuple[DocumentBlocks, ...], config: RunConfig, source_id: str
+) -> None:
+    selected: tuple[DocumentBlocks, ...] = tuple(
+        doc for doc in documents if not source_id or doc.source_id == source_id
+    )
+    if not selected:
+        raise ValueError(f"Unknown source: {source_id}")
+    count: TokenCounter = _load_token_counter(config)
+    previews: list[dict[str, object]] = []
+    for document in selected:
+        _, analysis, candidates = _analyze_candidates(document, config, count)
+        # Keep block-level links available until candidate spans get final chunk IDs.
+        previews.append({
+            **document.chunk_source.model_dump(mode="json"),
+            "candidates": [_candidate_preview(candidate) for candidate in candidates],
+            "block_relations": [asdict(link) for link in analysis.relations],
+            "relation_review_items": [asdict(item) for item in analysis.review_items],
+        })
+    print(dumps({
+        "chunker_name": config.chunker_name,
+        "chunker_version": config.chunker_version,
+        "contract_version": config.contract_version,
+        "config_hash": config.config_hash,
+        "documents": previews,
+    }, ensure_ascii=False, indent=2))
+
+
+def _export_chunks(
+    documents: tuple[DocumentBlocks, ...], config: RunConfig, output: Path
+) -> int:
+    count: TokenCounter = _load_token_counter(config)
+    records: list[ChunkRecord] = []
+    notes: list[ProcessingNote] = []
+    for document in documents:
+        structure, analysis, candidates = _analyze_candidates(document, config, count)
+        finalized: FinalizedDocument = finalize_document(
+            document, structure, analysis, candidates, config, count
+        )
+        records.extend(finalized.records)
+        notes.extend(finalized.notes)
+    review: int = sum(record.validation_status == "needs_review" for record in records)
+    if not review:
+        write_jsonl(tuple(records), output)
+    print(dumps({
+        "output": str(output) if not review else None,
+        "documents": len(documents),
+        "source_blocks": sum(len(document.blocks) for document in documents),
+        "chunks": len(records),
+        "needs_review": review,
+        "config_hash": config.config_hash,
+        "notes": [asdict(note) for note in notes],
+    }, ensure_ascii=False, indent=2))
+    return int(review > 0)
+
+
 def main() -> int:
-    """Report block, boundary, and group counts for the cleaned sample."""
-    parser = ArgumentParser(description="Inspect the Phase 0 chunk inputs.")
+    """Inspect Phase 0 chunk inputs, preview candidates, or export final records."""
+    parser = ArgumentParser(description="Inspect and export Phase 0 chunks.")
     parser.add_argument("--config", type=Path, metavar="PATH", help="use a config JSON")
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument(
@@ -229,7 +397,15 @@ def main() -> int:
     )
     modes.add_argument(
         "--inspect-block", nargs=2, metavar=("SOURCE_ID", "INDEX"),
-        help="print chunk input metadata for one block (index starts at 1)",
+        help="print metadata and dependency evidence for a block (index starts at 1)",
+    )
+    modes.add_argument(
+        "--preview-chunks", nargs="?", const="", metavar="SOURCE_ID",
+        help="print candidate text, token counts, provenance and links as JSON",
+    )
+    modes.add_argument(
+        "--export-jsonl", nargs="?", const=SAMPLE_JSONL, type=Path, metavar="PATH",
+        help="validate and write the Phase 0 sample JSONL",
     )
     args = parser.parse_args()
     try:
@@ -241,25 +417,19 @@ def main() -> int:
         documents: tuple[DocumentBlocks, ...] = load_documents(contract=contract)
         if args.inspect_block:
             source_id, index_text = args.inspect_block
-            index = int(index_text)
-            document = next(
-                (doc for doc in documents if doc.source_id == source_id), None
-            )
-            if document is None or not 1 <= index <= len(document.blocks):
-                raise ValueError(f"Unknown block: {source_id} {index}")
-            block = document.blocks[index - 1]
-            preview = {
-                **document.chunk_source.model_dump(mode="json"),
-                "chunker_name": config.chunker_name,
-                "chunker_version": config.chunker_version,
-                "config_hash": config.config_hash,
-                "block_text": block.text,
-                "source_elements": [block.as_source_element().model_dump(mode="json")],
-            }
-            print(dumps(preview, ensure_ascii=False, indent=2))
+            _inspect_block(documents, config, source_id, int(index_text))
             return 0
+        if args.preview_chunks is not None:
+            _preview_chunks(documents, config, args.preview_chunks)
+            return 0
+        if args.export_jsonl is not None:
+            return _export_chunks(documents, config, args.export_jsonl)
         structures: tuple[DocumentStructure, ...] = tuple(
             analyze_boundaries(document) for document in documents
+        )
+        analyses: tuple[DocumentRelations, ...] = tuple(
+            analyze_relations(document, structure)
+            for document, structure in zip(documents, structures, strict=True)
         )
         elements: list[dict[str, object]] = [
             block.as_source_element().model_dump()
@@ -294,6 +464,7 @@ def main() -> int:
         f"Groups: {groups[GroupKind.LIST]} lists, {groups[GroupKind.TABLE]} tables, "
         f"{groups[GroupKind.FAQ_QUESTION]} FAQ questions"
     )
+    _print_relation_summary(analyses)
     return 0
 
 
