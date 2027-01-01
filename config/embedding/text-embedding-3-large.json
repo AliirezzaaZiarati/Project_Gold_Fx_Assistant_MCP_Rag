@@ -18,13 +18,14 @@
   "dimensions": 3072,
   "normalize": true,
   "distance": "cosine",
-  "output_types": ["dense"],
+  "output_types": [
+    "dense"
+  ],
   "batch_size": 32,
   "api": {
-    "base_url": "https://api.openai.com/v1",
-    "base_url_env": "OPENAI_BASE_URL",
-    "api_key_env": "OPENAI_API_KEY",
+    "base_url": "https://1xai.ir/v1",
     "encoding_format": "float",
-    "max_tokens_per_request": 300000
+    "max_tokens_per_request": 300000,
+    "api_key_env": "1XAI_API_KEY"
   }
 }

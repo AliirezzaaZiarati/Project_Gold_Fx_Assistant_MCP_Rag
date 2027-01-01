@@ -18,7 +18,9 @@ dependencies = [
     "docling>=2.159.1",
     "google-auth-oauthlib>=1.5.0",
     "mcp>=2.3.0",
+    "openai>=3.77.0",
     "pandas>=3.1.2",
+    "pip>=26.3.1",
     "python-dotenv>=1.2.4",
 ]
 
