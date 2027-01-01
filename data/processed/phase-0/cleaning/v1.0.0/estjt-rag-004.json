@@ -1,0 +1,149 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-004",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 8134776465476379043,
+    "filename": "estjt-rag-004.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/tables/0"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-004",
+        "source_uri": "https://www.estjt.ir/wp-content/uploads/2024/12/ST-3-05-04.14030906.Dastoorolamale-Parvande-Kifi-1.doc",
+        "canonical_url": "https://www.estjt.ir/wp-content/uploads/2024/12/ST-3-05-04.14030906.Dastoorolamale-Parvande-Kifi-1.doc",
+        "source_title": "",
+        "source_type": "doc",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:39:48+03:30",
+        "published_at": null,
+        "content_hash": "69454ba0f421c92432a42c4bbff5ea0546954dc30427d2eb7bc68e11c04ff052",
+        "raw_sha256": "8049e6889f7933cce786cdc443c7533f04f6a0b382c466d1642fbaef54940efa",
+        "extraction_method": "mammoth_via_libreoffice",
+        "ocr_status": "not_needed",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [],
+  "texts": [],
+  "pictures": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__linearized": "مدارک مورد نیازکارت حمل طلا ]کیفی[ ۱. کپی برابر اصل شده از تمام صفحات شناسنامه- پشت و روی کارت ملی و کارت پایان خدمت ۲. ۲ قطعه عکس ۴×۳ رنگی زمینه سفید ۳. تکمیل نمودن فرم مربوطه ۴. مبلغ ۱۵.۰۰۰.۰۰۰ ریال جهت صدور کارت به عنوان ورودیه و ۱۳.۰۰۰.۰۰۰ ریال جهت تمدید کارت ۵. برای متقاضیان شهرستان تصویر پروانه کسب یا کارت مباشرت الزامی است. در صورت نداشتن پروانه کسب و کارت مباشرت، ارسال گواهی عدم اعتیاد و عدم سوء پیشینه و تایید متقاضی توسط اتحادیه/ اتاق اصناف شهرستان مربوطه الزامی است. حساب سیبا شماره ۰۱۰۶۱۰۰۲۳۲۰۰۷ بانک ملی شعبه بازار شماره تلفن‌های اتحادیه: ۴۲-۸۸۸۳۶۳۴۰ و ۸۸۸۳۲۴۶۱",
+        "goldfx__row_lines": [
+          19,
+          21
+        ],
+        "goldfx__lines": [
+          19,
+          21
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "table",
+      "prov": [],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "مدارک مورد نیازکارت حمل طلا ]کیفی[ ۱. کپی برابر اصل شده از تمام صفحات شناسنامه- پشت و روی کارت ملی و کارت پایان خدمت ۲. ۲ قطعه عکس ۴×۳ رنگی زمینه سفید ۳. تکمیل نمودن فرم مربوطه ۴. مبلغ ۱۵.۰۰۰.۰۰۰ ریال جهت صدور کارت به عنوان ورودیه و ۱۳.۰۰۰.۰۰۰ ریال جهت تمدید کارت ۵. برای متقاضیان شهرستان تصویر پروانه کسب یا کارت مباشرت الزامی است. در صورت نداشتن پروانه کسب و کارت مباشرت، ارسال گواهی عدم اعتیاد و عدم سوء پیشینه و تایید متقاضی توسط اتحادیه/ اتاق اصناف شهرستان مربوطه الزامی است. حساب سیبا شماره ۰۱۰۶۱۰۰۲۳۲۰۰۷ بانک ملی شعبه بازار شماره تلفن‌های اتحادیه: ۴۲-۸۸۸۳۶۳۴۰ و ۸۸۸۳۲۴۶۱",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 1,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "مدارک مورد نیازکارت حمل طلا ]کیفی[ ۱. کپی برابر اصل شده از تمام صفحات شناسنامه- پشت و روی کارت ملی و کارت پایان خدمت ۲. ۲ قطعه عکس ۴×۳ رنگی زمینه سفید ۳. تکمیل نمودن فرم مربوطه ۴. مبلغ ۱۵.۰۰۰.۰۰۰ ریال جهت صدور کارت به عنوان ورودیه و ۱۳.۰۰۰.۰۰۰ ریال جهت تمدید کارت ۵. برای متقاضیان شهرستان تصویر پروانه کسب یا کارت مباشرت الزامی است. در صورت نداشتن پروانه کسب و کارت مباشرت، ارسال گواهی عدم اعتیاد و عدم سوء پیشینه و تایید متقاضی توسط اتحادیه/ اتاق اصناف شهرستان مربوطه الزامی است. حساب سیبا شماره ۰۱۰۶۱۰۰۲۳۲۰۰۷ بانک ملی شعبه بازار شماره تلفن‌های اتحادیه: ۴۲-۸۸۸۳۶۳۴۰ و ۸۸۸۳۲۴۶۱",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

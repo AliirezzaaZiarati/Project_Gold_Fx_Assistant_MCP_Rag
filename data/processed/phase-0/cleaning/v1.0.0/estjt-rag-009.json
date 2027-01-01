@@ -1,0 +1,350 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-009",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 9643205887787363537,
+    "filename": "estjt-rag-009.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/groups/1"
+      },
+      {
+        "cref": "#/texts/7"
+      },
+      {
+        "cref": "#/texts/8"
+      },
+      {
+        "cref": "#/texts/9"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-009",
+        "source_uri": "https://www.estjt.ir/2025/12/21/%d8%a7%d8%b7%d9%84%d8%a7%d8%b9%db%8c%d9%87-%d8%b4%d9%85%d8%a7%d8%b1%d9%87-9-%d8%b9%d8%b1%d8%b6%d9%87-%d9%88-%d9%86%da%af%d9%87%d8%af%d8%a7%d8%b1%db%8c-%d8%b4%d9%85%d8%b4-%d9%87%d8%a7%db%8c-%d8%b7/",
+        "canonical_url": "https://www.estjt.ir/2025/12/21/اطلاعیه-شماره-9-عرضه-و-نگهداری-شمش-های-ط/",
+        "source_title": "اطلاعیه 9-عرضه و نگهداری شمش های طلا و نقره خارجی",
+        "source_type": "image",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:39:57+03:30",
+        "published_at": "2025-12-21T11:07:23+00:00",
+        "content_hash": "5caabe8ea4841cf75a6862799f0408d920a73fd0e369ab5387f23bf0ebe5b6be",
+        "raw_sha256": "e29759a617581a2d9a9a0f8a24040bd09e15d1d12edc50df463323da49f32f06",
+        "extraction_method": "oneocr",
+        "ocr_status": "done",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/1"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/4"
+        },
+        {
+          "cref": "#/texts/5"
+        },
+        {
+          "cref": "#/texts/6"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۹-عرضه و نگهداری شمش‌های طلا و نقره خارجی"
+        ]
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "اطلاعیه ۹-عرضه و نگهداری شمش‌های طلا و نقره خارجی",
+      "text": "اطلاعیه ۹-عرضه و نگهداری شمش‌های طلا و نقره خارجی"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          23,
+          29
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۹-عرضه و نگهداری شمش‌های طلا و نقره خارجی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "الحادیه صنف ف شذ کان وت ة جا نقوو سکه تهران اتحادیه تاریخ ۱۲۰۳/۰۹/۳۰ فروشندکان و سازندکان ۵۵۷۷۰ شماره: ..",
+      "text": "الحادیه صنف ف شذ کان وت ة جا نقوو سکه تهران اتحادیه تاریخ ۱۲۰۳/۰۹/۳۰ فروشندکان و سازندکان ۵۵۷۷۰ شماره: ..",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          30,
+          33
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۹-عرضه و نگهداری شمش‌های طلا و نقره خارجی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۱۳۴۰ طلا، جواهر، نقره و سکه تهران دارد بیوست:",
+      "text": "۱۳۴۰ طلا، جواهر، نقره و سکه تهران دارد بیوست:"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          34,
+          40
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۹-عرضه و نگهداری شمش‌های طلا و نقره خارجی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "شماره ثبت: ۳۱ \"سرمایهکذاری برای تولید\" اطلاعیه شماره ۹ قابل توجه کلیه اعضای تابعه اتحادیه با سلام واحترام با عنایت به ابلاغ رسمی پلیس امنیت اقتصادی تهران بزرک و با استناد به مقررات بانکک مرکزی درباره واردات و عرضه فلزات گران بها، لازم است کلیه واحدهای صنفی نسبت به رعایت موارد ذیل اقدام نمایند.",
+      "text": "شماره ثبت: ۳۱ \"سرمایهکذاری برای تولید\" اطلاعیه شماره ۹ قابل توجه کلیه اعضای تابعه اتحادیه با سلام واحترام با عنایت به ابلاغ رسمی پلیس امنیت اقتصادی تهران بزرک و با استناد به مقررات بانکک مرکزی درباره واردات و عرضه فلزات گران بها، لازم است کلیه واحدهای صنفی نسبت به رعایت موارد ذیل اقدام نمایند."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          41,
+          42
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۹-عرضه و نگهداری شمش‌های طلا و نقره خارجی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "عرضه، نگهداری وخرید وفروش شمش‌های طلا ونقره خارجی زیر یکک کیلوگرم در اوزان مختلف (اعم از محصولات ترکیه، امارات، سوئیس و ...) مشمول قانون قاچاق می‌باشد.",
+      "text": "عرضه، نگهداری وخرید وفروش شمش‌های طلا ونقره خارجی زیر یکک کیلوگرم در اوزان مختلف (اعم از محصولات ترکیه، امارات، سوئیس و ...) مشمول قانون قاچاق می‌باشد.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          43,
+          45
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۹-عرضه و نگهداری شمش‌های طلا و نقره خارجی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "از تمامی همکاران درخواست می‌شود از نکهداری، خرید وفروش یا نمایش این نوع شمش‌ها جدا خودداری گردد در غیر این صورت عواقب و پاسخکویی به مراجع ودستکاه‌های ذیربط بر عهده واحد صنفی می‌باشد.",
+      "text": "از تمامی همکاران درخواست می‌شود از نکهداری، خرید وفروش یا نمایش این نوع شمش‌ها جدا خودداری گردد در غیر این صورت عواقب و پاسخکویی به مراجع ودستکاه‌های ذیربط بر عهده واحد صنفی می‌باشد.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          46,
+          47
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۹-عرضه و نگهداری شمش‌های طلا و نقره خارجی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "واحدهایی که در ویترین یا صندوق خود چنین اقلامی دارند، لازم است در اسرع وقت نسبت به خارج کردن آنها از چرخه عرضه اقدام نمایند.",
+      "text": "واحدهایی که در ویترین یا صندوق خود چنین اقلامی دارند، لازم است در اسرع وقت نسبت به خارج کردن آنها از چرخه عرضه اقدام نمایند.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          48,
+          49
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۹-عرضه و نگهداری شمش‌های طلا و نقره خارجی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "همکاری شما باعث حفظ آرامش بازار، جلو کیری از برخوردهای ناخواسته و حمایت از تولید داخلی خواهد شد.",
+      "text": "همکاری شما باعث حفظ آرامش بازار، جلو کیری از برخوردهای ناخواسته و حمایت از تولید داخلی خواهد شد."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          50,
+          55
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۹-عرضه و نگهداری شمش‌های طلا و نقره خارجی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "رئیس اتحادیه - نادر بذرافشان اتحادیه صف فروشتد کان وساریردج سیس ۱۳۴۰ ۰۰۰ کان صلاء جواهر. نقره وسحه تهرن نام کاربری: حمزه پور کد کاربری: ۳۳۳۲ کدیکتا: شماره بایکانی:",
+      "text": "رئیس اتحادیه - نادر بذرافشان اتحادیه صف فروشتد کان وساریردج سیس ۱۳۴۰ ۰۰۰ کان صلاء جواهر. نقره وسحه تهرن نام کاربری: حمزه پور کد کاربری: ۳۳۳۲ کدیکتا: شماره بایکانی:"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          56,
+          59
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۹-عرضه و نگهداری شمش‌های طلا و نقره خارجی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "www.estjt.ir خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ تلفن: ۲،۸۸۳۰۲۱۱۱ - ۸۸۸۳۵۳۳۰ فکس: ۸۸۸۳۵۳۸۲",
+      "text": "www.estjt.ir خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ تلفن: ۲،۸۸۳۰۲۱۱۱ - ۸۸۸۳۵۳۳۰ فکس: ۸۸۸۳۵۳۸۲"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

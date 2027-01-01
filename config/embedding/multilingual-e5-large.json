@@ -1,0 +1,29 @@
+{
+  "name": "multilingual-e5-large",
+  "model_id": "intfloat/multilingual-e5-large",
+  "revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+  "model_card_url": "https://huggingface.co/intfloat/multilingual-e5-large",
+  "license": "mit",
+  "backend": "local",
+  "engine": "sentence_transformers",
+  "tokenizer": {
+    "library": "transformers",
+    "add_special_tokens": true
+  },
+  "max_tokens": 512,
+  "overflow_policy": "error",
+  "document_prefix": "passage: ",
+  "query_prefix": "query: ",
+  "pooling": "mean",
+  "dimensions": 1024,
+  "normalize": true,
+  "distance": "cosine",
+  "output_types": ["dense"],
+  "batch_size": 8,
+  "device": "cuda",
+  "dtype": "float16",
+  "trust_remote_code": false,
+  "weight_files": [
+    { "path": "model.safetensors", "size_bytes": 2239611368 }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "diba-embed",
+  "model_id": "Dibachain/Diba-Embed",
+  "revision": "9fe78de42f427081cce4a389177f9c1fea326dcf",
+  "model_card_url": "https://huggingface.co/Dibachain/Diba-Embed",
+  "license": "apache-2.0",
+  "backend": "local",
+  "engine": "sentence_transformers",
+  "tokenizer": {
+    "library": "transformers",
+    "add_special_tokens": true,
+    "padding_side": "left"
+  },
+  "max_tokens": 32768,
+  "overflow_policy": "error",
+  "document_prefix": "",
+  "query_prefix": "Instruct: Given a query, retrieve passages that answer it\nQuery: ",
+  "pooling": "last_token",
+  "dimensions": 1024,
+  "normalize": true,
+  "distance": "cosine",
+  "output_types": ["dense"],
+  "batch_size": 4,
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "trust_remote_code": true,
+  "weight_files": [
+    { "path": "model.safetensors", "size_bytes": 1191586416 }
+  ]
+}

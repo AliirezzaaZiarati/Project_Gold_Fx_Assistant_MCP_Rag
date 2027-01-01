@@ -1,0 +1,30 @@
+{
+  "name": "text-embedding-3-large",
+  "model_id": "text-embedding-3-large",
+  "revision": null,
+  "model_card_url": "https://developers.openai.com/api/docs/models/text-embedding-3-large",
+  "license": null,
+  "backend": "api",
+  "engine": "openai",
+  "tokenizer": {
+    "library": "tiktoken",
+    "encoding": "cl100k_base"
+  },
+  "max_tokens": 8192,
+  "overflow_policy": "error",
+  "document_prefix": "",
+  "query_prefix": "",
+  "pooling": null,
+  "dimensions": 3072,
+  "normalize": true,
+  "distance": "cosine",
+  "output_types": ["dense"],
+  "batch_size": 32,
+  "api": {
+    "base_url": "https://api.openai.com/v1",
+    "base_url_env": "OPENAI_BASE_URL",
+    "api_key_env": "OPENAI_API_KEY",
+    "encoding_format": "float",
+    "max_tokens_per_request": 300000
+  }
+}

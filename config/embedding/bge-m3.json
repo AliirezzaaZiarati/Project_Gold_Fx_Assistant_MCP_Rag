@@ -1,0 +1,31 @@
+{
+  "name": "bge-m3",
+  "model_id": "BAAI/bge-m3",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "model_card_url": "https://huggingface.co/BAAI/bge-m3",
+  "license": "mit",
+  "backend": "local",
+  "engine": "flag_embedding",
+  "tokenizer": {
+    "library": "transformers",
+    "add_special_tokens": true
+  },
+  "max_tokens": 8192,
+  "overflow_policy": "error",
+  "document_prefix": "",
+  "query_prefix": "",
+  "pooling": "cls",
+  "dimensions": 1024,
+  "normalize": true,
+  "distance": "cosine",
+  "output_types": ["dense", "sparse"],
+  "batch_size": 4,
+  "device": "cuda",
+  "dtype": "float16",
+  "trust_remote_code": false,
+  "weight_files": [
+    { "path": "pytorch_model.bin", "size_bytes": 2271145830 },
+    { "path": "sparse_linear.pt", "size_bytes": 3516 },
+    { "path": "colbert_linear.pt", "size_bytes": 2100674 }
+  ]
+}

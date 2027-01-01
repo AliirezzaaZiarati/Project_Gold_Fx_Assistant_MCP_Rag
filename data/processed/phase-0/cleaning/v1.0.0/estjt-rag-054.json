@@ -1,0 +1,338 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-054",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 11338856472036567227,
+    "filename": "estjt-rag-054.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/8"
+      },
+      {
+        "cref": "#/texts/9"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-054",
+        "source_uri": "https://www.estjt.ir/2020/08/09/%d9%82%d8%a7%d8%a8%d9%84-%d8%aa%d9%88%d8%ac%d9%87-%d8%a2%d8%b2%d9%85%d8%a7%db%8c%d8%b4%da%af%d8%a7%d9%87-%d9%87%d8%a7%db%8c-%d8%b9%db%8c%d8%a7%d8%b1%d8%b3%d9%86%d8%ac%db%8c-%d8%b7%d9%84%d8%a7-%d9%88/",
+        "canonical_url": "https://www.estjt.ir/2020/08/09/قابل-توجه-آزمایشگاه-های-عیارسنجی-طلا-و/",
+        "source_title": "اطلاعیه 41-قابل توجه آزمایشگاه های عیارسنجی طلا و نقره",
+        "source_type": "image",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:43:56+03:30",
+        "published_at": "2020-08-09T04:20:01+00:00",
+        "content_hash": "1e77c2ad91c20063433070c43c9fb0bbc4209364905e0e9fdf5134b07a0368e6",
+        "raw_sha256": "149dc0abc293ba13693236f0266c4fbc0df53a4471539cc6ff5d2ece02df65d1",
+        "extraction_method": "oneocr",
+        "ocr_status": "done",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/3"
+        },
+        {
+          "cref": "#/texts/4"
+        },
+        {
+          "cref": "#/texts/5"
+        },
+        {
+          "cref": "#/texts/6"
+        },
+        {
+          "cref": "#/texts/7"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۱-قابل توجه آزمایشگاه‌های عیارسنجی طلا و نقره"
+        ]
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "اطلاعیه ۴۱-قابل توجه آزمایشگاه‌های عیارسنجی طلا و نقره",
+      "text": "اطلاعیه ۴۱-قابل توجه آزمایشگاه‌های عیارسنجی طلا و نقره"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          23,
+          27
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۱-قابل توجه آزمایشگاه‌های عیارسنجی طلا و نقره"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "اتحادیه صنف فروشند کان و اتحادیه تاریخ ۱۳۹۹/۰۵/۱۹ فروشندکان و سازندکان شماره:",
+      "text": "اتحادیه صنف فروشند کان و اتحادیه تاریخ ۱۳۹۹/۰۵/۱۹ فروشندکان و سازندکان شماره:"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          28,
+          41
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۱-قابل توجه آزمایشگاه‌های عیارسنجی طلا و نقره"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۱۴۱۹۵ NOOOU رد کان علاء جواهر، نقره وسکه تهران طلا، جواهر، نقره و سکه تهران ندارد پیوست شماره ثبت: ۳۱ سال جهش تولید اطلاعیه شماره ۴۱ قابل توجه آزمایشکاههای عیار سنجی طلا ونقره باسلام و احترام و آرزوی سلامتی و بهروزی ضمن تشکر و قدردانی از رعایت قوانین و مقررات صنفی و دستورالعمل‌های صادره توسط اتحادیه، با توجه به اهمیت و جایگاه ویژه آزمایشگاههای عیارسنجی در سلامت معاملات صنف و صنعت طلا و جواهر کشور، بدینوسیله موارد ذیل جهت تو جه بیشتر خدمتتان اعلام می‌شود:",
+      "text": "۱۴۱۹۵ NOOOU رد کان علاء جواهر، نقره وسکه تهران طلا، جواهر، نقره و سکه تهران ندارد پیوست شماره ثبت: ۳۱ سال جهش تولید اطلاعیه شماره ۴۱ قابل توجه آزمایشکاههای عیار سنجی طلا ونقره باسلام و احترام و آرزوی سلامتی و بهروزی ضمن تشکر و قدردانی از رعایت قوانین و مقررات صنفی و دستورالعمل‌های صادره توسط اتحادیه، با توجه به اهمیت و جایگاه ویژه آزمایشگاههای عیارسنجی در سلامت معاملات صنف و صنعت طلا و جواهر کشور، بدینوسیله موارد ذیل جهت تو جه بیشتر خدمتتان اعلام می‌شود:"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          42,
+          42
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۱-قابل توجه آزمایشگاه‌های عیارسنجی طلا و نقره"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "آب‌شده‌های فاقد انٹ باید مجددا ذوب و تعیین عیار شوند.",
+      "text": "آب‌شده‌های فاقد انٹ باید مجددا ذوب و تعیین عیار شوند.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          43,
+          44
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۱-قابل توجه آزمایشگاه‌های عیارسنجی طلا و نقره"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "جهت جلو کیری از بروز مشکلات احتمالی و پیکیری تخلفات، طلای متفرقه جهت ذوب فقط از همکاران صنفی پذیر فته شود.",
+      "text": "جهت جلو کیری از بروز مشکلات احتمالی و پیکیری تخلفات، طلای متفرقه جهت ذوب فقط از همکاران صنفی پذیر فته شود.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          45,
+          47
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۱-قابل توجه آزمایشگاه‌های عیارسنجی طلا و نقره"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "در صورت ارائه مصنوعات طلای نو به عنوان طلای متفرقه جهت ذوب، قبل از اقدام به ذوب مصنوعات، در خصوص هویت مشتری، صاحب طلا، علت ذوب مصنوعات و ... بررسی و تحقیق لازم بعمل آید و با اطمینان کامل اقدام شود.",
+      "text": "در صورت ارائه مصنوعات طلای نو به عنوان طلای متفرقه جهت ذوب، قبل از اقدام به ذوب مصنوعات، در خصوص هویت مشتری، صاحب طلا، علت ذوب مصنوعات و ... بررسی و تحقیق لازم بعمل آید و با اطمینان کامل اقدام شود.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          48,
+          48
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۱-قابل توجه آزمایشگاه‌های عیارسنجی طلا و نقره"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "ترازو و محل ذوب طلا باید در معرض دید مشتری و قابل رویت باشد.",
+      "text": "ترازو و محل ذوب طلا باید در معرض دید مشتری و قابل رویت باشد.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          49,
+          50
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۱-قابل توجه آزمایشگاه‌های عیارسنجی طلا و نقره"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "در بازرسیهای دوره ای چنانچه نمونه اخذ شده از آزمایشگاه دارای اختلاف عیار باشد، تا تعیین تکلیف نهایی، سیستم کویای آزمایشگاه قطع و در صورت تکرار مجوز عیارسنجی ابطال می‌شود.",
+      "text": "در بازرسیهای دوره ای چنانچه نمونه اخذ شده از آزمایشگاه دارای اختلاف عیار باشد، تا تعیین تکلیف نهایی، سیستم کویای آزمایشگاه قطع و در صورت تکرار مجوز عیارسنجی ابطال می‌شود.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          51,
+          57
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۱-قابل توجه آزمایشگاه‌های عیارسنجی طلا و نقره"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "کما کان از همکاری و تو جه متصدیان واحدهای صنفی عیارسنچی طلا و نقره تشکر وقدردانی می‌شود .. ا٪ لمتربی فنس اتحادیه- ابراهیم محمدولی سبس ۴۰ ۳i۰۰ حمان طلاء جواهر، نقره وسکه تهران نام کاربری: باقری کد کاربری: ۳۱۲۵ کد یکتا: شماره بایگانی:",
+      "text": "کما کان از همکاری و تو جه متصدیان واحدهای صنفی عیارسنچی طلا و نقره تشکر وقدردانی می‌شود .. ا٪ لمتربی فنس اتحادیه- ابراهیم محمدولی سبس ۴۰ ۳i۰۰ حمان طلاء جواهر، نقره وسکه تهران نام کاربری: باقری کد کاربری: ۳۱۲۵ کد یکتا: شماره بایگانی:"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          58,
+          60
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۱-قابل توجه آزمایشگاه‌های عیارسنجی طلا و نقره"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ تلفن: ۲،۸۸۳۰۲۱۱۱ - ۸۸۸۳۶۳۲۰ فکس: ۸۸۸۳۶۳۵۲",
+      "text": "خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ تلفن: ۲،۸۸۳۰۲۱۱۱ - ۸۸۸۳۶۳۲۰ فکس: ۸۸۸۳۶۳۵۲"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

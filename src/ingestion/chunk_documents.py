@@ -4,14 +4,15 @@ from __future__ import annotations
 
 from argparse import ArgumentParser
 from collections import Counter
-from csv import Error
+from csv import DictReader, Error
 from dataclasses import asdict, dataclass, field
 from functools import lru_cache
 from hashlib import sha256
 from json import dumps
 from pathlib import Path
+from re import fullmatch
 from sys import stderr
-from typing import Final, cast
+from typing import Final, Literal, cast
 
 from docling_core.types.doc import (
     DocItemLabel,
@@ -29,10 +30,17 @@ from .chunking.candidates import ChunkCandidate, TokenCounter, build_candidates
 from .chunking.config import RunConfig, load_config
 from .chunking.contract import ElementRole, MetadataContract
 from .chunking.contract_v1 import ChunkRecord
-from .chunking.export import write_jsonl
+from .chunking.export import load_validator, validated_payloads, write_jsonl
 from .chunking.finalize import FinalizedDocument, ProcessingNote, finalize_document
+from .chunking.recovery import (
+    layout_items,
+    needs_layout_recovery,
+    recover_formula_headings,
+    recover_sections,
+)
 from .chunking.relations import DocumentRelations, RelationKind, analyze_relations
 from .clean_sources import (
+    INPUT,
     NORMALIZATION_VERSION,
     OUTPUT,
     REGISTER,
@@ -44,8 +52,11 @@ from .clean_sources import (
     _read_index,
     _register,
 )
+from .cleaning.prepare import read_source
+from .crawlers.common import STATUS_OK_OCR_PENDING, SUCCESS_STATUSES
 
 SAMPLE_JSONL: Final[Path] = ROOT / "data/processed/phase-0/phase0-vector-kb.sample.jsonl"
+MANIFEST: Final[Path] = ROOT / "reports/phase-0/crawl/phase-0-crawl-manifest.csv"
 
 
 @dataclass(slots=True, frozen=True)
@@ -110,6 +121,35 @@ def _block_text(item: TextItem | TableItem, linearized: object, location: str) -
     raise ValueError(f"{location}: missing linearized table")
 
 
+def _chunk_items(document: DoclingDocument) -> list[TextItem | TableItem]:
+    """Use the normal Docling structure unless it lacks a column or section heading."""
+    items: list[TextItem | TableItem] = []
+    only_table = not document.texts and len(document.tables) == 1
+    for item, _ in document.iterate_items():
+        location = f"{document.name} {item.self_ref}"
+        if not isinstance(item, (TextItem, TableItem)) or item.meta is None:
+            raise ValueError(f"{location}: unsupported element or missing metadata")
+        if isinstance(item, TableItem) and needs_layout_recovery(
+            item, only_table=only_table
+        ):
+            meta = item.meta.get_custom_part()
+            items.extend(layout_items(
+                item,
+                _source_lines(meta.get("goldfx__lines"), location),
+                _block_text(item, meta.get("goldfx__linearized"), location),
+                only_table=only_table,
+            ))
+        else:
+            items.append(item)
+
+    if items and items[0].meta.get_custom_part().get("goldfx__section_path") == []:
+        body = document.body.meta.get_custom_part() if document.body.meta else {}
+        source = body.get("goldfx__source", {})
+        recover_sections(items, source.get("source_title") or document.name)
+    recover_formula_headings(items)
+    return items
+
+
 def _extract_blocks(
     document: DoclingDocument, digest: str, contract: MetadataContract
 ) -> tuple[Block, ...]:
@@ -118,10 +158,8 @@ def _extract_blocks(
     heading_block_index: int | None = None
     paragraphs_under_heading: int = 0
 
-    for index, (item, _) in enumerate(document.iterate_items(), start=1):
+    for index, item in enumerate(_chunk_items(document), start=1):
         location: str = f"{document.name} {item.self_ref}"
-        if not isinstance(item, (TextItem, TableItem)) or item.meta is None:
-            raise ValueError(f"{location}: unsupported element or missing metadata")
         meta = item.meta.get_custom_part()
         headings = meta.get("goldfx__section_path")
         if not isinstance(headings, list) or not headings or not all(
@@ -142,9 +180,13 @@ def _extract_blocks(
                 paragraphs_under_heading += 1
                 paragraph_index = paragraphs_under_heading
 
+        # A layout table may give rise to several distinct spans of one element.
+        block_id = f"{document.name}@{digest}:{item.self_ref}"
+        if "goldfx__table_offset" in meta:
+            block_id += f":{meta['goldfx__table_offset']}"
         blocks.append(
             Block(
-                block_id=f"{document.name}@{digest}:{item.self_ref}",
+                block_id=block_id,
                 block_index=index,
                 element=item,
                 section_index=section_index,
@@ -191,12 +233,17 @@ def _load_document(
             f"{entry.source_id}: JSON metadata differs from the index or register"
         )
 
+    blocks = _extract_blocks(document, digest, contract)
+    if not meta.get("goldfx__derived_title") and isinstance(
+        blocks[0].element, SectionHeaderItem
+    ):
+        meta = {**meta, "goldfx__derived_title": blocks[0].text}
     return DocumentBlocks(
         source_id=entry.source_id,
         normalization_version=entry.normalization_version,
         output_sha256=digest,
         document=document,
-        blocks=_extract_blocks(document, digest, contract),
+        blocks=blocks,
         chunk_source=contract.project_document(document.name, digest, source, meta),
     )
 
@@ -206,15 +253,16 @@ def load_documents(
     register_path: Path = REGISTER,
     *,
     contract: MetadataContract | None = None,
+    source_ids: frozenset[str] = SAMPLE,
 ) -> tuple[DocumentBlocks, ...]:
-    """Read the Phase 0 sample in source order and verify each cleaned document."""
+    """Verify selected cleaned documents, defaulting to the Phase 0 sample."""
     if contract is None:
         contract = load_config().contract
     entries: Index = _read_index(index_path)
     register: Register = _register(register_path)
     documents: list[DocumentBlocks] = []
 
-    for source_id in sorted(SAMPLE):
+    for source_id in sorted(source_ids):
         entry: Entry | None = entries.get((source_id, NORMALIZATION_VERSION))
         if entry is None or entry.status != "passed":
             raise ValueError(
@@ -360,7 +408,7 @@ def _preview_chunks(
 
 
 def _export_chunks(
-    documents: tuple[DocumentBlocks, ...], config: RunConfig, output: Path
+    documents: tuple[DocumentBlocks, ...], config: RunConfig, output: Path | None
 ) -> int:
     count: TokenCounter = _load_token_counter(config)
     records: list[ChunkRecord] = []
@@ -373,10 +421,13 @@ def _export_chunks(
         records.extend(finalized.records)
         notes.extend(finalized.notes)
     review: int = sum(record.validation_status == "needs_review" for record in records)
-    if not review:
+    if not review and output is not None:
         write_jsonl(tuple(records), output)
+    if not review and output is None:
+        for _ in validated_payloads(tuple(records), load_validator()):
+            pass
     print(dumps({
-        "output": str(output) if not review else None,
+        "output": str(output) if not review and output is not None else None,
         "documents": len(documents),
         "source_blocks": sum(len(document.blocks) for document in documents),
         "chunks": len(records),
@@ -387,11 +438,212 @@ def _export_chunks(
     return int(review > 0)
 
 
+def _read_manifest(path: Path) -> tuple[dict[str, dict[str, str]], set[str]]:
+    """Keep ambiguous crawl IDs visible so other documents can still be checked."""
+    manifest: dict[str, dict[str, str]] = {}
+    duplicates: set[str] = set()
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        rows = DictReader(stream)
+        if not {"source_id", "status", "md_path", "source_uri", "content_type"}.issubset(
+            rows.fieldnames or ()
+        ):
+            raise ValueError(f"Missing columns in {path}")
+        for row in rows:
+            source_id = row["source_id"]
+            if not source_id:
+                raise ValueError(f"Missing source ID in {path} at row {rows.line_num}")
+            if source_id in manifest:
+                duplicates.add(source_id)
+            manifest[source_id] = row
+    return manifest, duplicates
+
+
+def _corpus_entry(
+    source_id: str,
+    registered: dict[str, str],
+    crawl: dict[str, str],
+    entries: Index,
+) -> Entry:
+    """Match the registered and crawled input to the active cleaning revision."""
+    if not fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", source_id):
+        raise ValueError("Invalid source ID")
+    if (
+        registered.get("permission_status") != "approved"
+        or registered.get("purpose") != "rag"
+        or registered.get("access_route") != "crawl"
+    ):
+        raise ValueError("Source register does not approve crawled RAG use")
+    if crawl.get("status") not in SUCCESS_STATUSES:
+        raise ValueError(f"No successful crawl entry (status={crawl.get('status')})")
+    markdown: Path = INPUT / f"{source_id}.md"
+    if (
+        (ROOT / crawl["md_path"]).resolve() != markdown.resolve()
+        or crawl["source_uri"] != registered.get("url")
+        or crawl["content_type"] != registered.get("content_type")
+    ):
+        raise ValueError("Crawl path, source URL or type differs from the register or input")
+    entry: Entry | None = entries.get((source_id, NORMALIZATION_VERSION))
+    if entry is None or entry.status != "passed":
+        raise ValueError(f"No passed cleaning entry for v{NORMALIZATION_VERSION}")
+    raw: bytes = markdown.read_bytes()
+    if sha256(raw).hexdigest() != entry.source_sha256:
+        raise ValueError("Markdown SHA-256 differs from the cleaning index")
+    source = read_source(
+        source_id, raw.decode("utf-8-sig").replace("\r\n", "\n"), registered
+    )
+    expected_ocr = "done" if crawl["status"] == STATUS_OK_OCR_PENDING else "not_needed"
+    if source.meta["ocr_status"] != expected_ocr:
+        raise ValueError(f"Expected ocr_status={expected_ocr} in {markdown.name}")
+    return entry
+
+
+@dataclass(slots=True)
+class CorpusDocumentResult:
+    """Report one document and retain the evidence needed to investigate it."""
+
+    source_id: str
+    stage: str = "input"
+    status: Literal["passed", "failed", "needs_review", "excluded"] = "failed"
+    source_blocks: int = 0
+    chunks: int = 0
+    max_tokens: int = 0
+    error: str | None = None
+    reviews: list[dict[str, object]] = field(default_factory=list)
+
+
+def _run_corpus(
+    config: RunConfig, output: Path | None, exclude_fatal: frozenset[str]
+) -> int:
+    """Check all expected sources and publish only validated records."""
+    register: Register = _register(REGISTER)
+    index_path: Path = OUTPUT / "index.csv"
+    entries: Index = _read_index(index_path)
+    manifest, duplicates = _read_manifest(MANIFEST)
+    source_ids: set[str] = {
+        source_id for source_id, row in register.items()
+        if row.get("purpose") == "rag" and row.get("permission_status") == "approved"
+        and row.get("access_route") == "crawl"
+    }
+    source_ids.update(
+        sid for sid, row in manifest.items() if row["status"] in SUCCESS_STATUSES
+    )
+    source_ids.update(path.stem for path in INPUT.glob("*.md"))
+    source_ids.update(
+        sid for sid, revision in entries if revision in {"", NORMALIZATION_VERSION}
+    )
+    source_ids.update(duplicates)
+    count: TokenCounter = _load_token_counter(config)
+    validator = load_validator()
+    contract: MetadataContract = config.contract
+    results: list[CorpusDocumentResult] = []
+    records: list[ChunkRecord] = []
+    for source_id in sorted(source_ids):
+        result = CorpusDocumentResult(source_id)
+        results.append(result)
+        registered = register.get(source_id, {})
+        try:
+            if source_id in duplicates:
+                raise ValueError("Duplicate source ID in the crawl manifest")
+            entry = _corpus_entry(
+                source_id, registered, manifest.get(source_id, {}), entries
+            )
+            result.stage = "docling"
+            document = _load_document(entry, index_path.parent, registered, contract)
+            result.source_blocks = len(document.blocks)
+            result.stage = "boundaries"
+            structure = analyze_boundaries(document)
+            result.stage = "relations"
+            analysis = analyze_relations(document, structure)
+            result.stage = "candidates"
+            candidates = build_candidates(document, structure, analysis, config, count)
+            result.stage = "finalize"
+            finalized = finalize_document(
+                document, structure, analysis, candidates, config, count
+            )
+            result.chunks = len(finalized.records)
+            result.max_tokens = max(
+                (record.chunk_size_tokens for record in finalized.records), default=0
+            )
+
+            reviews = {
+                record.chunk_id: record for record in finalized.records
+                if record.validation_status == "needs_review"
+            }
+            if reviews:
+                result.stage = "review"
+                result.status = "needs_review"
+                for note in finalized.notes:
+                    if note.kind != "needs_review":
+                        continue
+                    record = reviews[note.chunk_id]
+                    result.reviews.append({
+                        **asdict(note),
+                        "tokens": record.chunk_size_tokens,
+                        "limit": config.max_tokens,
+                        "locations": [
+                            {
+                                "block_id": element.block_id,
+                                "lines": element.source_lines,
+                                "page": element.page,
+                                "image": element.image,
+                            }
+                            for element in record.source_elements
+                            if element.role in {"body", "heading"}
+                        ],
+                    })
+                continue
+            result.stage = "schema"
+            for _ in validated_payloads(finalized.records, validator):
+                pass
+        except (Error, OSError, ValueError) as exc:
+            result.error = str(exc)
+            continue
+        result.stage = "complete"
+        result.status = "passed"
+        records.extend(finalized.records)
+
+    failed_ids = {result.source_id for result in results if result.status != "passed"}
+    if invalid_exclusions := exclude_fatal - failed_ids:
+        raise ValueError(
+            f"Cannot exclude passed or unknown sources: {sorted(invalid_exclusions)}"
+        )
+    for result in results:
+        if result.source_id in exclude_fatal:
+            result.status = "excluded"
+    statuses = Counter(result.status for result in results)
+    success = bool(records) and not (failed_ids - exclude_fatal)
+    if success and output is not None:
+        write_jsonl(tuple(records), output, validator=validator)
+    print(dumps({
+        "output": str(output) if success and output is not None else None,
+        "expected": len(source_ids),
+        "passed": statuses["passed"],
+        "needs_review": statuses["needs_review"],
+        "failed": statuses["failed"],
+        "excluded": sorted(exclude_fatal),
+        "chunks": len(records),
+        "config_hash": config.config_hash,
+        "documents": [asdict(result) for result in results],
+    }, ensure_ascii=False, indent=2))
+    return int(not success)
+
+
 def main() -> int:
     """Inspect Phase 0 chunk inputs, preview candidates, or export final records."""
     parser = ArgumentParser(description="Inspect and export Phase 0 chunks.")
     parser.add_argument("--config", type=Path, metavar="PATH", help="use a config JSON")
+    parser.add_argument(
+        "--all", action="store_true", dest="all_sources",
+        help="check or export the whole crawled RAG corpus",
+    )
+    parser.add_argument(
+        "--exclude-fatal", action="append", default=[], metavar="SOURCE_ID",
+        help="exclude a confirmed unprocessable source from a full export (repeatable)",
+    )
     modes = parser.add_mutually_exclusive_group()
+    modes.add_argument(
+        "--check", action="store_true", help="validate without writing JSONL"
+    )
     modes.add_argument(
         "--show-config", metavar="HASH", help="show the run settings for a config_hash"
     )
@@ -405,16 +657,30 @@ def main() -> int:
     )
     modes.add_argument(
         "--export-jsonl", nargs="?", const=SAMPLE_JSONL, type=Path, metavar="PATH",
-        help="validate and write the Phase 0 sample JSONL",
+        help="validate and write JSONL (the sample path is the default)",
     )
     args = parser.parse_args()
+    if args.all_sources and not (args.check or args.export_jsonl is not None):
+        parser.error("--all requires --check or --export-jsonl PATH")
+    if args.exclude_fatal and not (args.all_sources and args.export_jsonl is not None):
+        parser.error("--exclude-fatal requires --all --export-jsonl PATH")
     try:
+        if (
+            args.all_sources and args.export_jsonl is not None
+            and args.export_jsonl.resolve() == SAMPLE_JSONL.resolve()
+        ):
+            parser.error("--all requires an output path distinct from the sample")
         config: RunConfig = load_config(args.show_config, path=args.config)
         contract: MetadataContract = config.contract
         if args.show_config is not None:
             print(config.model_dump_json(indent=2))
             return 0
-        documents: tuple[DocumentBlocks, ...] = load_documents(contract=contract)
+        if args.all_sources:
+            return _run_corpus(config, args.export_jsonl, frozenset(args.exclude_fatal))
+        requested = args.inspect_block[0] if args.inspect_block else args.preview_chunks
+        documents = load_documents(
+            contract=contract, source_ids=frozenset({requested}) if requested else SAMPLE
+        )
         if args.inspect_block:
             source_id, index_text = args.inspect_block
             _inspect_block(documents, config, source_id, int(index_text))
@@ -422,7 +688,7 @@ def main() -> int:
         if args.preview_chunks is not None:
             _preview_chunks(documents, config, args.preview_chunks)
             return 0
-        if args.export_jsonl is not None:
+        if args.check or args.export_jsonl is not None:
             return _export_chunks(documents, config, args.export_jsonl)
         structures: tuple[DocumentStructure, ...] = tuple(
             analyze_boundaries(document) for document in documents

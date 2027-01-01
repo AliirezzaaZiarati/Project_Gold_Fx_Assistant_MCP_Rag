@@ -1,0 +1,339 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-019",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 13324224420484527547,
+    "filename": "estjt-rag-019.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/texts/4"
+      },
+      {
+        "cref": "#/texts/5"
+      },
+      {
+        "cref": "#/texts/6"
+      },
+      {
+        "cref": "#/texts/7"
+      },
+      {
+        "cref": "#/texts/8"
+      },
+      {
+        "cref": "#/texts/9"
+      },
+      {
+        "cref": "#/texts/10"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-019",
+        "source_uri": "https://www.estjt.ir/2020/06/13/%d9%85%d9%85%d9%86%d9%88%d8%b9%db%8c%d8%aa-%d8%ae%d8%b1%db%8c%d8%af-%d9%88-%d9%81%d8%b1%d9%88%d8%b4-%d8%a2%d8%a8%d8%b4%d8%af%d9%87-%da%a9%d9%85%d8%aa%d8%b1-%d8%a7%d8%b2-%d8%b9%db%8c%d8%a7%d8%b1-735/",
+        "canonical_url": "https://www.estjt.ir/2020/06/13/ممنوعیت-خرید-و-فروش-آبشده-کمتر-از-عیار-735/",
+        "source_title": "اطلاعیه 38-ممنوعیت خرید و فروش آبشده کمتر از عیار 735",
+        "source_type": "image",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:40:35+03:30",
+        "published_at": "2020-06-13T04:20:15+00:00",
+        "content_hash": "c0df47ee93827fb21db9ac53ac70a5d98f7bc696cc530ac651d837d8a8c4eb1e",
+        "raw_sha256": "7a4a59cddb39bc0b8c2412aa35a72d9eb546a8efedd632c25ea3a3ad184592b9",
+        "extraction_method": "oneocr",
+        "ocr_status": "done",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵"
+        ]
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵",
+      "text": "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          23,
+          27
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "اتحادیه تاریخ: ۱۳۹۹/۰۳/۲۲ فکوشف کان و فروشندکان و سازندکان شماره:",
+      "text": "اتحادیه تاریخ: ۱۳۹۹/۰۳/۲۲ فکوشف کان و فروشندکان و سازندکان شماره:"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          28,
+          31
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۱۱۹۷۸ DOC طلا، جواهر، نقره و سکه تهران بیوست:",
+      "text": "۱۱۹۷۸ DOC طلا، جواهر، نقره و سکه تهران بیوست:"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          32,
+          41
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "نداره شماره ثبت: ۳۱ و میی سال جهش تولید اطلاعیه شماره ۳۸ باسلام و احترام و آرزوی سلامتی برای همکاران ارجمند طبق مصوبه جلسه برگزار شده با حضور جمعی از اعضای صنف و هیات مدیره اتحادیه. باطلاع می‌رساند از تاریخ ۱۳۹۹/۰۵/۰۱ طلاهای آب‌شده قابل قبول، جهت خرید وفروش ونقل وانتقال بین اعضای صنفی و بنکداران باید دارای جواب ثبت شده در سیستم گویای اتحادیه باشد و عیار آن جهت ثبت در سیستم کویا الزاما ۷۳۵ به بالا باشد.",
+      "text": "نداره شماره ثبت: ۳۱ و میی سال جهش تولید اطلاعیه شماره ۳۸ باسلام و احترام و آرزوی سلامتی برای همکاران ارجمند طبق مصوبه جلسه برگزار شده با حضور جمعی از اعضای صنف و هیات مدیره اتحادیه. باطلاع می‌رساند از تاریخ ۱۳۹۹/۰۵/۰۱ طلاهای آب‌شده قابل قبول، جهت خرید وفروش ونقل وانتقال بین اعضای صنفی و بنکداران باید دارای جواب ثبت شده در سیستم گویای اتحادیه باشد و عیار آن جهت ثبت در سیستم کویا الزاما ۷۳۵ به بالا باشد."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          42,
+          43
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "از تاریخ ذکر شده، آب‌شده‌های با عیار کمتر از ۷۳۵ به رسمیت شناخته نخواهند شد وهر کونه خرید و فروش ونقل و انتقال آب‌شده با عیار کمتر از ۷۳۵ تخلف خواهد بود.",
+      "text": "از تاریخ ذکر شده، آب‌شده‌های با عیار کمتر از ۷۳۵ به رسمیت شناخته نخواهند شد وهر کونه خرید و فروش ونقل و انتقال آب‌شده با عیار کمتر از ۷۳۵ تخلف خواهد بود."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          44,
+          45
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "بدیهی است پس از تاریخ اعلام شده در صورت بروز تخلف، با متخلفان طبق ماده ۲۸ قانون نظام صنفی برخورد خواهد شد و تمام ضرر و زیان‌های وارده به اعضای صنفی، بر عهده معامله کنندگان خواهد بود.",
+      "text": "بدیهی است پس از تاریخ اعلام شده در صورت بروز تخلف، با متخلفان طبق ماده ۲۸ قانون نظام صنفی برخورد خواهد شد و تمام ضرر و زیان‌های وارده به اعضای صنفی، بر عهده معامله کنندگان خواهد بود."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          46,
+          47
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "ضمنا در این خصوص هماهنگیهای لازم با اتحادیه سایر شهرها جهت الزام عیارسنجی‌های شهرستانها به اجرای مصوبه مذکور بعمل خواهد آمد.",
+      "text": "ضمنا در این خصوص هماهنگیهای لازم با اتحادیه سایر شهرها جهت الزام عیارسنجی‌های شهرستانها به اجرای مصوبه مذکور بعمل خواهد آمد."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          48,
+          48
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "بدیهی است مصوبه فوق در خصوص طلای آب‌شده است وعیار استاندارد مصنوعات طلا همچنان ۷۵۰ می‌باشد.",
+      "text": "بدیهی است مصوبه فوق در خصوص طلای آب‌شده است وعیار استاندارد مصنوعات طلا همچنان ۷۵۰ می‌باشد."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          49,
+          50
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "کماکان از همکاری و توجه همه همکاران گرامی به اطلاعیه‌های صادره از سوی اتحادیه تشکر و قدردانی می‌شود.",
+      "text": "کماکان از همکاری و توجه همه همکاران گرامی به اطلاعیه‌های صادره از سوی اتحادیه تشکر و قدردانی می‌شود."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          51,
+          53
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "وتد کان وماز رئیس اتحادبه ابراهیم محمدولی تام کاربری: باقری کد کاربری: ۳۱۲۵ کدیکتا شماره بایکانی:",
+      "text": "وتد کان وماز رئیس اتحادبه ابراهیم محمدولی تام کاربری: باقری کد کاربری: ۳۱۲۵ کدیکتا شماره بایکانی:"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          54,
+          56
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۸-ممنوعیت خرید و فروش آب‌شده کمتر از عیار ۷۳۵"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری بور. بلاک ۵۳ تلفن: ۲۰۸۸۳۰۲۱۱۱ - ۸۸۸۳۵۳۲۰ فکس: ۸۸۸۳۵۳۵۲",
+      "text": "خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری بور. بلاک ۵۳ تلفن: ۲۰۸۸۳۰۲۱۱۱ - ۸۸۸۳۵۳۲۰ فکس: ۸۸۸۳۵۳۵۲"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

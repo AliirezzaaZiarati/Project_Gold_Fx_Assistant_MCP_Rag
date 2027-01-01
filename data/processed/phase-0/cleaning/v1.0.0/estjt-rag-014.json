@@ -1,0 +1,360 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-014",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 9887744450784669908,
+    "filename": "estjt-rag-014.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/texts/4"
+      },
+      {
+        "cref": "#/texts/5"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/9"
+      },
+      {
+        "cref": "#/texts/10"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-014",
+        "source_uri": "https://www.estjt.ir/2022/08/14/%d8%a7%d8%b7%d9%84%d8%a7%d8%b9%db%8c%d9%87-52-%d9%82%d8%a7%d8%a8%d9%84-%d8%aa%d9%88%d8%ac%d9%87-%d8%aa%d9%85%d8%a7%d9%85%db%8c-%d9%88%d8%a7%d8%ad%d8%af%d9%87%d8%a7%db%8c-%d8%b5%d9%86%d9%81%db%8c/",
+        "canonical_url": "https://www.estjt.ir/2022/08/14/اطلاعیه-52-قابل-توجه-تمامی-واحدهای-صنفی/",
+        "source_title": "اطلاعیه 52-الزامات واحدهای صنفی در خصوص خرید و فروش سکه",
+        "source_type": "image",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:40:16+03:30",
+        "published_at": "2022-08-14T09:48:34+00:00",
+        "content_hash": "57a10b240206d0c0b542f6c1093688efdf9f3f52d65ffdea5346f127f6cc1817",
+        "raw_sha256": "1b7566db2a1e022ff9ba9c10a321789211cfc86149f0d48b33c537502049643b",
+        "extraction_method": "oneocr",
+        "ocr_status": "done",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/6"
+        },
+        {
+          "cref": "#/texts/7"
+        },
+        {
+          "cref": "#/texts/8"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه"
+        ]
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه",
+      "text": "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          23,
+          29
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "اتحادیه صنف فروشند کان وسازن اتحادیه تاریخ ۱۲۰۱/۰۵/۰۹ فروشندکان و سازندکان شماره: ۳۳۸۳۱ ب ۴ کان طلا، جواهر، نقره وسکه تهران تاسیس ۰ ۴ م.",
+      "text": "اتحادیه صنف فروشند کان وسازن اتحادیه تاریخ ۱۲۰۱/۰۵/۰۹ فروشندکان و سازندکان شماره: ۳۳۸۳۱ ب ۴ کان طلا، جواهر، نقره وسکه تهران تاسیس ۰ ۴ م."
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          30,
+          32
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "طلا، جواهر، نقره و سکه تهران ندارد پیوست:",
+      "text": "طلا، جواهر، نقره و سکه تهران ندارد پیوست:"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          33,
+          35
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "شماره ثبت: ۳۱ تولید، دانش بنیان و اشتغال آفرین اطلاعیه شماره ۵۲",
+      "text": "شماره ثبت: ۳۱ تولید، دانش بنیان و اشتغال آفرین اطلاعیه شماره ۵۲"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          36,
+          36
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "#باسلام و احترام خدمت همکاران کرامی و عرض تسلیت به مناسبت ایام سوکواری و شهادت سید و سالار",
+      "text": "#باسلام و احترام خدمت همکاران کرامی و عرض تسلیت به مناسبت ایام سوکواری و شهادت سید و سالار"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          37,
+          39
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "شهیدان امام حسین (ع) به تمام عاشقان و مریدان آن حضرت * پیرو اطلاعیه شماره ۳۹ از همکاران محترم خواهشمند است بمنظور جلو گیری از بروز مشکلات صنفی به موارد ذیل دقت و توجه کافی داشته باشند:",
+      "text": "شهیدان امام حسین (ع) به تمام عاشقان و مریدان آن حضرت * پیرو اطلاعیه شماره ۳۹ از همکاران محترم خواهشمند است بمنظور جلو گیری از بروز مشکلات صنفی به موارد ذیل دقت و توجه کافی داشته باشند:"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          40,
+          40
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "فقط واحدهای صنفی دارای پروانه کسب سکه فروشی مجاز به فروش سکه و مسکو کات می‌باشند.",
+      "text": "فقط واحدهای صنفی دارای پروانه کسب سکه فروشی مجاز به فروش سکه و مسکو کات می‌باشند.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          41,
+          42
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "فروش سکه توسط دارند گان پروانه کسب سکه فروشی، با کارت و کیوم واحد صنفی و هولو گرام‌های مورد تایید اتحادیه مجاز می‌باشد.",
+      "text": "فروش سکه توسط دارند گان پروانه کسب سکه فروشی، با کارت و کیوم واحد صنفی و هولو گرام‌های مورد تایید اتحادیه مجاز می‌باشد.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          43,
+          43
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "سایر همکاران فعال در رستههای دیگر، مجاز به کپی و استفادهاز کارت و کیوم واحدهای صنفی سکه فروشی نمیباشند.",
+      "text": "سایر همکاران فعال در رستههای دیگر، مجاز به کپی و استفادهاز کارت و کیوم واحدهای صنفی سکه فروشی نمیباشند.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          44,
+          47
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "از همکاری و توجه شما تشکر و قدردانی می‌شود.۷ تبتا ۲ رئیس اتحادیه - ابراهیم محمدولی و طلا، جواهر، نقره وسحه تهران نام کاربری: باقری کد کاربری: ۳۱۲۵ کد یکتا: شماره بایگانی:",
+      "text": "از همکاری و توجه شما تشکر و قدردانی می‌شود.۷ تبتا ۲ رئیس اتحادیه - ابراهیم محمدولی و طلا، جواهر، نقره وسحه تهران نام کاربری: باقری کد کاربری: ۳۱۲۵ کد یکتا: شماره بایگانی:"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          48,
+          50
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۵۲-الزامات واحدهای صنفی در خصوص خرید و فروش سکه"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ تلفن: ۲،۸۸۳۰۲۱۱۱ - ۸۸۸۳۶۳۴۰ فکس: ۸۸۸۳۶۳۵۲",
+      "text": "خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ تلفن: ۲،۸۸۳۰۲۱۱۱ - ۸۸۸۳۶۳۴۰ فکس: ۸۸۸۳۶۳۵۲"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

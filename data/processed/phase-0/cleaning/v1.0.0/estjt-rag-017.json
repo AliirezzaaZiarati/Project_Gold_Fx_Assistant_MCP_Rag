@@ -1,0 +1,390 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-017",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 15624798623547263531,
+    "filename": "estjt-rag-017.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/9"
+      },
+      {
+        "cref": "#/texts/10"
+      },
+      {
+        "cref": "#/texts/11"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-017",
+        "source_uri": "https://www.estjt.ir/2021/10/20/%d9%85%d9%82%d8%b1%d8%b1%d8%a7%d8%aa-%d8%ae%d8%b1%db%8c%d8%af-%d9%88-%d9%81%d8%b1%d9%88%d8%b4-%d8%b7%d9%84%d8%a7/",
+        "canonical_url": "https://www.estjt.ir/2021/10/20/مقررات-خرید-و-فروش-طلا/",
+        "source_title": "اطلاعیه 47-مقررات خرید و فروش طلا",
+        "source_type": "image",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:40:28+03:30",
+        "published_at": "2021-10-20T05:19:35+00:00",
+        "content_hash": "65c382a2bfbc00ee4bf8aea2382b07ddda9b81155191689f4a31c76e1a8d41ec",
+        "raw_sha256": "86ffb2b0c8e8f58ee3f224543985b06715e869885bd0e9504fdb6be51921f1cb",
+        "extraction_method": "oneocr",
+        "ocr_status": "done",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/4"
+        },
+        {
+          "cref": "#/texts/5"
+        },
+        {
+          "cref": "#/texts/6"
+        },
+        {
+          "cref": "#/texts/7"
+        },
+        {
+          "cref": "#/texts/8"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+        ]
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "اطلاعیه ۴۷-مقررات خرید و فروش طلا",
+      "text": "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          23,
+          29
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "(۱۱۰) الحادیه صنف فروشندکا اتحادیه تاریخ ۱۲۰۰/۰۷/۲۸ فروشندکان و سازندکان ۲۶۷۹۹ شماره: ............",
+      "text": "(۱۱۰) الحادیه صنف فروشندکا اتحادیه تاریخ ۱۲۰۰/۰۷/۲۸ فروشندکان و سازندکان ۲۶۷۹۹ شماره: ............"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          30,
+          34
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۱۳۴۰ طلا، جواهر، نقره و سکه قهران ن طلاء جواهر، نقره وسکه تهران ندارد پیوست:",
+      "text": "۱۳۴۰ طلا، جواهر، نقره و سکه قهران ن طلاء جواهر، نقره وسکه تهران ندارد پیوست:"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          35,
+          41
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "شماره ثبت: ۳۱ تولید، پشتیبانی‌ها، مانع زدائی‌ها اطلاعیه شماره F۷ قابل توجه کلیه همکاران محترم صنعت طلا، جواهر، نقره و سکه باسلام و احترام و آرزوی صحت و سلامت برای همکاران ارجمند به دلیل مشکلات به وجود آمده و گزارش مکرر در خصوص بروز بر خی تخلفات در زمینه خرید و فروش مصنوعات طلا و جواهر و سکه از همکاران محترم تقاضا می‌شود به نکات ذیل توجه کافی مبذول نمایند:",
+      "text": "شماره ثبت: ۳۱ تولید، پشتیبانی‌ها، مانع زدائی‌ها اطلاعیه شماره F۷ قابل توجه کلیه همکاران محترم صنعت طلا، جواهر، نقره و سکه باسلام و احترام و آرزوی صحت و سلامت برای همکاران ارجمند به دلیل مشکلات به وجود آمده و گزارش مکرر در خصوص بروز بر خی تخلفات در زمینه خرید و فروش مصنوعات طلا و جواهر و سکه از همکاران محترم تقاضا می‌شود به نکات ذیل توجه کافی مبذول نمایند:"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          42,
+          43
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "بنکداران طلا در هنگام خرید مصنوعات طلا کد شناسایی سازنده را کنترل نموده ومصنوعات طلا را از افراد دارای کد شناسایی معتبر خریداری نمایند.",
+      "text": "بنکداران طلا در هنگام خرید مصنوعات طلا کد شناسایی سازنده را کنترل نموده ومصنوعات طلا را از افراد دارای کد شناسایی معتبر خریداری نمایند.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          44,
+          45
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "بنکداران طلا ضمن انجام معامله با افراد معتبر صنفی، مصنوعات خریداری شده را عیارسنجی و از باطل نبودن کد سازنده اطمینان حاصل نمایند. کدهای ابطال شده در وبسایت اتحادیه موجود است.",
+      "text": "بنکداران طلا ضمن انجام معامله با افراد معتبر صنفی، مصنوعات خریداری شده را عیارسنجی و از باطل نبودن کد سازنده اطمینان حاصل نمایند. کدهای ابطال شده در وبسایت اتحادیه موجود است.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          46,
+          47
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "فروشند گان هنگام فروش مصنوعات طلا و جواهر به خصوص در مبالغ بالای ۱۵۰,۰۰۰,۰۰۰ ریال، ملزم به احراز هویت خریدار و دریافت کارت شناسایی می‌باشند.",
+      "text": "فروشند گان هنگام فروش مصنوعات طلا و جواهر به خصوص در مبالغ بالای ۱۵۰,۰۰۰,۰۰۰ ریال، ملزم به احراز هویت خریدار و دریافت کارت شناسایی می‌باشند.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          48,
+          49
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "در هنگام خرید طلا، جواهر نیز حتما فاکتور به نام خریدار باشد و برای احراز هویت کارت ملی مشاهده گردد.",
+      "text": "در هنگام خرید طلا، جواهر نیز حتما فاکتور به نام خریدار باشد و برای احراز هویت کارت ملی مشاهده گردد.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          50,
+          51
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "ضمنا همه اعضاء، متصدیان و کار کنان واحدهای صنفی و خریداران باید کارت واکسیسناسیون کرونا داشته باشند.",
+      "text": "ضمنا همه اعضاء، متصدیان و کار کنان واحدهای صنفی و خریداران باید کارت واکسیسناسیون کرونا داشته باشند.",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          52,
+          53
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "همکاران محترم در نظر داشته باشند رعایت توصیه‌های مذ کور موجب سلامت معاملات صنفی و جلو گیری از بروز شکایات و مشکلات قضایی خواهد شد.",
+      "text": "همکاران محترم در نظر داشته باشند رعایت توصیه‌های مذ کور موجب سلامت معاملات صنفی و جلو گیری از بروز شکایات و مشکلات قضایی خواهد شد."
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          54,
+          56
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "کان وسا رئیس اتحادیه - ابراهیم محمدولی نام کاربری: باقری کد کاربری: ۳۱۲۵ کد یکتا: شماره بایکانی:",
+      "text": "کان وسا رئیس اتحادیه - ابراهیم محمدولی نام کاربری: باقری کد کاربری: ۳۱۲۵ کد یکتا: شماره بایکانی:"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          57,
+          59
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۷-مقررات خرید و فروش طلا"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ تلفن: ۲،۸۸۳۰۲۱۱۱ - ۸۸۸۳۶۳۲۰ فکس: ۸۸۸۳۶۳۵۲",
+      "text": "خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ تلفن: ۲،۸۸۳۰۲۱۱۱ - ۸۸۸۳۶۳۲۰ فکس: ۸۸۸۳۶۳۵۲"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

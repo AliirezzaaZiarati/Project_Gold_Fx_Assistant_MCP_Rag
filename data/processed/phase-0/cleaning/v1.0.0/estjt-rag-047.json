@@ -1,0 +1,252 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-047",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 8731991467970688448,
+    "filename": "estjt-rag-047.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/5"
+      },
+      {
+        "cref": "#/texts/6"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-047",
+        "source_uri": "https://www.estjt.ir/2022/04/20/%d8%aa%d8%ba%db%8c%db%8c%d8%b1-%d9%85%d8%ad%d9%84-%d9%81%d8%b9%d8%a7%d9%84%db%8c%d8%aa-%d9%88%d8%a7%d8%ad%d8%af%d9%87%d8%a7%db%8c-%d9%85%d8%b3%da%a9%d9%88%d9%86%db%8c-%d8%a8%d9%87-%d8%aa%d8%ac%d8%a7/",
+        "canonical_url": "https://www.estjt.ir/2022/04/20/تغییر-محل-فعالیت-واحدهای-مسکونی-به-تجا/",
+        "source_title": "تغییر محل فعالیت واحدهای مسکونی به تجاری",
+        "source_type": "image",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:43:26+03:30",
+        "published_at": "2022-04-20T04:19:17+00:00",
+        "content_hash": "a960b0a04b1f09a8711d291c1df0942ac3d4a474b246bad449d2971fe02cb819",
+        "raw_sha256": "a9d6da4ed877b68f57ea8899d2621c80df423694c5441415487bc58ec21c3038",
+        "extraction_method": "oneocr",
+        "ocr_status": "done",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/4"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": [
+          "تغییر محل فعالیت واحدهای مسکونی به تجاری"
+        ]
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "تغییر محل فعالیت واحدهای مسکونی به تجاری",
+      "text": "تغییر محل فعالیت واحدهای مسکونی به تجاری"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          23,
+          29
+        ],
+        "goldfx__section_path": [
+          "تغییر محل فعالیت واحدهای مسکونی به تجاری"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": ") اتحادیه صنف فروشند کان اتحادیه تاریخ ۱۲۰۱/۰۱/۳۱ فروشندکان و سازندکان ۳۱۷۵۵ شماره:",
+      "text": ") اتحادیه صنف فروشند کان اتحادیه تاریخ ۱۲۰۱/۰۱/۳۱ فروشندکان و سازندکان ۳۱۷۵۵ شماره:"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          30,
+          33
+        ],
+        "goldfx__section_path": [
+          "تغییر محل فعالیت واحدهای مسکونی به تجاری"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "طلا، جواهر، نقره وسکه تهران ن طلا، جواهر، نقره و سکه تهران ندارد ییوست:",
+      "text": "طلا، جواهر، نقره وسکه تهران ن طلا، جواهر، نقره و سکه تهران ندارد ییوست:"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          34,
+          35
+        ],
+        "goldfx__section_path": [
+          "تغییر محل فعالیت واحدهای مسکونی به تجاری"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "شماره ثبت: ۳۱ تولید، دانش بنیان و اشتغال آفرین",
+      "text": "شماره ثبت: ۳۱ تولید، دانش بنیان و اشتغال آفرین"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          36,
+          42
+        ],
+        "goldfx__section_path": [
+          "تغییر محل فعالیت واحدهای مسکونی به تجاری"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "اطلاعیه* قابل توجه تولیدکنندکان صنف و صنعت طلا و جواهر باسلام و احترام و آرزوی قبولی طاعات و عبادات پیرو الزامات اداره استاندارد و تحقیقات صنعتی و سازمان صنعت، معدن و تجارت در راستای ساماندهی واحدهای تولیدی طلا و جواهر، مقتضی است همه تولید کنند گان فعال در واحدهای مسکونی طبق تعهد اخذ شده در زمان صدور کد شناسایی، در اسرع وقت نسبت به تغییر محل فعالیت و کسب و کار خود به واحدهای تجاری اقدام نمایند.",
+      "text": "اطلاعیه* قابل توجه تولیدکنندکان صنف و صنعت طلا و جواهر باسلام و احترام و آرزوی قبولی طاعات و عبادات پیرو الزامات اداره استاندارد و تحقیقات صنعتی و سازمان صنعت، معدن و تجارت در راستای ساماندهی واحدهای تولیدی طلا و جواهر، مقتضی است همه تولید کنند گان فعال در واحدهای مسکونی طبق تعهد اخذ شده در زمان صدور کد شناسایی، در اسرع وقت نسبت به تغییر محل فعالیت و کسب و کار خود به واحدهای تجاری اقدام نمایند.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          43,
+          50
+        ],
+        "goldfx__section_path": [
+          "تغییر محل فعالیت واحدهای مسکونی به تجاری"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "بدیهی است در صورت اتمام مهلت تعیین شده، تمدید کدهای شناسایی تولید کنند گان فعال در واحدهای غیر تجاری با مشکل جدی مواجه خواهند شد./ ه صنف فروش ۱۰ وئیس اتحادیه - ابراهیم محمدولی، جواهر، نقره وم وسکه تهران نام کاربری: باقری کد کاربری: ۳۱۲۵ کد یکتا: شمارە بایگانی:",
+      "text": "بدیهی است در صورت اتمام مهلت تعیین شده، تمدید کدهای شناسایی تولید کنند گان فعال در واحدهای غیر تجاری با مشکل جدی مواجه خواهند شد./ ه صنف فروش ۱۰ وئیس اتحادیه - ابراهیم محمدولی، جواهر، نقره وم وسکه تهران نام کاربری: باقری کد کاربری: ۳۱۲۵ کد یکتا: شمارە بایگانی:"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          51,
+          53
+        ],
+        "goldfx__section_path": [
+          "تغییر محل فعالیت واحدهای مسکونی به تجاری"
+        ],
+        "goldfx__image": "img-001.png",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ تلفن: ۲،۸۸۳۰۲۱۱۱ - ۸۸۸۳۶۳۲۰ فکس: ۸۸۸۳۶۳۵۲",
+      "text": "خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ تلفن: ۲،۸۸۳۰۲۱۱۱ - ۸۸۸۳۶۳۲۰ فکس: ۸۸۸۳۶۳۵۲"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

@@ -1,0 +1,772 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "tgju-rag-005",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 11650989220070168921,
+    "filename": "tgju-rag-005.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/texts/4"
+      },
+      {
+        "cref": "#/texts/5"
+      },
+      {
+        "cref": "#/texts/6"
+      },
+      {
+        "cref": "#/texts/7"
+      },
+      {
+        "cref": "#/texts/8"
+      },
+      {
+        "cref": "#/texts/9"
+      },
+      {
+        "cref": "#/texts/10"
+      },
+      {
+        "cref": "#/texts/11"
+      },
+      {
+        "cref": "#/texts/12"
+      },
+      {
+        "cref": "#/texts/13"
+      },
+      {
+        "cref": "#/texts/14"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/16"
+      },
+      {
+        "cref": "#/groups/1"
+      },
+      {
+        "cref": "#/texts/18"
+      },
+      {
+        "cref": "#/texts/19"
+      },
+      {
+        "cref": "#/texts/20"
+      },
+      {
+        "cref": "#/groups/2"
+      },
+      {
+        "cref": "#/texts/25"
+      },
+      {
+        "cref": "#/texts/26"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "tgju-rag-005",
+        "source_uri": "https://www.tgju.org/news/2638/%D9%81%D8%B1%D9%85%D9%88%D9%84-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B3%DA%A9%D9%87-%D9%88-%D8%B7%D9%84%D8%A7",
+        "canonical_url": "https://www.tgju.org/news/2638/فرمول-محاسبه-قیمت-های-سکه-و-طلا",
+        "source_title": "فرمول محاسبه قیمت های سکه و طلا",
+        "source_type": "html",
+        "publisher": "TGJU (tgju.org)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:43:08+03:30",
+        "published_at": "2014-10-17 01:28:55",
+        "content_hash": "3ecdca1754f6ca6c10f2c8d84ab2145d8ed5d6b812af2748195177fab073f89c",
+        "raw_sha256": null,
+        "extraction_method": "css_selector",
+        "ocr_status": "not_needed",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/15"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/17"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/21"
+        },
+        {
+          "cref": "#/texts/22"
+        },
+        {
+          "cref": "#/texts/23"
+        },
+        {
+          "cref": "#/texts/24"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "فرمول محاسبه قیمت‌های سکه و طلا",
+      "text": "فرمول محاسبه قیمت‌های سکه و طلا"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          21,
+          21
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "فرمول ۱: به دست آوردن مظنه طلای ایران ۱۷ (۷۰۵) عیار از طریق اونس جهانی",
+      "text": "فرمول ۱: به دست آوردن مظنه طلای ایران ۱۷ (۷۰۵) عیار از طریق اونس جهانی"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          23,
+          23
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۹.۵۷۴۲ ÷ (قیمت یک دلار × قیمت یک اونس طلا) = مظنه طلای ایران",
+      "text": "۹.۵۷۴۲ ÷ (قیمت یک دلار × قیمت یک اونس طلا) = مظنه طلای ایران"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          25,
+          25
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "فرمول ۲: به دست آوردن قیمت سکه تمام از طریق اونس جهانی",
+      "text": "فرمول ۲: به دست آوردن قیمت سکه تمام از طریق اونس جهانی"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          27,
+          27
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۴.۲۴۹۲۷ ÷ (قیمت یک دلار × قیمت یک اونس طلا) = قیمت یک عدد سکه تمام",
+      "text": "۴.۲۴۹۲۷ ÷ (قیمت یک دلار × قیمت یک اونس طلا) = قیمت یک عدد سکه تمام"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          29,
+          29
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "فرمول ۳: برای به دست آوردن یک مثقال طلای ۱۸ (۷۵۰) عیار از اونس جهانی",
+      "text": "فرمول ۳: برای به دست آوردن یک مثقال طلای ۱۸ (۷۵۰) عیار از اونس جهانی"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          31,
+          31
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۸.۹۹۹ ÷ (قیمت یک دلار × قیمت یک اونس طلا) = قیمت یک مثقال طلای ۱۸ (۷۵۰) عیار",
+      "text": "۸.۹۹۹ ÷ (قیمت یک دلار × قیمت یک اونس طلا) = قیمت یک مثقال طلای ۱۸ (۷۵۰) عیار"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          33,
+          33
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "فرمول ۴: قیمت یک گرم طلا با هر عیاری از روی مظنه بازار ۱۷ (۷۵۰) عیار",
+      "text": "فرمول ۴: قیمت یک گرم طلا با هر عیاری از روی مظنه بازار ۱۷ (۷۵۰) عیار"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          35,
+          35
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "(۷۰۵ × ۴.۶۰۸) ÷ (× Au مظنه) = قیمت یک گرم طلا با عیار Au",
+      "text": "(۷۰۵ × ۴.۶۰۸) ÷ (× Au مظنه) = قیمت یک گرم طلا با عیار Au"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          37,
+          37
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مثال: یک گرم طلای ۹۲۵ عیار با مظنه روز ۶۱۳۵۵ تومان چه قیمت می‌شود؟ جواب: ۱۷.۴۷۰ تومان",
+      "text": "مثال: یک گرم طلای ۹۲۵ عیار با مظنه روز ۶۱۳۵۵ تومان چه قیمت می‌شود؟ جواب: ۱۷.۴۷۰ تومان"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          39,
+          39
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "فرمول ۵: مقدار طلای قابل خرید با یک مقدار پول معین",
+      "text": "فرمول ۵: مقدار طلای قابل خرید با یک مقدار پول معین"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          41,
+          41
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "(مظنهAu ×) ÷ (۷۰۵ × ۴.۶۰۸ × X) = وزن طلای قابل خرید با X تومان پول و عیار) Au شمش یا آب‌شده (",
+      "text": "(مظنهAu ×) ÷ (۷۰۵ × ۴.۶۰۸ × X) = وزن طلای قابل خرید با X تومان پول و عیار) Au شمش یا آب‌شده ("
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          43,
+          43
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مثال: با ۷۰۰۰۰۰۰ تومان و مظنه روز ۶۱۰۰۰ تومان، چند گرم طلا با عیار (۹۳۵) می‌توان خرید؟",
+      "text": "مثال: با ۷۰۰۰۰۰۰ تومان و مظنه روز ۶۱۰۰۰ تومان، چند گرم طلا با عیار (۹۳۵) می‌توان خرید؟"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          45,
+          45
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "جواب: ۳۹۸.۷۱۱ گرم",
+      "text": "جواب: ۳۹۸.۷۱۱ گرم"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          47,
+          47
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "فرمول ۶. بالابردن عیار طلای پایین",
+      "text": "فرمول ۶. بالابردن عیار طلای پایین"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          49,
+          49
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "وزن طلای موجود = Wm",
+      "text": "وزن طلای موجود = Wm",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          51,
+          51
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "-عیار طلای موجود = Am",
+      "text": "-عیار طلای موجود = Am"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          53,
+          53
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "عیار مورد نیاز مبنای استاندارد = As",
+      "text": "عیار مورد نیاز مبنای استاندارد = As",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          55,
+          55
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "-عیار طلا یا شمش اضافه شده برای عیار کردن (We = (We = Wm × (As-Am) ÷ (Ae – As",
+      "text": "-عیار طلا یا شمش اضافه شده برای عیار کردن (We = (We = Wm × (As-Am) ÷ (Ae – As"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          57,
+          57
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مثال: ۲۰۰ گرم طلای عیار ۷۱۰ را با ۴۰ گرم طلای عیار ۹۵۰ می‌توان به عیار استاندارد ۷۵۰ رساند",
+      "text": "مثال: ۲۰۰ گرم طلای عیار ۷۱۰ را با ۴۰ گرم طلای عیار ۹۵۰ می‌توان به عیار استاندارد ۷۵۰ رساند"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          59,
+          59
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "فرمول ۷. پایین آوردن عیار طلای بالا:",
+      "text": "فرمول ۷. پایین آوردن عیار طلای بالا:"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          61,
+          61
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "وزن طلای موجود = Wm",
+      "text": "وزن طلای موجود = Wm",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          63,
+          63
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "عیار طلای موجود = Am",
+      "text": "عیار طلای موجود = Am",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          65,
+          65
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "عیار مورد نیاز مبنای استاندارد = As",
+      "text": "عیار مورد نیاز مبنای استاندارد = As",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          67,
+          67
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "وزن نقره، برنج یا مس مورد نیاز We =",
+      "text": "وزن نقره، برنج یا مس مورد نیاز We =",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__content_kind": "formula",
+        "goldfx__lines": [
+          69,
+          69
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "We = Wm × (Am-As) ÷ As",
+      "text": "We = Wm × (Am-As) ÷ As"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          71,
+          71
+        ],
+        "goldfx__section_path": [
+          "فرمول محاسبه قیمت‌های سکه و طلا"
+        ]
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مثال: ۲۰۰ گرم طلای عیار ۹۰۰ را با ۴۰ گرم مس می‌توان به عیار استاندارد ۷۵۰ رساند.",
+      "text": "مثال: ۲۰۰ گرم طلای عیار ۹۰۰ را با ۴۰ گرم مس می‌توان به عیار استاندارد ۷۵۰ رساند."
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

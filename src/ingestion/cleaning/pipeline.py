@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collections.abc import Callable
 from importlib.metadata import version
-from re import fullmatch, match, search
+from re import fullmatch, match, search, sub
 from typing import Final
 
 from docling.datamodel.base_models import ConversionStatus, InputFormat
@@ -186,6 +186,13 @@ def _attach_source(
         meta.set_custom_field(NAMESPACE, "derived_title", doc.texts[0].text)
 
 
+def _markdown_block(block: Block) -> str:
+    """Keep autolinks and bare list markers within the original text block."""
+    # These escapes are for Docling. The unescaped block remains the evidence.
+    text: str = sub(r"\bwww\.(?=[\w-])", r"www\\.", block.text)
+    return sub(r"^([0-9]{1,9})([.)])$", r"\1\\\2", text)
+
+
 def clean_document(
     source: Source,
     review: Review | None,
@@ -201,7 +208,7 @@ def clean_document(
     passed("Protected values before and after repair")
     blocks: list[Block] = deduplicate(prepared)
     passed(f"Deduplication ({len(prepared) - len(blocks)} repeated paragraphs)")
-    markdown: str = "\n\n".join(b.text for b in blocks)
+    markdown: str = "\n\n".join(_markdown_block(block) for block in blocks)
     result = converter.convert_string(
         markdown, format=InputFormat.MD, name=f"{source.name}.md"
     )
@@ -216,8 +223,19 @@ def clean_document(
     _attach_source(doc, source, revision, review is not None)
     data: str = doc.model_dump_json(indent=2, exclude_none=True) + "\n"
     restored: DoclingDocument = DoclingDocument.model_validate_json(data)
-    if not restored.validate_tree(restored.body) or not restored.texts:
+    if not restored.validate_tree(restored.body):
         raise ValueError("Empty or invalid Docling tree")
+    if not restored.texts:
+        # A document can consist entirely of a table. Require actual body
+        # evidence, already checked cell by cell against the Markdown above.
+        if not any(
+            cell.text.strip()
+            for table in restored.tables
+            for cell in table.data.table_cells
+            if not cell.column_header
+        ):
+            raise ValueError("Empty or invalid Docling tree")
+        passed("Table-only document with verified body cells")
     for (item, _), block in zip(restored.iterate_items(), blocks, strict=True):
         if not item.meta or item.meta.get_custom_part().get("goldfx__lines") != [
             block.start,

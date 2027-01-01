@@ -70,17 +70,40 @@ def _check_batch(records: tuple[ChunkRecord, ...]) -> None:
                 )
 
 
-def write_jsonl(records: tuple[ChunkRecord, ...], output: Path) -> None:
-    """Validate against the saved schema and replace the output only on success."""
-    _check_batch(records)
+def load_validator() -> Draft202012Validator:
+    """Load and check the schema once per run."""
     schema: dict[str, object] = loads(SCHEMA_PATH.read_text(encoding="utf-8"))
     try:
         Draft202012Validator.check_schema(schema)
     except SchemaError as exc:
         raise ValueError(f"Invalid chunk metadata schema: {exc.message}") from exc
-    validator = Draft202012Validator(
+    return Draft202012Validator(
         schema, format_checker=Draft202012Validator.FORMAT_CHECKER
     )
+
+
+def validated_payloads(
+    records: tuple[ChunkRecord, ...], validator: Draft202012Validator
+) -> Iterator[dict[str, object]]:
+    """Check record identities, links and the schema before yielding JSON data."""
+    _check_batch(records)
+    for record in records:
+        payload: dict[str, object] = record.model_dump(mode="json")
+        error = next(validator.iter_errors(payload), None)
+        if error is not None:
+            raise ValueError(f"Schema violation for {record.chunk_id} at {error.json_path}")
+        yield payload
+
+
+def write_jsonl(
+    records: tuple[ChunkRecord, ...],
+    output: Path,
+    *,
+    validator: Draft202012Validator | None = None,
+) -> None:
+    """Validate against the saved schema and replace the output only on success."""
+    if validator is None:
+        validator = load_validator()
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary: Path | None = None
     try:
@@ -95,13 +118,7 @@ def write_jsonl(records: tuple[ChunkRecord, ...], output: Path) -> None:
             delete=False,
         ) as stream:
             temporary = Path(stream.name)
-            for record in records:
-                payload: dict[str, object] = record.model_dump(mode="json")
-                error = next(validator.iter_errors(payload), None)
-                if error is not None:
-                    raise ValueError(
-                        f"Schema violation for {record.chunk_id} at {error.json_path}"
-                    )
+            for payload in validated_payloads(records, validator):
                 stream.write(
                     dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
                 )

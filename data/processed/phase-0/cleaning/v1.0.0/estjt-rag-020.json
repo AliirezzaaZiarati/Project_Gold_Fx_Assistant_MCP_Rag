@@ -1,0 +1,444 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-020",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 6110446779530224165,
+    "filename": "estjt-rag-020.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/5"
+      },
+      {
+        "cref": "#/texts/6"
+      },
+      {
+        "cref": "#/texts/7"
+      },
+      {
+        "cref": "#/groups/1"
+      },
+      {
+        "cref": "#/texts/9"
+      },
+      {
+        "cref": "#/groups/2"
+      },
+      {
+        "cref": "#/texts/11"
+      },
+      {
+        "cref": "#/texts/12"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-020",
+        "source_uri": "https://www.estjt.ir/2020/07/06/%db%8c%d8%a7%d8%af%d8%a2%d9%88%d8%b1%db%8c-%d8%a8%d8%b1%d8%ae%db%8c-%d9%82%d9%88%d8%a7%d9%86%db%8c%d9%86-%d9%88-%d9%85%d9%82%d8%b1%d8%b1%d8%a7%d8%aa-%d9%85%d9%87%d9%85-%d8%b5%d9%86%d9%81%db%8c/",
+        "canonical_url": "https://www.estjt.ir/2020/07/06/یادآوری-برخی-قوانین-و-مقررات-مهم-صنفی/",
+        "source_title": "اطلاعیه 39-یادآوری برخی قوانین و مقررات مهم صنفی",
+        "source_type": "image",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:40:38+03:30",
+        "published_at": "2020-07-06T04:20:10+00:00",
+        "content_hash": "3bdd9286ad2f3ba8c30ee38df1b7daf80c252d137aa0161485a53ed96c9b0526",
+        "raw_sha256": "729c0ee5db9fe2b3aff22b713cc89c79a3a58f98986be71e353b8c07899d5d1b",
+        "extraction_method": "oneocr",
+        "ocr_status": "done",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/2"
+        },
+        {
+          "cref": "#/texts/3"
+        },
+        {
+          "cref": "#/texts/4"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/8"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/10"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ]
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی",
+      "text": "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          23,
+          36
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "ممازیة متاة فروکت اتحادیه تاریخ ۱۳۹۹/۰۲/۱ فروشندکان و سازندکان شهاره: ۱۲۹۵۳ طلا، جواهر، نقره وسکه تهران ندارد شماره ثبت: ۳۱ ییوست سال جهش تولید اطلاعیه شماره ۳۹ باسلام و احترام و آرزوی سلامتی و شاد کامی برای همکاران ګرامی بیرو اطلاعیه‌های قبلی ونظر به اهمیت ویزه برخی قوانین ومقررات صنفی، خواهشمند است در جهت رعایت موارد ذیل اهتمام وتوجه ویزه مبدول نمایید:",
+      "text": "ممازیة متاة فروکت اتحادیه تاریخ ۱۳۹۹/۰۲/۱ فروشندکان و سازندکان شهاره: ۱۲۹۵۳ طلا، جواهر، نقره وسکه تهران ندارد شماره ثبت: ۳۱ ییوست سال جهش تولید اطلاعیه شماره ۳۹ باسلام و احترام و آرزوی سلامتی و شاد کامی برای همکاران ګرامی بیرو اطلاعیه‌های قبلی ونظر به اهمیت ویزه برخی قوانین ومقررات صنفی، خواهشمند است در جهت رعایت موارد ذیل اهتمام وتوجه ویزه مبدول نمایید:"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          37,
+          37
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "در معاملات صنفی با مبلغ بالاتر از ۱۵۰,۰۰۰,۰۰۰ ریال احراز هویت واخذ مدارک شناسایی از خریدار الزامی است.",
+      "text": "در معاملات صنفی با مبلغ بالاتر از ۱۵۰,۰۰۰,۰۰۰ ریال احراز هویت واخذ مدارک شناسایی از خریدار الزامی است.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          38,
+          39
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "در خصوص فروش مصنوعاتی که در ساخت آنها از سنگ‌های اتمی و نیمه قیمتی استفاده شده، درج وزن سنگٹ در فاکتور و کسر نمودن وزن سنگک از وزن کل مصنوع الزامی است.",
+      "text": "در خصوص فروش مصنوعاتی که در ساخت آنها از سنگ‌های اتمی و نیمه قیمتی استفاده شده، درج وزن سنگٹ در فاکتور و کسر نمودن وزن سنگک از وزن کل مصنوع الزامی است.",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          40,
+          40
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "فروش مصنوعات طلا و جواهر در کار گاههای تولیدی و دفائر کار به افرادی غیر از همکاران صنفی، ممنوع می‌باشد.",
+      "text": "فروش مصنوعات طلا و جواهر در کار گاههای تولیدی و دفائر کار به افرادی غیر از همکاران صنفی، ممنوع می‌باشد.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          41,
+          41
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "F. خرید وفروش طلای آب‌شده فقط در واحدهای صنفی که دارای مجوز آب‌شده فروشی هستند مجاز می‌باشد.",
+      "text": "F. خرید وفروش طلای آب‌شده فقط در واحدهای صنفی که دارای مجوز آب‌شده فروشی هستند مجاز می‌باشد."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          42,
+          43
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۵ خرید و فروش سکه فقط با دریاقت مجوز از اتحادیه و با کارت وکیوم واحد صنفی وهولو گرام دریافتی از اتحادیه مجاز می‌باشد.",
+      "text": "۵ خرید و فروش سکه فقط با دریاقت مجوز از اتحادیه و با کارت وکیوم واحد صنفی وهولو گرام دریافتی از اتحادیه مجاز می‌باشد."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          44,
+          45
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "و در هنگام فروش مصنوعات طلا وجواهر، درج مشخصات کامل (نوع مصنوع، وزن مصنوع، وزن سنگک‌ها، مظنه روز و ...) در فاکتور فروش معتبر که مشخصات کامل واحد صنفی نیز در آن درج شده باشد، الزامی است.",
+      "text": "و در هنگام فروش مصنوعات طلا وجواهر، درج مشخصات کامل (نوع مصنوع، وزن مصنوع، وزن سنگک‌ها، مظنه روز و ...) در فاکتور فروش معتبر که مشخصات کامل واحد صنفی نیز در آن درج شده باشد، الزامی است."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          46,
+          47
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "افراد صنفی موظف به فعالیت در رسته قید شده در پروانه کسب خود هستند وخرده فروشی مصنوعات طلا برای بنکداران غیر مجاز است.",
+      "text": "افراد صنفی موظف به فعالیت در رسته قید شده در پروانه کسب خود هستند وخرده فروشی مصنوعات طلا برای بنکداران غیر مجاز است.",
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          48,
+          49
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۸ خرید وفروش طلا وسکه فقط به صورت فیزیکی مورد تایید می‌باشد واز نظر اتحادیه معاملات موسوم به معاملات کاغذی وفردایی فاقد اعتبار است.",
+      "text": "۸ خرید وفروش طلا وسکه فقط به صورت فیزیکی مورد تایید می‌باشد واز نظر اتحادیه معاملات موسوم به معاملات کاغذی وفردایی فاقد اعتبار است."
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          50,
+          51
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "خرید و فروش ارز فقط توسط صرافیهای دارای مجوز از بانک مرکزی امکانیذیر است وسایر واحدهای صنفی نمی‌توانند در این زمینه فعالیتی داشته باشند.",
+      "text": "خرید و فروش ارز فقط توسط صرافیهای دارای مجوز از بانک مرکزی امکانیذیر است وسایر واحدهای صنفی نمی‌توانند در این زمینه فعالیتی داشته باشند.",
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          52,
+          53
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "امید است در سایه رعایت قوانین ومقررات واحترام به حقوق صنفی همکاران وحقوق خریداران مصنوعات طلاء جواهر، نقره و سکه، شاهد اعتلای نام واعتبار صنعت طلا، جواهر نقوه وسکه کشور یاشیم.",
+      "text": "امید است در سایه رعایت قوانین ومقررات واحترام به حقوق صنفی همکاران وحقوق خریداران مصنوعات طلاء جواهر، نقره و سکه، شاهد اعتلای نام واعتبار صنعت طلا، جواهر نقوه وسکه کشور یاشیم."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          54,
+          59
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۳۹-یادآوری برخی قوانین و مقررات مهم صنفی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "وجنه کلر رئیس اتحادیه - ابراهیم محمدولی تام کاربری: یاقری کد کاربری: ۳۱۲۵ کد بکتا: شمارة بایکانی خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری بور. بلاک ۵۳ تلفن: ۲۰۸۸۳۰۲۱۱۱ - ۸۸۸۳۵۳۲۰ فکس: ۸۸۸۳۶۳۵۲",
+      "text": "وجنه کلر رئیس اتحادیه - ابراهیم محمدولی تام کاربری: یاقری کد کاربری: ۳۱۲۵ کد بکتا: شمارة بایکانی خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری بور. بلاک ۵۳ تلفن: ۲۰۸۸۳۰۲۱۱۱ - ۸۸۸۳۵۳۲۰ فکس: ۸۸۸۳۶۳۵۲"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

@@ -21,6 +21,7 @@ from .contract_v1 import (
     SplitPart,
     TableReference,
 )
+from .recovery import table_row_lines
 from .relations import DocumentRelations, RelationKind
 
 if TYPE_CHECKING:
@@ -345,19 +346,7 @@ def _boundary_notes(
 
 
 def _table(block: Block, item: TableItem) -> TableReference:
-    meta = item.meta.get_custom_part() if item.meta is not None else {}
-    rows = meta.get("goldfx__row_lines")
-    if (
-        not isinstance(rows, list)
-        or len(rows) != item.data.num_rows
-        or any(
-            type(line) is not int
-            or not block.source_lines[0] <= line <= block.source_lines[1]
-            for line in rows
-        )
-        or sorted(set(rows)) != rows
-    ):
-        raise ValueError(f"Invalid table row locations for {block.block_id}")
+    rows = table_row_lines(item, block.source_lines, block.block_id)
     headers = sorted(
         (cell for cell in item.data.table_cells if cell.column_header),
         key=lambda cell: (cell.start_row_offset_idx, cell.start_col_offset_idx),
@@ -366,7 +355,7 @@ def _table(block: Block, item: TableItem) -> TableReference:
         table_id=block.block_id,
         element_ref=item.self_ref,
         table_headers=tuple(cell.text for cell in headers),
-        table_row_lines=tuple(rows),
+        table_row_lines=rows,
     )
 
 

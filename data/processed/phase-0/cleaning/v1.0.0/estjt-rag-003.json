@@ -1,0 +1,607 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-003",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 1796579722419077123,
+    "filename": "estjt-rag-003.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/16"
+      },
+      {
+        "cref": "#/groups/1"
+      },
+      {
+        "cref": "#/texts/21"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-003",
+        "source_uri": "https://www.estjt.ir/wp-content/uploads/2024/12/ST-3-04-09.14010505.Dastoorolamale-tashkile-parvande.doc",
+        "canonical_url": "https://www.estjt.ir/wp-content/uploads/2024/12/ST-3-04-09.14010505.Dastoorolamale-tashkile-parvande.doc",
+        "source_title": "",
+        "source_type": "doc",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:39:44+03:30",
+        "published_at": null,
+        "content_hash": "18806fde13b2185ffad839d95233a62b62a00ff68823b40257995a4b990605fd",
+        "raw_sha256": "50436599908bc021ec3b78fffe25372ef1038bfc836784577f25338fd29255d4",
+        "extraction_method": "mammoth_via_libreoffice",
+        "ocr_status": "not_needed",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false,
+      "goldfx__derived_title": "مدارک مورد نیاز پرونده صنفی"
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/1"
+        },
+        {
+          "cref": "#/texts/2"
+        },
+        {
+          "cref": "#/texts/3"
+        },
+        {
+          "cref": "#/texts/4"
+        },
+        {
+          "cref": "#/texts/5"
+        },
+        {
+          "cref": "#/texts/6"
+        },
+        {
+          "cref": "#/texts/7"
+        },
+        {
+          "cref": "#/texts/8"
+        },
+        {
+          "cref": "#/texts/9"
+        },
+        {
+          "cref": "#/texts/10"
+        },
+        {
+          "cref": "#/texts/11"
+        },
+        {
+          "cref": "#/texts/12"
+        },
+        {
+          "cref": "#/texts/13"
+        },
+        {
+          "cref": "#/texts/14"
+        },
+        {
+          "cref": "#/texts/15"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/17"
+        },
+        {
+          "cref": "#/texts/18"
+        },
+        {
+          "cref": "#/texts/19"
+        },
+        {
+          "cref": "#/texts/20"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مدارک مورد نیاز پرونده صنفی",
+      "text": "مدارک مورد نیاز پرونده صنفی"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          21,
+          21
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "حداقل متراژ برای سازندگی ۹ مترمربع و برای عیارسنجی ۱۲ مترمربع",
+      "text": "حداقل متراژ برای سازندگی ۹ مترمربع و برای عیارسنجی ۱۲ مترمربع",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          22,
+          22
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "داشتن سابقه صنفی",
+      "text": "داشتن سابقه صنفی",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          23,
+          23
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "۲ قطعه عکس ۴*۳ رنگی زمینه سفید",
+      "text": "۲ قطعه عکس ۴*۳ رنگی زمینه سفید",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          24,
+          24
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "اصل و کپی تمام صفحات شناسنامه–پشت و روی کارت ملی و پایان خدمت– آخرین مدرک تحصیلی",
+      "text": "اصل و کپی تمام صفحات شناسنامه–پشت و روی کارت ملی و پایان خدمت– آخرین مدرک تحصیلی",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          25,
+          25
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "استعلام محضر به همراه کپی برابر اصل شده از مبایعه نامه خرید واحد صنفی",
+      "text": "استعلام محضر به همراه کپی برابر اصل شده از مبایعه نامه خرید واحد صنفی",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          26,
+          26
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "کپی برابراصل شده از سند مالکیت و بنچاق یا اجاره نامه سرقفلی و صلح‌نامه محضری",
+      "text": "کپی برابراصل شده از سند مالکیت و بنچاق یا اجاره نامه سرقفلی و صلح‌نامه محضری",
+      "enumerated": true,
+      "marker": "6."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          27,
+          27
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "در صورت داشتن قرارداد عادی کپی برابر اصل شده قراردادبه همراه تعهد مجمع",
+      "text": "در صورت داشتن قرارداد عادی کپی برابر اصل شده قراردادبه همراه تعهد مجمع",
+      "enumerated": true,
+      "marker": "7."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          28,
+          28
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "در صورت داشتن شریک پرکردن فرم رضایت شریک بصورت محضری",
+      "text": "در صورت داشتن شریک پرکردن فرم رضایت شریک بصورت محضری",
+      "enumerated": true,
+      "marker": "8."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          29,
+          29
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "تکمیل فرم گزینش",
+      "text": "تکمیل فرم گزینش",
+      "enumerated": true,
+      "marker": "9."
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          30,
+          30
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "در صورت داشتن مباشر قراردادمحضری فی ما بین",
+      "text": "در صورت داشتن مباشر قراردادمحضری فی ما بین",
+      "enumerated": true,
+      "marker": "10."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          31,
+          31
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "ارائه اظهارنامه مالیاتی فقط به نام صاحب پرونده که با کد پستی واحد صنفی مطابقت داشته باشد",
+      "text": "ارائه اظهارنامه مالیاتی فقط به نام صاحب پرونده که با کد پستی واحد صنفی مطابقت داشته باشد",
+      "enumerated": true,
+      "marker": "11."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          32,
+          32
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "دریافت تاییدیه کد پستی واحد صنفی از اداره پست منطقه به همراه کپی",
+      "text": "دریافت تاییدیه کد پستی واحد صنفی از اداره پست منطقه به همراه کپی",
+      "enumerated": true,
+      "marker": "12."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          33,
+          33
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "ثبت نام در سایتwww.tehranecoat.ir مطابق راهنمایی پیوست شده جهت شرکت در کلاس‌های اتاق اصناف تهران",
+      "text": "ثبت نام در سایتwww.tehranecoat.ir مطابق راهنمایی پیوست شده جهت شرکت در کلاس‌های اتاق اصناف تهران",
+      "enumerated": true,
+      "marker": "13."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          34,
+          34
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "ارائه تصویر نمونه انگ و سمبه برای رسته عیارسنجی و ذوب طلا",
+      "text": "ارائه تصویر نمونه انگ و سمبه برای رسته عیارسنجی و ذوب طلا",
+      "enumerated": true,
+      "marker": "14."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          35,
+          35
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "در صورتی‌که پرونده نیاز به معرفی مباشر داشته باشد حضور صاحب پرونده و مباشر در روز گزینش الزامی است.",
+      "text": "در صورتی‌که پرونده نیاز به معرفی مباشر داشته باشد حضور صاحب پرونده و مباشر در روز گزینش الزامی است.",
+      "enumerated": true,
+      "marker": "15."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          37,
+          37
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "مدارک مورد نیاز مباشرت",
+      "text": "مدارک مورد نیاز مباشرت"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          39,
+          39
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "داشتن سابقه صنفی",
+      "text": "داشتن سابقه صنفی",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          40,
+          40
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "۲ قطعه عکس ۴*۳ رنگی زمینه سفید",
+      "text": "۲ قطعه عکس ۴*۳ رنگی زمینه سفید",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          41,
+          41
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "اصل و کپی تمام صفحات شناسنامه–پشت و روی کارت ملی و پایان خدمت–آخرین مدرک تحصیلی",
+      "text": "اصل و کپی تمام صفحات شناسنامه–پشت و روی کارت ملی و پایان خدمت–آخرین مدرک تحصیلی",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "cref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          42,
+          42
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "تکمیل فرم گزینش",
+      "text": "تکمیل فرم گزینش",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          44,
+          44
+        ],
+        "goldfx__section_path": []
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "شماره تلفن‌های اتحادیه: ۴۲-۸۸۸۳۶۳۴۰ و ۸۸۸۳۲۴۶– داخلی ۱۳۹ و ۱۳۶ و ۱۳۷ و ۱۴۱ و ۱۵۵",
+      "text": "شماره تلفن‌های اتحادیه: ۴۲-۸۸۸۳۶۳۴۰ و ۸۸۸۳۲۴۶– داخلی ۱۳۹ و ۱۳۶ و ۱۳۷ و ۱۴۱ و ۱۵۵"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

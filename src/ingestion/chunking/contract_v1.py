@@ -177,6 +177,10 @@ class ContractV1:
         metadata: Mapping[str, object] = (
             item.meta.get_custom_part() if item.meta else {}
         )
+        # Project a recovered list or heading back into the stored table text.
+        offset = metadata.get("goldfx__table_offset", 0)
+        if type(offset) is not int or offset < 0:
+            raise ValueError(f"Invalid table offset for {block.block_id}")
         label: str = item.label.value
         marker: str | None = (
             (item.marker or None) if isinstance(item, ListItem) else None
@@ -192,8 +196,8 @@ class ContractV1:
             "source_lines": block.source_lines,
             "page": metadata.get("goldfx__page"),
             "image": metadata.get("goldfx__image"),
-            "start_char": start_char,
-            "end_char": end_char,
+            "start_char": offset + start_char,
+            "end_char": offset + end_char,
             "role": role,
             "content_kind": metadata.get("goldfx__content_kind", label),
             "context_tags": metadata.get("goldfx__context", ()),

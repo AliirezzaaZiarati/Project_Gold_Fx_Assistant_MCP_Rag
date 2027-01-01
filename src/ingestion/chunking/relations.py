@@ -26,7 +26,9 @@ FORMULA_INTRO: Final[Pattern[str]] = compile(
     r"فرمول(?: های)? زیر|^فرمول .*:$|^به دست آوردن |بنابراین\s*:$|"
     r"با این \S+ خط حساب می کنند\s*:$"
 )
-FORMULA_HEADING: Final[Pattern[str]] = compile(r"فرمول(?: بسیار مهم)? ([0-9]+)")
+FORMULA_HEADING: Final[Pattern[str]] = compile(
+    r"فرمول(?: بسیار مهم)? (\d+)(?:\s*:\s*.+|\.\s+.+)?"
+)
 FORMULA_REFERENCE: Final[Pattern[str]] = compile(
     r"\bفرمول(?: شماره)?\s+([0-9]+)\b(?![./٫][0-9])"
 )

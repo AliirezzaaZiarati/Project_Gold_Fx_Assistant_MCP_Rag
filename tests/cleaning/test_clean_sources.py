@@ -136,6 +136,19 @@ def test_repeated_paragraphs_and_different_amounts(tmp_path: Path) -> None:
         assert item.meta and item.meta.get_custom_part()[field]
 
 
+def test_autolink_and_bare_marker_keep_source_blocks(tmp_path: Path) -> None:
+    config: Settings = make_settings(tmp_path)
+    line = "اطلاعیه در www.estjt.ir درج شده است."
+    path: Path = add_source(config, "one", f"# اطلاعیه\n\n00.\n\n{line}")
+    assert run(config) == 0
+    doc = DoclingDocument.load_from_json(config.output / "v1.0/one.json")
+    assert [item.text for item in doc.texts] == ["اطلاعیه", "۰۰.", line]
+    original = path.read_text().splitlines()
+    for item, text in zip(doc.texts[1:], ("00.", line), strict=True):
+        source_line = original.index(text) + 1
+        assert item.meta.get_custom_part()["goldfx__lines"] == [source_line, source_line]
+
+
 @mark.parametrize(
     ("raw", "expected"),
     [
@@ -147,6 +160,7 @@ def test_repeated_paragraphs_and_different_amounts(tmp_path: Path) -> None:
         ("ب- تبعات كيفرى", "ب- تبعات کیفری"),
         ("1404/09/30", "۱۴۰۴/۰۹/۳۰"),
         ("مستعمر", "مستعمر"),
+        ("همچنین، \u200c به مردم", "همچنین، به مردم"),
     ],
 )
 def test_review_rules_preserve_persian_meaning(raw: str, expected: str) -> None:

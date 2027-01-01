@@ -1,0 +1,29 @@
+{
+  "name": "tooka-sbert-v2-large",
+  "model_id": "PartAI/Tooka-SBERT-V2-Large",
+  "revision": "b59682efa961122cc0e4408296d5852870c82eae",
+  "model_card_url": "https://huggingface.co/PartAI/Tooka-SBERT-V2-Large",
+  "license": null,
+  "backend": "local",
+  "engine": "sentence_transformers",
+  "tokenizer": {
+    "library": "transformers",
+    "add_special_tokens": true
+  },
+  "max_tokens": 512,
+  "overflow_policy": "error",
+  "document_prefix": "",
+  "query_prefix": "",
+  "pooling": "mean",
+  "dimensions": 1024,
+  "normalize": true,
+  "distance": "cosine",
+  "output_types": ["dense"],
+  "batch_size": 8,
+  "device": "cuda",
+  "dtype": "float16",
+  "trust_remote_code": false,
+  "weight_files": [
+    { "path": "model.safetensors", "size_bytes": 1412202368 }
+  ]
+}

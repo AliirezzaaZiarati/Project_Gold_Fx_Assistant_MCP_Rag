@@ -1,0 +1,209 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-044",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 2058696665494760952,
+    "filename": "estjt-rag-044.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/texts/4"
+      },
+      {
+        "cref": "#/texts/5"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-044",
+        "source_uri": "https://www.estjt.ir/2023/09/03/%d8%a7%d8%b7%d9%84%d8%a7%d8%b9%db%8c%d9%87-4-%d9%81%d8%b1%d9%88%d8%b4-%d9%85%d8%b5%d9%86%d9%88%d8%b9%d8%a7%d8%aa-%d8%ae%d8%a7%d8%b1%d8%ac%db%8c%d8%8c-%d8%ba%db%8c%d8%b1-%d9%82%d8%a7%d9%86%d9%88%d9%86/",
+        "canonical_url": "https://www.estjt.ir/2023/09/03/اطلاعیه-4-فروش-مصنوعات-خارجی،-غیر-قانون/",
+        "source_title": "اطلاعیه 4-فروش مصنوعات خارجی، غیر قانونی و تخلف محسوب میشود",
+        "source_type": "image",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:43:16+03:30",
+        "published_at": "2023-09-03T08:05:54+00:00",
+        "content_hash": "b88b464f1c9043fe1aa3a2155716fd05a0e57593d038acf0a95d007120a9af84",
+        "raw_sha256": "9430278b6987d12822344d6eeab79c292621019b424cfbb8888eeab287f60911",
+        "extraction_method": "oneocr",
+        "ocr_status": "done",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴-فروش مصنوعات خارجی، غیر قانونی و تخلف محسوب می‌شود"
+        ]
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "اطلاعیه ۴-فروش مصنوعات خارجی، غیر قانونی و تخلف محسوب می‌شود",
+      "text": "اطلاعیه ۴-فروش مصنوعات خارجی، غیر قانونی و تخلف محسوب می‌شود"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          23,
+          33
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴-فروش مصنوعات خارجی، غیر قانونی و تخلف محسوب می‌شود"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "الحادیه صنف فروشند کان وسار اتحادیه ۱۲۰۲/۰۵/۰۵ فروشندکان و سازندکان ۲۰۳۷۵ شماره طلا، جواهر، نقره و سکه تهران ندارد شماره ثبت: ۳۱ \" مهار تورم، رشد قولید\" اطلاعیه شماره؟",
+      "text": "الحادیه صنف فروشند کان وسار اتحادیه ۱۲۰۲/۰۵/۰۵ فروشندکان و سازندکان ۲۰۳۷۵ شماره طلا، جواهر، نقره و سکه تهران ندارد شماره ثبت: ۳۱ \" مهار تورم، رشد قولید\" اطلاعیه شماره؟"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          34,
+          39
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴-فروش مصنوعات خارجی، غیر قانونی و تخلف محسوب می‌شود"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "قابل توجه اعضای محترم صنف طلا، جواهر، نقره و سکه تهران باسلام واحترام طبق تاکید مکرر نهادها و ار گانهای ذیربط باطلاع اعضای محترم صنف می‌رساند عرضه هر کونه مصنوعات طلا و جواهر خارجی، غیرقانونی، تخلف وجرم محسوب می‌شود. لذا همکاران محترم جهت جلو گیری از بروز مشکلات بعدی واخلال در کسب وکاراز فروش مصنوعات طلا وجواهر خارجی ا کیدا خودداری نمایند.",
+      "text": "قابل توجه اعضای محترم صنف طلا، جواهر، نقره و سکه تهران باسلام واحترام طبق تاکید مکرر نهادها و ار گانهای ذیربط باطلاع اعضای محترم صنف می‌رساند عرضه هر کونه مصنوعات طلا و جواهر خارجی، غیرقانونی، تخلف وجرم محسوب می‌شود. لذا همکاران محترم جهت جلو گیری از بروز مشکلات بعدی واخلال در کسب وکاراز فروش مصنوعات طلا وجواهر خارجی ا کیدا خودداری نمایند."
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          40,
+          41
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴-فروش مصنوعات خارجی، غیر قانونی و تخلف محسوب می‌شود"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "از توجه و همکاری شما پیشاپیش تشکر و قدردانی می‌شود ٪ رئیس اتحادیه",
+      "text": "از توجه و همکاری شما پیشاپیش تشکر و قدردانی می‌شود ٪ رئیس اتحادیه"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          42,
+          44
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴-فروش مصنوعات خارجی، غیر قانونی و تخلف محسوب می‌شود"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "-نادر بذرافشا /اتحادیه طلا، جواهر نام کاربری: باجلان کد کاربری: ۳۱۲۲ کد یکتا: شماره بایکانی:",
+      "text": "-نادر بذرافشا /اتحادیه طلا، جواهر نام کاربری: باجلان کد کاربری: ۳۱۲۲ کد یکتا: شماره بایکانی:"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          45,
+          49
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴-فروش مصنوعات خارجی، غیر قانونی و تخلف محسوب می‌شود"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "نقره وسکه تهران خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ www.estjt.ir تلفن: ۲۰۸۸۳۰۲۱۱۱ - ۸۸۸۳۲۳۲۰ فکس: ۸۸۸۳۵۳۵۲",
+      "text": "نقره وسکه تهران خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ www.estjt.ir تلفن: ۲۰۸۸۳۰۲۱۱۱ - ۸۸۸۳۲۳۲۰ فکس: ۸۸۸۳۵۳۵۲"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

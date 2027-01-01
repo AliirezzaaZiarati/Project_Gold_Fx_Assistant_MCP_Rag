@@ -1,0 +1,442 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.13.0",
+  "name": "estjt-rag-051",
+  "origin": {
+    "mimetype": "text/markdown",
+    "binary_hash": 15014191559284911682,
+    "filename": "estjt-rag-051.md"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "cref": "#/texts/0"
+      },
+      {
+        "cref": "#/texts/1"
+      },
+      {
+        "cref": "#/texts/2"
+      },
+      {
+        "cref": "#/texts/3"
+      },
+      {
+        "cref": "#/texts/4"
+      },
+      {
+        "cref": "#/groups/0"
+      },
+      {
+        "cref": "#/texts/10"
+      },
+      {
+        "cref": "#/texts/11"
+      },
+      {
+        "cref": "#/texts/12"
+      },
+      {
+        "cref": "#/texts/13"
+      }
+    ],
+    "content_layer": "body",
+    "meta": {
+      "goldfx__source": {
+        "source_id": "estjt-rag-051",
+        "source_uri": "https://www.estjt.ir/2020/12/23/%d9%81%d8%b9%d8%a7%d9%84%db%8c%d8%aa-%d8%af%d8%b1-%d9%81%d8%b6%d8%a7%db%8c-%d9%85%d8%ac%d8%a7%d8%b2%db%8c/",
+        "canonical_url": "https://www.estjt.ir/2020/12/23/فعالیت-در-فضای-مجازی/",
+        "source_title": "اطلاعیه 44-فعالیت در فضای مجازی",
+        "source_type": "image",
+        "publisher": "Estjt (Tehran gold and jewelry union)",
+        "permission_status": "approved",
+        "language": "fa",
+        "retrieved_at": "2026-12-19T00:43:44+03:30",
+        "published_at": "2020-12-23T05:19:48+00:00",
+        "content_hash": "49173940a313a48e9908083d23ba59f9dcbd640a7af6d8573aa4f8b2cd581f1c",
+        "raw_sha256": "3ceb96d1bf5e0b3566f0eeb2d354bd4a852855be46c46949d926836c5ad11f6b",
+        "extraction_method": "oneocr",
+        "ocr_status": "done",
+        "crawler_version": "0.1.0"
+      },
+      "goldfx__normalization_version": "1.0.0",
+      "goldfx__docling_version": "2.159.1",
+      "goldfx__ocr_reviewed": false
+    },
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [
+        {
+          "cref": "#/texts/5"
+        },
+        {
+          "cref": "#/texts/6"
+        },
+        {
+          "cref": "#/texts/7"
+        },
+        {
+          "cref": "#/texts/8"
+        },
+        {
+          "cref": "#/texts/9"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          19,
+          19
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ]
+      },
+      "label": "title",
+      "prov": [],
+      "orig": "اطلاعیه ۴۴-فعالیت در فضای مجازی",
+      "text": "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          23,
+          26
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "(۱۱۰) اتحادیه حادیه صنف فروشند کان اتحادیه تاریخ:.",
+      "text": "(۱۱۰) اتحادیه حادیه صنف فروشند کان اتحادیه تاریخ:."
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          27,
+          30
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "۱۳۹۹/۱۰/۰۳ فروشندکان و سازندکان ۱۸F۵۷ شماره: ..",
+      "text": "۱۳۹۹/۱۰/۰۳ فروشندکان و سازندکان ۱۸F۵۷ شماره: .."
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          31,
+          34
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "طلا، جواهر، نقره و سکه تهران ندارد طلا، جواهر، نقره وسکه تهران پیوست:.",
+      "text": "طلا، جواهر، نقره و سکه تهران ندارد طلا، جواهر، نقره وسکه تهران پیوست:."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          35,
+          41
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "شماره ثبت: ۳۱ سال جهش تولید اطلاعیه شماره ۴۴ قابل توجه کلیه همکاران محترم صنعت طلا، جواهر، نقره و سکه باسلام و احترام و آرزوی صحت و سلامت پیرو شکایات و گزارشات واصله به اتحادیه مبنی بر بروز برخی تخلفات در فضای مجازی در حوزه صنف و صنعت طلا، جواهر و نقره و سکه به شرح ذیل:",
+      "text": "شماره ثبت: ۳۱ سال جهش تولید اطلاعیه شماره ۴۴ قابل توجه کلیه همکاران محترم صنعت طلا، جواهر، نقره و سکه باسلام و احترام و آرزوی صحت و سلامت پیرو شکایات و گزارشات واصله به اتحادیه مبنی بر بروز برخی تخلفات در فضای مجازی در حوزه صنف و صنعت طلا، جواهر و نقره و سکه به شرح ذیل:"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          42,
+          42
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "فعالیت افراد فاقد اعتبار صنفی و فاقد پروانه کسب از اتحادیه در فضای مجازی",
+      "text": "فعالیت افراد فاقد اعتبار صنفی و فاقد پروانه کسب از اتحادیه در فضای مجازی",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          43,
+          43
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "عرضه مصنوعات دست دوم و مستعمل و آسیب به چرخه تولید",
+      "text": "عرضه مصنوعات دست دوم و مستعمل و آسیب به چرخه تولید",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          44,
+          45
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "انجام تبلیغات غیرواقعی و خلاف منافع اعضای صنف مبنی بر عدم دریافت سود ومالیات بر ارزش افزوده، اعمال تخفیف بمناسبت اعیاد و سایر مناسبت‌ها و ....",
+      "text": "انجام تبلیغات غیرواقعی و خلاف منافع اعضای صنف مبنی بر عدم دریافت سود ومالیات بر ارزش افزوده، اعمال تخفیف بمناسبت اعیاد و سایر مناسبت‌ها و ....",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          46,
+          46
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "عدم رعایت شئونات اسلامی و استفاده از محتوای خلاف عفت عمومی",
+      "text": "عدم رعایت شئونات اسلامی و استفاده از محتوای خلاف عفت عمومی",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "cref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          47,
+          47
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "list_item",
+      "prov": [],
+      "orig": "عدم پایبندی به قانون جرایم رایانه ای و مصادیق مجرمانه فضای مجازی و ...",
+      "text": "عدم پایبندی به قانون جرایم رایانه ای و مصادیق مجرمانه فضای مجازی و ...",
+      "enumerated": true,
+      "marker": "5."
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          48,
+          51
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "از همکاران محترم تقاضا می‌شود بمنظور جلو گیری از خدشه دار شدن اعتبار این صنعت به دلیل فعالیت برخی افراد سودجو و فاقد سابقه فعالیت در فضای مجازی و سوء استفاده از ناآکاهی مشتریان این صنف وصنعت، تا زمان تدوین آیین نامه و تنظیم مقررات خرید و فروش مصنوعات طلا، جواهر، سکه و نقره و طلای آب‌شده در فضای مجازی، از انجام هر گونه معامله وفروش از طریق فضای مجازی جدا خودداری نمایند.",
+      "text": "از همکاران محترم تقاضا می‌شود بمنظور جلو گیری از خدشه دار شدن اعتبار این صنعت به دلیل فعالیت برخی افراد سودجو و فاقد سابقه فعالیت در فضای مجازی و سوء استفاده از ناآکاهی مشتریان این صنف وصنعت، تا زمان تدوین آیین نامه و تنظیم مقررات خرید و فروش مصنوعات طلا، جواهر، سکه و نقره و طلای آب‌شده در فضای مجازی، از انجام هر گونه معامله وفروش از طریق فضای مجازی جدا خودداری نمایند."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          52,
+          53
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "بدیهی است با توجه به رصد فضای مجازی توسط نهادهای مربوطه، در صورت بروز هر گونه تخلف در این حوزه، مراجع ذیصلاح قانونی به تخلفات احتمالی رسید گی خواهند نمود.",
+      "text": "بدیهی است با توجه به رصد فضای مجازی توسط نهادهای مربوطه، در صورت بروز هر گونه تخلف در این حوزه، مراجع ذیصلاح قانونی به تخلفات احتمالی رسید گی خواهند نمود."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          54,
+          60
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "از همکاری و توجه همکاران ارجمند تشکر و قدردانی می‌شود .. ۷٪ (۲۱۰ فی رفیش اتحادیه - ابراهیم محمدولی تاسیس ۴۰ نت ۳۱ کان/لاء جوامر، تقره وک ۰ ت نام کاربری: باقری کد کاربری: ۳۱۲۵ کد یکتا: شماره بایگانی:",
+      "text": "از همکاری و توجه همکاران ارجمند تشکر و قدردانی می‌شود .. ۷٪ (۲۱۰ فی رفیش اتحادیه - ابراهیم محمدولی تاسیس ۴۰ نت ۳۱ کان/لاء جوامر، تقره وک ۰ ت نام کاربری: باقری کد کاربری: ۳۱۲۵ کد یکتا: شماره بایگانی:"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "cref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "meta": {
+        "goldfx__lines": [
+          61,
+          63
+        ],
+        "goldfx__section_path": [
+          "اطلاعیه ۴۴-فعالیت در فضای مجازی"
+        ],
+        "goldfx__image": "img-001.jpg",
+        "goldfx__page": 1
+      },
+      "label": "text",
+      "prov": [],
+      "orig": "خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ تلفن: ۲،۸۸۳۰۲۱۱۱ - ۸۸۸۳۵۳۲۰ فکس: ۸۸۸۳۶۳۵۲",
+      "text": "خیابان سهروردی جنوبی، خیابان شهید مسعود ملایری پور، پلاک ۵۳ تلفن: ۲،۸۸۳۰۲۱۱۱ - ۸۸۸۳۵۳۲۰ فکس: ۸۸۸۳۶۳۵۲"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}
